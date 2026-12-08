@@ -1,0 +1,52 @@
+name: Update news
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # once a day, 06:00 UTC
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Detailed debriefs are optional: add an ANTHROPIC_API_KEY repository
+      # secret to turn them on. Without it the site uses feed summaries.
+      - name: Install debrief dependency
+        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        run: pip install -r requirements.txt
+
+      - name: Fetch today's news
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then
+            python scripts/fetch_news.py --enrich
+          else
+            python scripts/fetch_news.py
+          fi
+
+      - name: Commit the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes in the news data."
+          else
+            git commit -m "Update news for $(date -u +%Y-%m-%d)"
+            git push
+          fi

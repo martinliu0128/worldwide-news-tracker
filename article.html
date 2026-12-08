@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debrief · Worldwide News Tracker</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Martian+Mono:wdth,wght@75..112.5,300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="page-file">
+  <div class="classification" role="note">
+    <span>UNCLASSIFIED // OPEN SOURCE</span>
+    <span class="classification__clock" id="clock" aria-label="Current time, UTC"></span>
+  </div>
+
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Worldwide News Tracker, back to the map">
+      <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" />
+        <path d="M16 1v8M16 23v8M1 16h8M23 16h8" />
+        <circle cx="16" cy="16" r="2.5" class="fill" />
+      </svg>
+      <span>Worldwide News Tracker</span>
+    </a>
+  </header>
+
+  <main class="file" id="file">
+    <p class="file__no">Opening the file…</p>
+  </main>
+
+  <footer class="colophon">
+    <p>Summaries come from each publisher's feed. Detailed debriefs are written from the original article; read the source for the full story.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script type="module" src="assets/js/article.js"></script>
+</body>
+</html>
