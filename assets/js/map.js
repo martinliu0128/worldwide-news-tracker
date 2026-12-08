@@ -224,11 +224,11 @@ function render() {
 
   const sources = [...new Set(state.all.flatMap((s) => [s.source, ...(s.coverage || []).map((c) => c.source)]))].sort();
   els.sources.textContent = sources.length
-    ? `The ${state.perField || 10} most important reports per field, drawn from ${sources.join(", ")}. Updated ${state.generated ? dtg(state.generated) : "recently"}.`
+    ? `The ${state.perField || 20} most important reports per field, drawn from ${sources.join(", ")}. Updated ${state.generated ? dtg(state.generated) : "recently"}.`
     : "No sources loaded.";
 
   if (!total) setStatus(state.date ? "No edition was published for this day." : "Today's edition has not been published yet.");
-  else if (!state.field) setStatus("Choose a field to plot its 10 most important reports.");
+  else if (!state.field) setStatus(`Choose a field to plot its ${state.perField || 20} most important reports.`);
   else if (!shown.length) setStatus(`No ${CAT[state.field].label.toLowerCase()} reports made this edition. Choose another field.`);
   else setStatus("");
 

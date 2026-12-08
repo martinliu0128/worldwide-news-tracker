@@ -37,7 +37,7 @@ DATA = ROOT / "data"
 ARCHIVE = DATA / "archive"
 UA = "Mozilla/5.0 (compatible; worldwide-news-tracker/1.0)"
 WINDOW_HOURS = 24
-TOP_PER_FIELD = 10
+TOP_PER_FIELD = 20
 DIGEST_PREFIXES = ("FirstFT", "Morning briefing", "Evening briefing", "The week in", "Week in review")
 
 CATEGORIES = ["politics", "conflict", "economy", "technology", "society", "science", "environment"]

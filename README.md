@@ -2,7 +2,7 @@
 
 Today's most important world news, plotted on a satellite map. Choose a field
 (politics, war & conflict, economy, technology, society, science & health,
-environment) to plot its 10 most important reports. Hover a point for the
+environment) to plot its 20 most important reports. Hover a point for the
 summary and picture; click it for the full debrief.
 
 ## How it works
@@ -15,7 +15,7 @@ summary and picture; click it for the full debrief.
   2. merges the same event reported by different outlets;
   3. ranks events by how many outlets carried them, how near the top of each
      front page they ran, and how recent they are;
-  4. keeps the **top 10 in each field** (`TOP_PER_FIELD`).
+  4. keeps the **top 20 in each field** (`TOP_PER_FIELD`).
 - It writes `data/latest.json` (the newest edition), `data/archive/YYYY-MM-DD.json`
   (one per day) and `data/index.json` (the list of days).
 - `index.html` is the map, on NASA Blue Marble satellite imagery (public domain,
@@ -64,7 +64,7 @@ full story. To have Claude write a longer debrief (several paragraphs, key
 points and background) for each report and double-check its location, add a
 repository secret named `ANTHROPIC_API_KEY` (Settings → Secrets and variables →
 Actions). The daily job then runs `fetch_news.py --enrich`, which writes up to
-70 debriefs per edition (10 per field) with `claude-opus-5-5`.
+140 debriefs per edition (20 per field) with `claude-opus-5-5`.
 
 To try it locally, sign in with `ant auth login` (or set `ANTHROPIC_API_KEY`),
 then:
