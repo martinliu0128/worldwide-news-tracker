@@ -1,11 +1,13 @@
 import {
   CAT, IMAGERY, IMAGERY_MAX_ZOOM, IMAGERY_CREDIT, PRECISION, dtg, age, coord, esc, fileNo, loadJSON, articleHref, startClock, distanceKm,
 } from "./common.js";
+import { initMarkets } from "./markets.js";
 
 const L = window.L;
 const main = document.getElementById("file");
 
 startClock(document.getElementById("clock"));
+initMarkets(document.getElementById("markets-btn"), document.getElementById("markets-panel"));
 
 async function init() {
   const p = new URLSearchParams(location.search);
@@ -56,15 +58,47 @@ function render(story, pool, edition) {
     ? `<img src="${esc(story.image)}" alt="" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'is-missing'}))">`
     : `<div class="is-missing"></div>`;
 
+  // Every outlet's own account of the event, earliest first.
+  const accounts = [
+    { source: story.source, title: story.title, url: story.url, summary: story.summary, published: story.published },
+    ...coverage,
+  ].sort((a, b) => (a.published || "").localeCompare(b.published || ""));
+  const times = accounts.map((a) => a.published).filter(Boolean).sort();
+
+  const reported = coverage.length
+    ? `<section aria-labelledby="h-accounts"><h2 id="h-accounts">How ${accounts.length} outlets reported it</h2>
+         <ol class="accounts">${accounts.map((a) => `
+           <li class="account">
+             <p class="account__meta"><span class="account__source">${esc(a.source)}</span>${a.published ? ` <time datetime="${a.published}">${dtg(a.published)}</time>` : ""}</p>
+             <h3 class="account__title"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
+             ${a.summary ? `<p class="account__summary">${esc(a.summary)}</p>` : ""}
+           </li>`).join("")}
+         </ol></section>`
+    : `<section aria-labelledby="h-accounts"><h2 id="h-accounts">Coverage</h2>
+         <p>${esc(story.source)} was the only outlet in today's sources to carry this story. It ranked on how prominently ${esc(story.source)} placed it.</p></section>`;
+
+  const facts = `
+    <section aria-labelledby="h-facts"><h2 id="h-facts">Report details</h2>
+      <dl class="factsheet">
+        <div><dt>Field</dt><dd>${esc(c.label)}${story.rank ? `, ranked ${story.rank} of today's ${esc(c.label.toLowerCase())} reports` : ""}</dd></div>
+        <div><dt>First reported</dt><dd><time datetime="${times[0] || story.published}">${dtg(times[0] || story.published)}</time></dd></div>
+        ${times.length > 1 ? `<div><dt>Latest update</dt><dd><time datetime="${times[times.length - 1]}">${dtg(times[times.length - 1])}</time></dd></div>` : ""}
+        <div><dt>Outlets</dt><dd>${accounts.map((a) => esc(a.source)).join(", ")}</dd></div>
+        <div><dt>Location</dt><dd>${esc(placeName(loc))}, ${coord(loc.lat, loc.lon)}<small>${esc(PRECISION[loc.precision] || "")}</small></dd></div>
+        <div><dt>Edition</dt><dd>${esc(edition || story.published.slice(0, 10))}</dd></div>
+      </dl>
+    </section>`;
+
   const body = db
     ? `<section aria-labelledby="h-brief"><h2 id="h-brief">Debrief</h2>${paragraphs(db.brief)}</section>
        <section aria-labelledby="h-points"><h2 id="h-points">Key points</h2>
          <ol class="points">${db.key_points.map((k) => `<li>${esc(k)}</li>`).join("")}</ol></section>
-       <section aria-labelledby="h-bg"><h2 id="h-bg">Background</h2>${paragraphs(db.background)}</section>`
+       <section aria-labelledby="h-bg"><h2 id="h-bg">Background</h2>${paragraphs(db.background)}</section>
+       ${reported}${facts}`
     : `<section aria-labelledby="h-brief"><h2 id="h-brief">Summary</h2>
          ${paragraphs(story.summary || "The publisher filed this report without a summary.")}
-         <p class="notice">No detailed debrief has been written for this report yet. The full story is at ${esc(story.source)}.</p>
-       </section>`;
+       </section>
+       ${reported}${facts}`;
 
   main.innerHTML = `
     <nav class="file__nav" aria-label="File navigation">
@@ -100,16 +134,6 @@ function render(story, pool, edition) {
           <div class="locator__map"><div id="locator-map" role="img" aria-label="Satellite view centred on ${esc(placeName(loc))}"></div><span class="locator__cross" aria-hidden="true"></span></div>
           <p class="locator__fix"><span class="mono">${coord(loc.lat, loc.lon)}</span><span>${esc(PRECISION[loc.precision] || "")}</span></p>
         </section>
-        ${coverage.length ? `
-        <section aria-labelledby="h-also">
-          <h2 id="h-also">Also reported by</h2>
-          <ul class="nearby">${coverage.map((o) => `
-            <li><a href="${esc(o.url)}" target="_blank" rel="noopener" style="--c:var(--ice-dim)">
-              <span class="nearby__title">${esc(o.title)}</span>
-              <span class="nearby__meta">${esc(o.source)}</span>
-            </a></li>`).join("")}
-          </ul>
-        </section>` : ""}
         ${nearby.length ? `
         <section aria-labelledby="h-near">
           <h2 id="h-near">Nearest other reports</h2>

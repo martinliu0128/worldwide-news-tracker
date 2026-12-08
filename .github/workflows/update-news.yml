@@ -39,6 +39,10 @@ jobs:
             python scripts/fetch_news.py
           fi
 
+      # A failed market source must not block the news update.
+      - name: Fetch today's market snapshot
+        run: python scripts/fetch_markets.py || echo "Market snapshot failed; keeping the previous figures."
+
       - name: Commit the new data
         run: |
           git config user.name "github-actions[bot]"

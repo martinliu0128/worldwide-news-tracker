@@ -116,7 +116,8 @@ def clean_text(raw: str | None) -> str:
         return ""
     text = re.sub(r"<[^>]+>", " ", raw)
     text = html.unescape(text)
-    return re.sub(r"\s+", " ", text).strip()
+    text = re.sub(r"\s+", " ", text).strip()
+    return re.sub(r"\s*Continue reading\W*$", "", text)  # Guardian feed boilerplate
 
 
 def parse_date(raw: str | None) -> datetime | None:
@@ -481,7 +482,8 @@ def merge(group: list[dict], now: datetime) -> dict:
     for s in sorted(group, key=lambda s: -s["prominence"]):
         if s["source"] not in seen:
             seen.add(s["source"])
-            coverage.append({"source": s["source"], "title": s["title"], "url": s["url"]})
+            coverage.append({"source": s["source"], "title": s["title"], "url": s["url"],
+                             "summary": s["summary"], "published": s["published"]})
 
     return {
         "id": lead["id"],

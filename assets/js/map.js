@@ -1,6 +1,7 @@
 import {
   CATEGORIES, CAT, WORLD_50M, IMAGERY, IMAGERY_MAX_ZOOM, IMAGERY_CREDIT, dtg, age, coord, esc, loadJSON, articleHref, startClock, reducedMotion,
 } from "./common.js";
+import { initMarkets } from "./markets.js";
 
 const L = window.L;
 const topojson = window.topojson;
@@ -13,8 +14,8 @@ const els = {
   countLabel: $("count-label"), status: $("status"), readout: $("readout"), sources: $("sources"),
 };
 
-const touchOnly = window.matchMedia("(hover: none)").matches;
-const SPREAD = 11;  // px between reports that share one location
+const MIN_GAP = 34;      // px kept between reticles on screen
+let lastPointer = "mouse"; // "touch" when the last press came from a finger
 
 const state = {
   all: [], date: "", latestDate: "", field: null,  // one field at a time; none until chosen
@@ -28,6 +29,7 @@ const markers = new Map(); // story id -> { marker, ox, oy }
 
 async function init() {
   startClock($("clock"));
+  initMarkets($("markets-btn"), $("markets-panel"));
   readURL();
   buildFieldButtons();
   bindControls();
@@ -176,7 +178,7 @@ function setupMap() {
   map.on("move zoom", () => { if (state.current) placeIntel(state.current); });
   map.on("movestart", () => { if (!state.pinned) hideIntel(); });
   map.on("zoomstart", () => els.crosshair.classList.add("is-moving"));
-  map.on("zoomend", () => els.crosshair.classList.remove("is-moving"));
+  map.on("zoomend", () => { els.crosshair.classList.remove("is-moving"); layoutMarkers(); });
   map.on("mousemove", (e) => { els.readout.textContent = `Cursor ${coord(e.latlng.lat, e.latlng.lng)}`; });
   map.on("click", () => hideIntel(true));
 
@@ -185,6 +187,7 @@ function setupMap() {
     const z = fitZoom();
     map.setMinZoom(z);
     if (map.getZoom() < z) map.setZoom(z);
+    layoutMarkers();
   }).observe(els.plot);
 }
 
@@ -264,52 +267,51 @@ function plot(shown) {
   const animate = state.firstPlot && !reducedMotion();
   state.firstPlot = false;
 
-  // Reports at the same point fan out on a sunflower spiral so each stays reachable.
-  const seen = new Map();
   shown.forEach((s, order) => {
-    const key = `${s.location.lat.toFixed(2)},${s.location.lon.toFixed(2)}`;
-    const i = seen.get(key) || 0;
-    seen.set(key, i + 1);
-    const r = i ? SPREAD * Math.sqrt(i) : 0;
-    const ox = r * Math.cos(i * 2.39996), oy = r * Math.sin(i * 2.39996);
-
     const lead = s.rank && s.rank <= 3;
     const classes = ["marker", lead && "marker--lead", s.location.precision === "region" && "marker--approx",
       animate && "is-plotting"].filter(Boolean).join(" ");
     const icon = L.divIcon({
       className: classes,
-      html: `<span class="reticle"><span class="reticle__pip"></span></span>` +
-            `<span class="marker__rank">${String(s.rank || "").padStart(2, "0")}</span>`,
+      html: `<span class="marker__origin"></span><span class="marker__leader"></span>` +
+            `<span class="marker__body"><span class="reticle"><span class="reticle__pip"></span></span>` +
+            `<span class="marker__rank">${String(s.rank || "").padStart(2, "0")}</span></span>`,
       iconSize: [30, 30],
-      iconAnchor: [15 - ox, 15 - oy],
+      iconAnchor: [15, 15],
     });
     const marker = L.marker([s.location.lat, s.location.lon], {
-      icon, keyboard: true, riseOnHover: true, zIndexOffset: 1000 - order,
+      icon, keyboard: true, zIndexOffset: 1000 - order,
     });
+    const entry = { marker, story: s, ox: 0, oy: 0 };
     marker.on("add", () => {
       const el = marker.getElement();
       // Most important reports land first in the load sequence.
       if (animate) el.style.setProperty("--delay", `${Math.round((order / Math.max(1, shown.length)) * 1100)}ms`);
       el.setAttribute("role", "link");
       el.setAttribute("aria-label", `${rankLabel(s)}: ${s.title}. ${placeName(s.location)}.`);
+      const body = el.querySelector(".marker__body");
+      // Hovering with a mouse shows the brief; a click opens the full report.
+      body.addEventListener("pointerenter", (e) => { if (e.pointerType !== "touch") showIntel(s); });
+      body.addEventListener("pointerleave", (e) => { if (e.pointerType !== "touch" && !state.pinned) hideIntel(); });
+      body.addEventListener("pointerdown", (e) => { lastPointer = e.pointerType; });
       el.addEventListener("focus", () => showIntel(s));
       el.addEventListener("blur", () => { if (!state.pinned) hideIntel(); });
     });
-    marker.on("mouseover", () => { if (!touchOnly) showIntel(s); });
-    marker.on("mouseout", () => { if (!touchOnly && !state.pinned) hideIntel(); });
     marker.on("click", (e) => {
       L.DomEvent.stopPropagation(e);
-      if (touchOnly && state.pinned !== s.id) {
+      // A finger has no hover, so the first tap shows the brief and the second opens it.
+      if (lastPointer === "touch" && state.pinned !== s.id) {
         state.pinned = s.id;
-        showIntel(s);
+        showIntel(s, true);
         return;
       }
       location.href = articleHref(s, state.editionDate);
     });
     marker.addTo(markerLayer);
-    markers.set(s.id, { marker, ox, oy });
+    markers.set(s.id, entry);
   });
 
+  layoutMarkers();
   if (animate) {
     setTimeout(() => {
       for (const { marker } of markers.values()) marker.getElement()?.classList.remove("is-plotting");
@@ -317,10 +319,56 @@ function plot(shown) {
   }
 }
 
+/**
+ * Pushes markers apart on screen until none overlap, so reports that sit at
+ * (nearly) the same place stay separately hoverable at every zoom. A leader
+ * line runs from each moved marker back to its true location.
+ */
+function layoutMarkers() {
+  const pts = [...markers.values()].map((m, i) => {
+    const p = map.latLngToLayerPoint(m.marker.getLatLng());
+    return { m, i, x0: p.x, y0: p.y, x: p.x, y: p.y };
+  });
+  for (let iter = 0; iter < 120; iter++) {
+    let moved = false;
+    for (let a = 0; a < pts.length; a++) {
+      for (let b = a + 1; b < pts.length; b++) {
+        const A = pts[a], B = pts[b];
+        let dx = B.x - A.x, dy = B.y - A.y;
+        let d = Math.hypot(dx, dy);
+        if (d >= MIN_GAP) continue;
+        if (d < 0.5) { // identical points: start them off in different directions
+          const ang = (B.i * 2.39996) % (2 * Math.PI);
+          dx = Math.cos(ang); dy = Math.sin(ang); d = 1;
+        }
+        const push = (MIN_GAP - d) / 2 + 0.5;
+        const ux = dx / d, uy = dy / d;
+        A.x -= ux * push; A.y -= uy * push;
+        B.x += ux * push; B.y += uy * push;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  for (const p of pts) {
+    p.m.ox = p.x - p.x0;
+    p.m.oy = p.y - p.y0;
+    const el = p.m.marker.getElement();
+    if (!el) continue;
+    const dist = Math.hypot(p.m.ox, p.m.oy);
+    el.querySelector(".marker__body").style.transform = `translate(${p.m.ox.toFixed(1)}px, ${p.m.oy.toFixed(1)}px)`;
+    el.classList.toggle("is-offset", dist > 3);
+    const leader = el.querySelector(".marker__leader");
+    leader.style.width = `${dist.toFixed(1)}px`;
+    leader.style.transform = `rotate(${Math.atan2(p.m.oy, p.m.ox)}rad)`;
+  }
+  if (state.current) placeIntel(state.current);
+}
+
 /* ------------------------------------------------------------ intel card */
 
-function showIntel(story) {
-  if (state.current?.id === story.id && !els.intel.hidden) return;
+function showIntel(story, pinnedByTouch = false) {
+  if (state.current?.id === story.id && !els.intel.hidden && !pinnedByTouch) return;
   state.current = story;
   for (const [id, { marker }] of markers) marker.getElement()?.classList.toggle("is-active", id === story.id);
   for (const a of els.reports.querySelectorAll(".report")) a.classList.toggle("is-active", a.dataset.id === story.id);
@@ -340,10 +388,11 @@ function showIntel(story) {
         <div><dt>Filed</dt><dd class="mono">${dtg(story.published)}</dd></div>
         <div><dt>Source</dt><dd>${esc(story.source)}${more ? ` <span class="intel__more">+${more}</span>` : ""}</dd></div>
       </dl>
-      ${touchOnly
-        ? `<a class="intel__open" href="${articleHref(story, state.editionDate)}">Open the debrief</a>`
-        : `<p class="intel__hint">Click the point to open the debrief</p>`}
+      ${pinnedByTouch
+        ? `<a class="intel__open" href="${articleHref(story, state.editionDate)}">Open the full report</a>`
+        : `<p class="intel__hint">Click the point to open the full report</p>`}
     </div>`;
+  els.intel.classList.toggle("is-pinned", pinnedByTouch);
   els.intel.hidden = false;
   els.crosshair.classList.add("is-on");
   placeIntel(story);
@@ -378,7 +427,7 @@ function hideIntel(unpin = false) {
 /* list ↔ map linking */
 els.reports.addEventListener("mouseover", (e) => {
   const a = e.target.closest(".report");
-  if (!a || touchOnly) return;
+  if (!a) return;
   const story = state.all.find((s) => s.id === a.dataset.id);
   if (story) showIntel(story);
 });

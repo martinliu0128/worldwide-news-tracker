@@ -21,8 +21,15 @@ summary and picture; click it for the full debrief.
 - `index.html` is the map, on NASA Blue Marble satellite imagery (public domain,
   via NASA GIBS). `article.html?id=…&d=…` is the debrief for one report, with
   the other outlets that carried it.
-- `.github/workflows/update-news.yml` builds the edition **once a day at
-  06:00 UTC** and commits it. You can also run it by hand from the Actions tab.
+- `scripts/fetch_markets.py` writes `data/markets.json`, the daily snapshot
+  behind the **Markets** menu: USD to CNY and EUR (ECB via Frankfurter), the
+  US federal funds rate (New York Fed), the 10-year Treasury yield
+  (US Treasury), US CPI inflation (BLS), the S&P 500, WTI and Brent crude,
+  gold and Bitcoin (Yahoo Finance). Each figure falls back to a second source
+  (FRED, CoinGecko) when the first fails. No API keys needed.
+- `.github/workflows/update-news.yml` builds the edition and the market
+  snapshot **once a day at 06:00 UTC** and commits them. You can also run it by
+  hand from the Actions tab.
 
 The site is static: no server, no build step.
 
@@ -30,6 +37,10 @@ The site is static: no server, no build step.
 
 ```powershell
 python scripts/fetch_news.py
+```
+
+```powershell
+python scripts/fetch_markets.py
 ```
 
 ```powershell

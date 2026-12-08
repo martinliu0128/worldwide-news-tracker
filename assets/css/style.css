@@ -113,6 +113,47 @@ p { margin: 0; }
 }
 .period select:hover { border-color: var(--amber); }
 
+/* Markets drop-down */
+.mkts { position: relative; }
+.mkts__btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--table); border: 1px solid var(--grid-2);
+  padding: 0.35rem 0.75rem; font-size: var(--s-1); font-weight: 500; cursor: pointer;
+}
+.mkts__btn:hover, .mkts__btn[aria-expanded="true"] { border-color: var(--signal); color: var(--ice-hi); }
+.mkts__btn svg { width: 10px; height: 6px; fill: none; stroke: var(--signal); stroke-width: 1.4; transition: transform 150ms; }
+.mkts__btn[aria-expanded="true"] svg { transform: rotate(180deg); }
+.mkts__pip { width: 6px; height: 6px; background: var(--signal); box-shadow: 0 0 6px var(--signal); }
+.mkts__panel {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 1000;
+  width: min(400px, calc(100vw - 24px));
+  max-height: calc(100vh - 120px); overflow-y: auto;
+  background: rgba(11, 23, 34, 0.98);
+  border: 1px solid var(--grid-2); border-top: 2px solid var(--signal);
+  box-shadow: 0 22px 48px -14px rgba(0, 0, 0, 0.8);
+  padding: 0.9rem 1rem 1rem;
+}
+.mkts__panel[hidden] { display: none; }
+.mkts__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.5rem; }
+.mkts__head h2 { font-size: var(--s-0); }
+.mkts__head p { color: var(--ice-dim); font-size: 0.75rem; }
+.mkts__group h3 { font-size: 0.75rem; font-weight: 500; color: var(--signal); margin: 0.75rem 0 0.15rem; }
+.mkts__group ul { list-style: none; margin: 0; padding: 0; }
+.mkt {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto 5.6rem; align-items: baseline; gap: 0.75rem;
+  padding: 0.45rem 0; border-bottom: 1px solid var(--grid);
+}
+.mkt__label { font-size: 0.875rem; color: var(--ice-hi); }
+.mkt__label small { display: block; color: var(--ice-dim); font-size: 0.7rem; }
+.mkt__value, .mkt__change { font-family: var(--font-data); font-variation-settings: "wdth" 87.5; text-align: right; font-variant-numeric: tabular-nums; }
+.mkt__value { font-size: 0.875rem; color: var(--ice-hi); }
+.mkt__change { font-size: 0.75rem; }
+.mkt__change--up { color: #4FD1A5; }
+.mkt__change--down { color: #FF7A66; }
+.mkt__change--flat { color: var(--ice-dim); }
+.mkt__na { grid-column: 2 / -1; text-align: right; color: var(--ice-dim); font-size: 0.75rem; }
+.mkts__note { margin-top: 0.75rem; color: var(--ice-dim); font-size: 0.72rem; line-height: 1.45; }
+
 .colophon {
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 2rem;
   padding: 0.55rem 1.25rem;
@@ -255,6 +296,25 @@ p { margin: 0; }
 /* report markers: a targeting reticle with the report's rank beside it.
    The top three are larger; region-only fixes have open corners. */
 .marker { cursor: pointer; outline: none; }
+/* Only the reticle itself catches the pointer: once markers are pushed
+   apart, the box left at the true location must not steal the hover. */
+.leaflet-marker-icon.marker.leaflet-interactive { pointer-events: none; }
+.marker__body { position: absolute; inset: 0; pointer-events: auto; transition: transform 160ms ease-out; }
+.marker__leader {
+  position: absolute; left: 50%; top: 50%; height: 1px; width: 0;
+  transform-origin: 0 50%;
+  background: rgba(94, 214, 242, 0.7);
+  box-shadow: 0 0 2px rgba(0, 0, 0, 0.9);
+  display: none;
+}
+.marker__origin {
+  position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; margin: -2.5px 0 0 -2.5px;
+  border-radius: 50%; background: var(--signal); box-shadow: 0 0 0 1.5px rgba(3, 10, 16, 0.9);
+  display: none;
+}
+.marker.is-offset .marker__leader, .marker.is-offset .marker__origin { display: block; }
+.marker.is-active .marker__leader { background: var(--amber); }
+.marker.is-active .marker__origin { background: var(--amber); }
 .reticle {
   position: absolute; left: 50%; top: 50%;
   width: 18px; height: 18px; margin: -9px 0 0 -9px;
@@ -493,6 +553,28 @@ p { margin: 0; }
 .nearby__title { color: var(--ice-hi); font-size: 0.92rem; line-height: 1.3; font-weight: 500; }
 .nearby__meta { color: var(--ice-dim); font-size: 0.75rem; }
 
+/* each outlet's account of the event, in the order they filed */
+.accounts { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--grid-2); }
+.account { position: relative; padding: 0 0 1.4rem 1.25rem; }
+.account::before {
+  content: ""; position: absolute; left: -4px; top: 0.45rem; width: 7px; height: 7px;
+  background: var(--field); border: 1px solid var(--signal);
+}
+.account:first-child::before { background: var(--signal); }
+.account__meta { display: flex; gap: 0.75rem; align-items: baseline; color: var(--ice-dim); font-size: var(--s-1); }
+.account__source { color: var(--signal); font-weight: 600; }
+.account__title { font-size: 1.1rem; line-height: 1.3; margin: 0.2rem 0 0.35rem; }
+.account__title a { text-decoration: none; }
+.account__title a:hover { color: var(--amber); text-decoration: underline; text-underline-offset: 3px; }
+.debrief .account__summary { font-size: 1rem; line-height: 1.6; }
+
+.factsheet { margin: 0; display: grid; grid-template-columns: max-content 1fr; border-top: 1px solid var(--grid); }
+.factsheet div { display: contents; }
+.factsheet dt, .factsheet dd { padding: 0.55rem 0; border-bottom: 1px solid var(--grid); }
+.factsheet dt { color: var(--ice-dim); font-size: 0.875rem; padding-right: 1.5rem; }
+.factsheet dd { margin: 0; color: var(--ice-hi); }
+.factsheet dd small { display: block; color: var(--ice-dim); font-size: var(--s-1); }
+
 .missing-file { max-width: 40rem; padding: 3rem 0; display: grid; gap: 1rem; }
 .missing-file h1 { font-size: var(--s3); }
 
@@ -529,7 +611,10 @@ p { margin: 0; }
   .intel__summary { -webkit-line-clamp: 2; font-size: 0.8rem; }
   .intel__meta { grid-template-columns: minmax(0, 1fr) auto; }
   .intel__meta div:last-child { display: none; }
-  .masthead__status { width: 100%; justify-content: space-between; }
+  .masthead__status { width: 100%; justify-content: flex-start; flex-wrap: wrap; gap: 0.6rem 0.75rem; }
+  .masthead__count { margin-left: auto; }
+  .period select { max-width: 64vw; }
+  .mkts__panel { left: 0; right: auto; }
   .plot__readout { display: none; }
   .classification { flex-direction: column; gap: 0; }
 }
