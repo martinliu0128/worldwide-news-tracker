@@ -1,0 +1,2 @@
+# Only needed for the optional detailed debriefs (fetch_news.py --enrich).
+anthropic>=1.0
