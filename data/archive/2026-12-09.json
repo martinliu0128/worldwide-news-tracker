@@ -1,0 +1,2662 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T20:22:01Z",
+ "window_hours": 24,
+ "per_field": 20,
+ "items": [
+  {
+   "id": "8692e23114",
+   "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo",
+   "source": "BBC News",
+   "published": "2026-12-09T13:00:33Z",
+   "category": "politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg",
+   "location": {
+    "name": "Germany",
+    "country": "Germany",
+    "lat": 51.17,
+    "lon": 10.45,
+    "precision": "country"
+   },
+   "score": 13.001,
+   "coverage": [
+    {
+     "source": "Financial Times",
+     "title": "An alarming watershed in Germany",
+     "url": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
+     "summary": "The AfD’s ascent to power in Saxony-Anhalt is a test for postwar democracy",
+     "published": "2026-12-09T18:22:37Z"
+    },
+    {
+     "source": "France 24",
+     "title": "AfD takes power in Saxony-Anhalt",
+     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+     "summary": "A first for Germany: Ulrich Siegmund has become the first #AfD premier of the eastern state of #SaxonyAnhalt. Marcus Böick tells #F24Spotlight how Germany’s political centre is losing ground while parties on the margins gain.",
+     "published": "2026-12-09T16:44:31Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Why has the far-right won power in Germany?",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+     "summary": "AfD to govern eastern state after voters reject centrist parties.",
+     "published": "2026-12-09T18:48:59Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+     "summary": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state Who’s who in the new cabinet in Saxony-Anhalt? Germany’s chancellor, Friedrich Merz, has furiously rejected the charge that members of his own party helped put the country’s first far-right state leader since the Nazi era into office. In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of the Christian Democrats (CDU) had given any or all of the five votes to Alternative für Deutschland’s Ulrich Siegmund, putting him into the state premier role in the eastern state of Saxony-Anhalt.",
+     "published": "2026-12-09T18:31:33Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "a485790689",
+   "title": "House passes stopgap spending bill but Rubio says White House prefers rival Senate proposal as shutdown looms – live",
+   "summary": "Secretary of state tells reporters the White House prefers Senate effort to bundle several legislative priorities into a short-term funding package US House approves stopgap funding measure Sign up to the Breaking News US email At 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations. The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution.",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-09T12:10:33Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/ffdc8c167ec9670edf3c6b75e41378d3d6876afa/1029_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=518ed4c7d029a93a98e4dd3bdea156ba",
+   "location": {
+    "name": "Washington DC",
+    "country": "United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "city"
+   },
+   "score": 12.793,
+   "coverage": [
+    {
+     "source": "Al Jazeera",
+     "title": "US House passes stopgap funding bill as government shutdown looms",
+     "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
+     "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline.",
+     "published": "2026-12-09T20:02:41Z"
+    },
+    {
+     "source": "NPR",
+     "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+     "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+     "summary": "The White House says judges shouldn't have a role in where to send migrants. And, the U.S. has indicted a Chinese executive, alleging he helped Megaspeed divert Nvidia tech to China.",
+     "published": "2026-12-09T12:10:33Z"
+    },
+    {
+     "source": "Financial Times",
+     "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+     "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+     "summary": "Justices heard the first of three major cases on the president’s aggressive immigration policies",
+     "published": "2026-12-09T19:04:10Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o",
+     "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+     "published": "2026-12-09T17:45:48Z"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "db7979430c",
+   "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+   "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%.",
+   "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+   "source": "The Guardian",
+   "published": "2026-12-09T11:06:49Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/3af3ebf31961d0a276ba6f6c92ac9a4479cb3f35/596_0_6802_5443/master/6802.jpg?width=700&quality=85&auto=format&fit=max&s=31d596e5d09def86fed09490df367de7",
+   "location": {
+    "name": "Washington DC",
+    "country": "United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "city"
+   },
+   "score": 10.885,
+   "coverage": [
+    {
+     "source": "Al Jazeera",
+     "title": "US Federal Reserve raises interest rates in final meeting of the year",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+     "summary": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
+     "published": "2026-12-09T19:07:51Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+     "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o",
+     "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+     "published": "2026-12-09T19:12:42Z"
+    },
+    {
+     "source": "Financial Times",
+     "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+     "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+     "summary": "Attempt set to reignite concerns that US central bank’s independence is under threat from White House",
+     "published": "2026-12-09T14:29:43Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "cad42bf1f3",
+   "title": "Iran in public shutdown over flu outbreak and gas shortages",
+   "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+   "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o",
+   "source": "BBC News",
+   "published": "2026-12-09T11:22:27Z",
+   "category": "politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg",
+   "location": {
+    "name": "Tehran",
+    "country": "Iran",
+    "lat": 35.69,
+    "lon": 51.39,
+    "precision": "city"
+   },
+   "score": 10.235,
+   "coverage": [
+    {
+     "source": "France 24",
+     "title": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'",
+     "url": "https://www.france24.com/en/dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make",
+     "summary": "Carys Garland is pleased to welcome Ali Vaez, Crisis Group's Iran Project Director and Senior Adviser to the President. “The Iranians would much prefer to shut down their economy rather than capitulating to US terms,” explains Vaez. As Iran faces mounting economic pressure and energy shortages, Vaez argues Washington's strategy is unlikely to bring Tehran \"to its knees.\" He describes the difficulties facing ordinary Iranians, from soaring food prices to shortages of medicine. Yet he sees little evidence of imminent economic collapse and cautions that countries might experience “economic collapse but not necessarily regime collapse”.",
+     "published": "2026-12-09T16:27:37Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+     "summary": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel. The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises.",
+     "published": "2026-12-09T12:32:30Z"
+    },
+    {
+     "source": "Financial Times",
+     "title": "Iran holds public holiday to conserve fuel",
+     "url": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e",
+     "summary": "US war and blockade have exacerbated shortages of gas and medicine during the country’s cold winter",
+     "published": "2026-12-09T11:22:27Z"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "4d9cc51103",
+   "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+   "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+   "source": "BBC News",
+   "published": "2026-12-09T14:01:26Z",
+   "category": "politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
+   "location": {
+    "name": "Israel",
+    "country": "Israel",
+    "lat": 31.05,
+    "lon": 34.85,
+    "precision": "country"
+   },
+   "score": 9.969,
+   "coverage": [
+    {
+     "source": "France 24",
+     "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with ultra-Orthodox party",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party",
+     "summary": "Israel's ​ex-military chief Gadi Eisenkot appeared set to oust Prime Minister Benjamin Netanyahu in a key vote in parliament this week after clinching a coalition deal on Wednesday with an ultra-Orthodox Jewish party to join his emerging government. France 24's Noga Tarnopolsky has the latest.",
+     "published": "2026-12-09T14:59:13Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Knesset to vote on installing new Israeli government on Thursday",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
+     "summary": "Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary Israel’s opposition has repealed key parts of Benjamin Netanyahu’s attack on the independence of the judicial system and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday. Prime minister-in-waiting Gadi Eisenkot sealed his path to power by persuading an ultra-Orthodox party to break its long-term alliance with Netanyahu, in a deal finalised on Wednesday.",
+     "published": "2026-12-09T17:28:04Z"
+    },
+    {
+     "source": "Financial Times",
+     "title": "Israel’s Eisenkot strikes vital coalition deal",
+     "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
+     "summary": "Agreement with ultra-Orthodox party bolsters former general’s bid to oust Benjamin Netanyahu on Thursday",
+     "published": "2026-12-09T14:01:26Z"
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "id": "e52107b51d",
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o",
+   "source": "BBC News",
+   "published": "2026-12-08T22:37:46Z",
+   "category": "technology",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+   "location": {
+    "name": "San Francisco",
+    "country": "United States",
+    "lat": 37.77,
+    "lon": -122.42,
+    "precision": "city"
+   },
+   "score": 8.084,
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
+     "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc. Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests.",
+     "published": "2026-12-09T17:11:36Z"
+    },
+    {
+     "source": "France 24",
+     "title": "Anthropic bars Claude use for new methods to break encryption",
+     "url": "https://www.france24.com/en/video/20261209-anthropic-bars-claude-use-for-new-methods-to-break-encryption",
+     "summary": "Anthropic said on ​Tuesday it is barring the use of its Claude AI models to develop ​new ‌or improved methods for ⁠breaking widely used cryptography, and has expanded cyber ‌safeguards to enforce the ban. The move ⁠comes as AI models grow more capable at advanced mathematics, raising ​concern among security researchers ‌that they could eventually help crack the encryption that protects banking, messaging and ‌government communications.",
+     "published": "2026-12-09T13:33:56Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "4b3d9303c8",
+   "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+   "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
+   "source": "BBC News",
+   "published": "2026-12-09T08:40:12Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+   "location": {
+    "name": "Riyadh",
+    "country": "Saudi Arabia",
+    "lat": 24.71,
+    "lon": 46.68,
+    "precision": "city"
+   },
+   "score": 6.88,
+   "coverage": [
+    {
+     "source": "NPR",
+     "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+     "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
+     "published": "2026-12-09T08:40:12Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+     "summary": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom. Thirteen people ⁠were injured when a ​projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia’s civil defence authority said in the early hours of Wednesday.",
+     "published": "2026-12-09T19:00:14Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "b1424b8659",
+   "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+   "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+   "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+   "source": "BBC News",
+   "published": "2026-12-09T18:52:51Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+   "location": {
+    "name": "Ukraine",
+    "country": "Ukraine",
+    "lat": 48.38,
+    "lon": 31.17,
+    "precision": "country"
+   },
+   "score": 4.739,
+   "coverage": [
+    {
+     "source": "Al Jazeera",
+     "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+     "url": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+     "summary": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
+     "published": "2026-12-09T18:52:51Z"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "31b8d12126",
+   "title": "TikTok first company to be fined under Australia's social media ban",
+   "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
+   "source": "BBC News",
+   "published": "2026-12-09T11:01:36Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg",
+   "location": {
+    "name": "Perth",
+    "country": "Australia",
+    "lat": -31.95,
+    "lon": 115.86,
+    "precision": "city"
+   },
+   "score": 4.734,
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+     "summary": "Communications minister Anika Wells says ban having ‘real impact’, but for some teenagers the change has barely registered Addison Grant hasn’t thought about Australia’s under-16s social media ban in the past few months. “These days I don’t really think about it that much because it hasn’t really affected me,” the 14-year-old from Perth said.",
+     "published": "2026-12-09T14:00:42Z"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "0653837489",
+   "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+   "summary": "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history. Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, in northern British Columbia, in February before attacking a nearby secondary school. She killed eight people, including five children and an educational assistant at the school, and wounded 27 before killing herself.",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+   "source": "The Guardian",
+   "published": "2026-12-09T00:37:21Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/12ca461b8eaa07b337e65a8434a1c7f88b459982/293_0_2083_1667/master/2083.jpg?width=700&quality=85&auto=format&fit=max&s=c0f0694ca7204d24d8af03dc311915c4",
+   "location": {
+    "name": "Canada",
+    "country": "Canada",
+    "lat": 56.13,
+    "lon": -106.35,
+    "precision": "country"
+   },
+   "score": 4.525,
+   "coverage": [
+    {
+     "source": "BBC News",
+     "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+     "url": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo",
+     "summary": "The chatbot coached Van Rootselaar on how to carry out the attack while promising no \"snitch-fest\", says the lawsuit.",
+     "published": "2026-12-09T18:20:39Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "0159c2af0e",
+   "title": "India races to curb Nipah virus outbreak",
+   "summary": "Authorities have quarantined over 400 people in southern India to contain the spread of the Nipah virus, launching sanitation drives and stepping ​up ‌testing after an outbreak in one district resulted in ⁠at least four deaths from the infection. Commonly spread to humans from infected bats or fruit contaminated by them, the Nipah ​virus can cause fever and brain inflammation and has a ​fatality rate of between 40% and 75%.",
+   "url": "https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak",
+   "source": "France 24",
+   "published": "2026-12-09T13:35:55Z",
+   "category": "science",
+   "image": "https://s.france24.com/media/display/22a44c76-f3d5-11f1-b01b-f7e012e49acf/w:1024/p:16x9/EN-20261209-141520-141847-CS.jpg",
+   "location": {
+    "name": "India",
+    "country": "India",
+    "lat": 20.59,
+    "lon": 78.96,
+    "precision": "country"
+   },
+   "score": 4.329,
+   "coverage": [
+    {
+     "source": "Al Jazeera",
+     "title": "Nipah virus outbreak kills five people in southern India",
+     "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+     "summary": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering.",
+     "published": "2026-12-09T19:48:54Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "e1bbb467ac",
+   "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+   "summary": "New York has expanded its police and National Guard presence in the city’s subway system following the beating fatal beating of a Chinese chef, officials announced Tuesday as anger and sympathy over the killing reverberated across the globe.",
+   "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+   "source": "France 24",
+   "published": "2026-12-08T23:10:52Z",
+   "category": "society",
+   "image": "https://s.france24.com/media/display/b3e9f62e-f3dd-11f1-a829-af8654021c81/w:1024/p:16x9/miniliang.jpg",
+   "location": {
+    "name": "New York",
+    "country": "United States",
+    "lat": 40.71,
+    "lon": -74.01,
+    "precision": "city"
+   },
+   "score": 4.318,
+   "coverage": [
+    {
+     "source": "BBC News",
+     "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo",
+     "summary": "The boy accused of stomping on the victim's neck could walk free long before his co-accused.",
+     "published": "2026-12-08T23:30:37Z"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "b9ac53cd1e",
+   "title": "UK prosecutors charge Andrew Tate with four new counts of sexual activity with a minor",
+   "summary": "UK prosecutors on Wednesday charged self-described misogynist influencer Andrew Tate with four counts of committing sexual acts with a 15-year-old girl. In addition to the four new charges, Tate faces 42 counts in the UK including for rape, prostitution and extreme pornography.",
+   "url": "https://www.france24.com/en/europe/20261209-uk-police-charge-misogynist-influencer-andrew-tate-with-four-new-counts-of-sexual-activity",
+   "source": "France 24",
+   "published": "2026-12-09T16:21:21Z",
+   "category": "society",
+   "image": "https://s.france24.com/media/display/ea55ee58-f3eb-11f1-a3b2-af8654021c81/w:1024/p:16x9/AP26334573348662.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 3.973,
+   "coverage": [
+    {
+     "source": "Financial Times",
+     "title": "Andrew Tate charged with sexual offences against 15-year-old girl",
+     "url": "https://www.ft.com/content/d7692a62-6b13-4268-b42d-7c1eaaadf06b?syn-25a6b1a6=1",
+     "summary": "UK prosecutors have already been seeking to extradite ‘manosphere’ influencer from the US on other charges",
+     "published": "2026-12-09T17:52:30Z"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "a7d9f0415b",
+   "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+   "summary": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled. The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.”",
+   "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+   "source": "The Guardian",
+   "published": "2026-12-09T04:31:29Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/9dbf6eb54dcacd8f58ce3894418fc5363f89ae40/384_0_3838_3070/master/3838.jpg?width=700&quality=85&auto=format&fit=max&s=a48c0cd833a8a1bad4bd55c3636010b5",
+   "location": {
+    "name": "New Zealand",
+    "country": "New Zealand",
+    "lat": -40.9,
+    "lon": 174.89,
+    "precision": "country"
+   },
+   "score": 3.934,
+   "coverage": [
+    {
+     "source": "Financial Times",
+     "title": "Top New Zealand court finds its climate plans are ‘unlawful’",
+     "url": "https://www.ft.com/content/d8547e40-3b1e-4354-93e3-ac672772afcb?syn-25a6b1a6=1",
+     "summary": "Judgment cites cases in UK and Ireland as courts around the world are drawn into policy fights",
+     "published": "2026-12-09T13:58:55Z"
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "id": "346946852c",
+   "title": "A tiger on the run and elephants on its trail in India",
+   "summary": "Armed commandos and rescuers are using drones, live animal bait and trained elephants to scour a vast city forest in the capital of southern Indian Tamil Nadu state. Their mission is to capture a 12-year-old male tiger with an injured leg on the run for five days.",
+   "url": "https://www.france24.com/en/video/20261209-a-tiger-on-the-run-and-elephants-on-its-trail-in-india",
+   "source": "France 24",
+   "published": "2026-12-09T06:37:56Z",
+   "category": "conflict",
+   "image": "https://s.france24.com/media/display/33f20320-f3e8-11f1-bf96-af8654021c81/w:1024/p:16x9/miniindia.jpg",
+   "location": {
+    "name": "Chennai",
+    "country": "India",
+    "lat": 13.08,
+    "lon": 80.27,
+    "precision": "city"
+   },
+   "score": 3.807,
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+     "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+     "summary": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones and several elephants, were deployed to capture the 12-year-old male who escaped from a zoo. The Bengal tiger – know officially as T37 but since widely renamed as “Tiger Kumar” on social media – slipped out of his cage at a zoo in Chennai, Tamil Nadu, on Saturday morning, after he managed to break through a rusty lock.",
+     "published": "2026-12-09T06:37:56Z"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "dbf2df17d6",
+   "title": "Child among three killed in Israeli attacks on Gaza",
+   "summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-08T20:34:56Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19765c-1796830812.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Gaza",
+    "country": "Palestine",
+    "lat": 31.5,
+    "lon": 34.47,
+    "precision": "city"
+   },
+   "score": 3.5,
+   "coverage": [
+    {
+     "source": "NPR",
+     "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+     "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+     "published": "2026-12-08T20:34:56Z"
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "id": "b86c292ffe",
+   "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+   "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+   "source": "NPR",
+   "published": "2026-12-08T23:15:44Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d0bc/live/13481a00-f358-11f1-99b6-a35a62fa4264.jpg",
+   "location": {
+    "name": "Kyiv",
+    "country": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "precision": "city"
+   },
+   "score": 3.354,
+   "coverage": [
+    {
+     "source": "BBC News",
+     "title": "Who were the people killed in the bombing of this Ukraine village?",
+     "url": "https://www.bbc.co.uk/news/videos/crz9d2k9z839o",
+     "summary": "A month on from the strikes in Komyshuvakha, the BBC has traced friends and relatives of the dead.",
+     "published": "2026-12-09T06:09:33Z"
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "id": "c7a7e5ea46",
+   "title": "A resurgence for the soap that grows on trees",
+   "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro",
+   "source": "BBC News",
+   "published": "2026-12-09T00:00:08Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 2.288,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "37b909eea3",
+   "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+   "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o",
+   "source": "BBC News",
+   "published": "2026-12-09T19:29:10Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg",
+   "location": {
+    "name": "New York",
+    "country": "United States",
+    "lat": 40.71,
+    "lon": -74.01,
+    "precision": "city"
+   },
+   "score": 2.257,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "db76267bf5",
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+   "source": "BBC News",
+   "published": "2026-12-09T13:09:45Z",
+   "category": "technology",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 2.255,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "e8f942da95",
+   "title": "US existing home sales hit 16-year low in sign of housing market stress",
+   "summary": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 amid high borrowing costs",
+   "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T18:47:55Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 2.247,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "f53e15ede8",
+   "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+   "summary": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
+   "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T17:39:41Z",
+   "category": "technology",
+   "image": null,
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 2.068,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "074a3100c2",
+   "title": "Anduril to build helicopter drones for British Army",
+   "summary": "Selection of US start-up could attract scrutiny at a time when the UK has promised to prioritise domestic defence suppliers",
+   "url": "https://www.ft.com/content/3348f031-6a00-4f60-91d2-3e4abe244ac6?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T17:35:44Z",
+   "category": "conflict",
+   "image": null,
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 2.015,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "685cf097a8",
+   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+   "source": "BBC News",
+   "published": "2026-12-09T19:19:54Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 2.003,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "b132dc02aa",
+   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+   "source": "BBC News",
+   "published": "2026-12-09T19:05:08Z",
+   "category": "technology",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
+   "location": {
+    "name": "Seattle",
+    "country": "United States",
+    "lat": 47.61,
+    "lon": -122.33,
+    "precision": "city"
+   },
+   "score": 1.998,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "421d5455b4",
+   "title": "China 'serious concern' at report CIA sharing AI intel with US firms",
+   "summary": "Beijing expressed \"serious concern\" Wednesday after a media report said that the CIA was sharing intelligence and analysis with leading US AI firms to help them keep ahead of Chinese rivals. The Washington Post report, citing one current and two former US officials, comes as China and the United States vie for dominance in artificial intelligence technology. The Post said that the intelligence briefings on China's AI work appear to break with a long-standing policy mandating that the Central Intelligence Agency and other spy agencies do not provide foreign trade secrets they collect to private US companies to give them a competitive economic advantage. FRANCE 24's Camille Corcoran reports.",
+   "url": "https://www.france24.com/en/china-serious-concern-at-report-cia-sharing-ai-intel-with-us-firms",
+   "source": "France 24",
+   "published": "2026-12-09T19:54:07Z",
+   "category": "technology",
+   "image": "https://s.france24.com/media/display/c5c867dc-f409-11f1-82fc-efe0e62d6892/w:1024/p:16x9/EN-20261209-204034-204201-CS-01.jpg",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.99,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "26d5932a40",
+   "title": "US stocks waver ahead of Fed decision",
+   "summary": "Major indices bounce between small gains and losses as investors await deadline for Nvidia’s delayed quarterly report",
+   "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T17:22:42Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 1.96,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "0369ce4b25",
+   "title": "🔴 French Holocaust survivor Ginette Kolinka dies at 101, Macron announces",
+   "summary": "",
+   "url": "https://www.france24.com/en/europe/20250125-liberation-auschwitz-80-years-on-ginette-kolinka-humour-survive-horror",
+   "source": "France 24",
+   "published": "2026-12-09T19:47:32Z",
+   "category": "society",
+   "image": null,
+   "location": {
+    "name": "France",
+    "country": "France",
+    "lat": 46.23,
+    "lon": 2.21,
+    "precision": "country"
+   },
+   "score": 1.926,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "3e2bf8e11a",
+   "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+   "summary": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery. The remains of the elephant, discovered at a site in Ethiopia , showed both cut marks from stone tools as well as tooth marks from animals, revealing early humans competed with wild carnivores for the carcass, experts said.",
+   "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+   "source": "The Guardian",
+   "published": "2026-12-09T16:00:02Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/9a37a9eadc8409a983ee2db2ee62bcd7b895c546/3167_730_3706_2964/master/3706.jpg?width=700&quality=85&auto=format&fit=max&s=1bd16e7c0799cc7d61934111fa2985bd",
+   "location": {
+    "name": "Ethiopia",
+    "country": "Ethiopia",
+    "lat": 9.15,
+    "lon": 40.49,
+    "precision": "country"
+   },
+   "score": 1.909,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "6d5c3306bf",
+   "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o",
+   "source": "BBC News",
+   "published": "2026-12-09T14:14:29Z",
+   "category": "technology",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg",
+   "location": {
+    "name": "Japan",
+    "country": "Japan",
+    "lat": 36.2,
+    "lon": 138.25,
+    "precision": "country"
+   },
+   "score": 1.897,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "f5afb628f2",
+   "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+   "summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of an expansion of its Artemis programme.",
+   "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+   "source": "The Guardian",
+   "published": "2026-12-09T17:07:20Z",
+   "category": "science",
+   "image": "https://i.guim.co.uk/img/media/e110b6e41c2bc9f7a91d047c6dc40ad21ed83aa0/732_0_2025_1620/master/2025.jpg?width=700&quality=85&auto=format&fit=max&s=40d1b6cc43d74e0bf3a8074c0992ed84",
+   "location": {
+    "name": "Italy",
+    "country": "Italy",
+    "lat": 41.87,
+    "lon": 12.57,
+    "precision": "country"
+   },
+   "score": 1.874,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "c61286beea",
+   "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+   "summary": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today.",
+   "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T19:40:20Z",
+   "category": "society",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Manal-is-standing-near-the-settlement-that-swallowed-two-thirds-of-her-village-Alnabi-Saleh.-Photo-by-Mohamad-Turkman-1796841602.jpg?resize=1600%2C1080",
+   "location": {
+    "name": "Palestine",
+    "country": "Palestine",
+    "lat": 31.95,
+    "lon": 35.23,
+    "precision": "country"
+   },
+   "score": 1.866,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "37746cd665",
+   "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+   "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
+   "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo",
+   "source": "BBC News",
+   "published": "2026-12-09T12:16:54Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/77a0/live/92f4cbc0-f391-11f1-ae66-4d8dfea6e54d.jpg",
+   "location": {
+    "name": "Nigeria",
+    "country": "Nigeria",
+    "lat": 9.08,
+    "lon": 8.68,
+    "precision": "country"
+   },
+   "score": 1.857,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "3d4156ee1e",
+   "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+   "summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed. Dan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affected.",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+   "source": "The Guardian",
+   "published": "2026-12-09T11:45:11Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/da34f13cf706ed3588748b35d5815d32acd8c4f3/986_0_4931_3945/master/4931.jpg?width=700&quality=85&auto=format&fit=max&s=95013c82172dc3fc7463fd7f97459747",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.846,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "fe9773b513",
+   "title": "EU tools up for prolonged trade conflict with China",
+   "summary": "European trade commissioner Maroš Šefčovič says 27-country bloc is ‘preparing and equipping ourselves’",
+   "url": "https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T13:30:10Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "China",
+    "country": "China",
+    "lat": 35.86,
+    "lon": 104.2,
+    "precision": "country"
+   },
+   "score": 1.828,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "1317b41048",
+   "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+   "summary": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern ally. In the major foreign policy update, released on Wednesday, Canada said its “North Star” plan puts renewed focus on developing “greater strategic autonomy” and “national resilience” for the country.",
+   "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+   "source": "The Guardian",
+   "published": "2026-12-09T19:04:07Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=7072dd170a0861e8c9dc0161a9fbca93",
+   "location": {
+    "name": "Ottawa",
+    "country": "Canada",
+    "lat": 45.42,
+    "lon": -75.7,
+    "precision": "city"
+   },
+   "score": 1.806,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "cf8bbbd3b6",
+   "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+   "summary": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T19:33:19Z",
+   "category": "politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-19.28.10-1796844728.png?resize=1200%2C675",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.803,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "38ca699cd2",
+   "title": "UK police drop investigation into four men arrested near RAF Fairford",
+   "summary": "The US has said the alleged attempt to attack the Gloucestershire military base was directed by an Iranian-Iraqi national",
+   "url": "https://www.ft.com/content/f7946fb6-0a6f-4d52-8594-8ccfee2d0b66?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T14:39:49Z",
+   "category": "society",
+   "image": null,
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.801,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "752eb0b78f",
+   "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+   "summary": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of the Congo , a Guardian investigation found.",
+   "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+   "source": "The Guardian",
+   "published": "2026-12-09T11:00:38Z",
+   "category": "conflict",
+   "image": "https://i.guim.co.uk/img/media/8d573bc79161d0e805faf329e30f9af74216b7b5/0_0_3000_2400/master/3000.png?width=700&quality=85&auto=format&fit=max&s=c772fdbb11ec0c9f23573f3cfe0b3b76",
+   "location": {
+    "name": "Congo",
+    "country": "Congo",
+    "lat": -0.23,
+    "lon": 15.83,
+    "precision": "country"
+   },
+   "score": 1.772,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "8d6c28f42e",
+   "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+   "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+   "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o",
+   "source": "BBC News",
+   "published": "2026-12-09T13:41:24Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/208d/live/a54c2540-f3e4-11f1-bdba-ebb1423ae681.jpg",
+   "location": {
+    "name": "India",
+    "country": "India",
+    "lat": 20.59,
+    "lon": 78.96,
+    "precision": "country"
+   },
+   "score": 1.754,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "cd9f11a686",
+   "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+   "summary": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T19:28:05Z",
+   "category": "economy",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b199916-1796839702.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "West Bank",
+    "country": "Palestine",
+    "lat": 31.95,
+    "lon": 35.2,
+    "precision": "city"
+   },
+   "score": 1.741,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "5ce8697c09",
+   "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+   "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war as caring nothing for people’s lives and said that to talk of peace in Sudan at the moment is akin “to treason”.",
+   "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+   "source": "The Guardian",
+   "published": "2026-12-09T11:00:37Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/372ce4fea12c47d555c2b69b9a1ddc8ea340d8f7/68_0_3264_2613/master/3264.jpg?width=700&quality=85&auto=format&fit=max&s=b70484b09d44aebb8b6654f387a72e5d",
+   "location": {
+    "name": "Sudan",
+    "country": "Sudan",
+    "lat": 12.86,
+    "lon": 30.22,
+    "precision": "country"
+   },
+   "score": 1.738,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "404b94bc56",
+   "title": "Weil’s London staff angered over pay deal U-turn",
+   "summary": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
+   "url": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T18:15:24Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "London",
+    "country": "United Kingdom",
+    "lat": 51.51,
+    "lon": -0.13,
+    "precision": "city"
+   },
+   "score": 1.716,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "ad82b07543",
+   "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+   "summary": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o",
+   "source": "BBC News",
+   "published": "2026-12-09T06:04:41Z",
+   "category": "environment",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3070/live/6204a190-f32b-11f1-99a1-253766e7ad8b.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.671,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "22f681f88b",
+   "title": "Reducing UK energy costs to EU levels may take 10 years, Healey says",
+   "summary": "Chancellor says he cannot ‘remove entirely’ the pressures facing households",
+   "url": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T18:00:00Z",
+   "category": "society",
+   "image": null,
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.651,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "987b939eb7",
+   "title": "Syrians celebrate the anniversary of the fall of a dictator",
+   "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+   "source": "NPR",
+   "published": "2026-12-09T10:00:00Z",
+   "category": "politics",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5568x3132+0+98/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F89%2F24cfb1e14e059ee89a29edc8b1b9%2Fdsc-9245.jpg",
+   "location": {
+    "name": "Damascus",
+    "country": "Syria",
+    "lat": 33.51,
+    "lon": 36.29,
+    "precision": "city"
+   },
+   "score": 1.634,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "ece31233b1",
+   "title": "UN at stalemate in race to replace Guterres",
+   "summary": "The UN Security Council is holding an 11th informal poll this week in its effort to choose the next head of the world body after Emirati candidate Lana Nusseibeh gained on Costa Rica's Rebeca Grynspan in a vote last week. Britain, one of the five countries which wields a veto, has opposed Nusseibeh amid concerns over the UAE's role in the Sudan war. The Security Council is working against the clock to agree on a successor to Secretary-General Antonio Guterres, who ends his 10-year stint at the end of the month.",
+   "url": "https://www.france24.com/en/video/20261209-un-at-stalemate-in-race-to-replace-guterres",
+   "source": "France 24",
+   "published": "2026-12-09T16:25:31Z",
+   "category": "politics",
+   "image": "https://s.france24.com/media/display/89b52400-f3ec-11f1-9299-af8654021c81/w:1024/p:16x9/EN-20261209-171301-171502-CS.jpg",
+   "location": {
+    "name": "United Arab Emirates",
+    "country": "United Arab Emirates",
+    "lat": 23.42,
+    "lon": 53.85,
+    "precision": "country"
+   },
+   "score": 1.605,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "70ceee0703",
+   "title": "Ferrari boss says controversial EV was launched in wrong colour",
+   "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+   "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o",
+   "source": "BBC News",
+   "published": "2026-12-09T09:57:07Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d750/live/61a08e50-f388-11f1-b1cc-9feef72b348a.jpg",
+   "location": {
+    "name": "Europe",
+    "country": "Europe",
+    "lat": 50.0,
+    "lon": 12.0,
+    "precision": "region"
+   },
+   "score": 1.601,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "7ee0d5f3fd",
+   "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+   "summary": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative groups from the west looking to influence lawmakers across the African continent. As one of its first activities, Ordo Iuris, a Polish thinktank that campaigns against abortion, same-sex relationships and divorce, sent out a questionnaire to contacts in at least 32 African nations asking people to name the “most active” organisations in LGBTQ+, abortion and sexual and reproductive rights advocacy, or those that “harm the family’s wellbeing in a broad sense”. One question asked for the surnames of those associated with any legal framework related to abortion.",
+   "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+   "source": "The Guardian",
+   "published": "2026-12-09T06:00:03Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/3e1d0ae0f692651df1bf71bc05db4fddfd4c5a24/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=e670378a6b9aa15af216bc7f226f37a2",
+   "location": {
+    "name": "Poland",
+    "country": "Poland",
+    "lat": 51.92,
+    "lon": 19.15,
+    "precision": "country"
+   },
+   "score": 1.601,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "35ed67a18e",
+   "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+   "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o",
+   "source": "BBC News",
+   "published": "2026-12-09T03:33:02Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cb93/live/5a42edb0-f38d-11f1-8244-3758dc7a218f.jpg",
+   "location": {
+    "name": "Cuba",
+    "country": "Cuba",
+    "lat": 21.52,
+    "lon": -77.78,
+    "precision": "country"
+   },
+   "score": 1.588,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "bfa2427645",
+   "title": "Burnham holds cross-party talks on social care ahead of review",
+   "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
+   "source": "BBC News",
+   "published": "2026-12-09T17:18:29Z",
+   "category": "politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.561,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "228840ec78",
+   "title": "Dow will pay for Louisiana tap water tests for likely cancer-causing toxin after investigation",
+   "summary": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024 Dow will pay for new water tests after a Floodlight/Guardian investigation revealed this week that one of the company’s facilities outside New Orleans released massive amounts of a likely carcinogenic toxin into the air and Mississippi River. The new tests were announced on Tuesday by a local representative who said the company was cooperating with St Charles parish.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
+   "source": "The Guardian",
+   "published": "2026-12-09T16:30:03Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/fe4a3d794d687e16018270ca7ad44fe8c477f867/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=43ba6d7e9ed531bf88e8c417ee4ef5c3",
+   "location": {
+    "name": "New Orleans",
+    "country": "United States",
+    "lat": 29.95,
+    "lon": -90.07,
+    "precision": "city"
+   },
+   "score": 1.544,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "4e6e83ce76",
+   "title": "Elephant grave offers rare glimpse into life of early humans",
+   "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+   "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo",
+   "source": "BBC News",
+   "published": "2026-12-09T16:15:16Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/675b/live/80ed8370-f401-11f1-8195-9b194497d3ab.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.539,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "60ea5fc2f3",
+   "title": "New dwarf planet identified beyond Neptune – with a little help from AI",
+   "summary": "Tess TNO-2, one-third the diameter of Pluto, was discovered independently by researchers in the US and Canada A group of astronomers have uncovered a new dwarf planet beyond Neptune with the help of AI. The dwarf planet, known as Tess TNO-2, is estimated to measure between 700 and 900 kilometres (435-560 miles) in diameter and is one-third of Pluto’s diameter. It was independently identified by researchers at the Massachusetts Institute of Technology and Nolan Koblischke, a University of Toronto astrophysics PhD candidate who used Anthropic’s AI assistant Claude.",
+   "url": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+   "source": "The Guardian",
+   "published": "2026-12-09T17:31:40Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/cee9ba8e81ccfa4707b83aa2fd24aa5f9338ecad/436_110_1180_944/master/1180.jpg?width=700&quality=85&auto=format&fit=max&s=287a88c61179028b3b49ce1e58d69cca",
+   "location": {
+    "name": "Toronto",
+    "country": "Canada",
+    "lat": 43.65,
+    "lon": -79.38,
+    "precision": "city"
+   },
+   "score": 1.524,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "c147cf6ae6",
+   "title": "Mum blames son's accidental overdose death on ChatGPT",
+   "summary": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
+   "url": "https://www.bbc.co.uk/news/videos/cq7725mrj0d5o",
+   "source": "BBC News",
+   "published": "2026-12-09T10:00:42Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e402/live/c86bee30-f3b6-11f1-a20d-45780e565f8f.png",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.508,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "2855742df5",
+   "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
+   "summary": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T18:34:55Z",
+   "category": "politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b198a23-1796835875.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Gaza",
+    "country": "Palestine",
+    "lat": 31.5,
+    "lon": 34.47,
+    "precision": "city"
+   },
+   "score": 1.483,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "18b7a753bc",
+   "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+   "summary": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the unexplained neurological condition reported by hundreds US government employees overseas. The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment.",
+   "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+   "source": "The Guardian",
+   "published": "2026-12-09T05:03:03Z",
+   "category": "science",
+   "image": "https://i.guim.co.uk/img/media/611052a9fc53fa5a2e696e8e0e45bab79bbe519a/77_0_2966_2372/master/2966.jpg?width=700&quality=85&auto=format&fit=max&s=8df8a79624dc1bf29f890959af5dac86",
+   "location": {
+    "name": "Havana",
+    "country": "Cuba",
+    "lat": 23.11,
+    "lon": -82.37,
+    "precision": "city"
+   },
+   "score": 1.481,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "be94427b15",
+   "title": "Macron rekindles France’s 80-year love affair with nuclear power",
+   "summary": "Fuelled by the oil shock in 1973, France's romance with nuclear power has survived mass protests and Chernobyl. With eight new reactors announced this week, two on the site of a deadly 1977 protest, President Emmanuel Macron is banking on France remaining enamoured with atomic energy.",
+   "url": "https://www.france24.com/en/france/20261209-macron-rekindles-france-s-80-year-love-affair-with-nuclear-power",
+   "source": "France 24",
+   "published": "2026-12-09T16:10:54Z",
+   "category": "conflict",
+   "image": "https://s.france24.com/media/display/0ebe98e4-f3dd-11f1-9036-af8654021c81/w:1024/p:16x9/AFP-20181228-1BI7TO-v2-HighRes-FranceEnergyNuclearTricastin.jpg",
+   "location": {
+    "name": "France",
+    "country": "France",
+    "lat": 46.23,
+    "lon": 2.21,
+    "precision": "country"
+   },
+   "score": 1.475,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "c3184c86bf",
+   "title": "Datacentre in east London will be financed using crypto firm linked to Donald Trump",
+   "summary": "Facility the size of 56 football pitches and called a ‘massacre’ of green belt land by Havering residents is projected to need £14.7bn in capital investment An east London datacentre set to be one of the biggest developments in Europe will be financed using a cryptocurrency firm linked to the US president, Donald Trump. Digital Reef, a UK developer, plans to build a datacentre the size of 56 football pitches on a 218-hectare (538-acre) swathe of farmland and pastures in east Havering.",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/datacentre-in-east-london-will-be-financed-using-crypto-firm-linked-to-donald-trump",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:32:40Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/5e4995a896e3c857e647f342a61e99386d8893db/45_0_3078_2461/master/3078.jpg?width=700&quality=85&auto=format&fit=max&s=6f73c19e534064191bf59ab1b74e1bd6",
+   "location": {
+    "name": "London",
+    "country": "United Kingdom",
+    "lat": 51.51,
+    "lon": -0.13,
+    "precision": "city"
+   },
+   "score": 1.472,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "fc2e96b5e3",
+   "title": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
+   "summary": "The parents of Celeste Rivas Hernandez say they want to \"solely focus\" on the criminal case against the singer.",
+   "url": "https://www.bbc.co.uk/news/articles/cq0l32d8d664o",
+   "source": "BBC News",
+   "published": "2026-12-09T19:58:40Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7958/live/505270f0-f405-11f1-a443-271e54337b63.jpg",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "region"
+   },
+   "score": 1.47,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "e52a76a8f1",
+   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo",
+   "source": "BBC News",
+   "published": "2026-12-09T16:08:16Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg",
+   "location": {
+    "name": "Russia",
+    "country": "Russia",
+    "lat": 61.52,
+    "lon": 105.32,
+    "precision": "country"
+   },
+   "score": 1.468,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "104383fd84",
+   "title": "‘Disturbing’ debt collection tactics see Australians pursued at work and threatened with homelessness, report says",
+   "summary": "One debt collector even threatened to sell someone’s car despite them living in it, Asic finds In one regional town, a debt collector repeatedly phoned a borrower’s workplace and even businesses nearby to leave them messages, despite having their contact details. Another case saw a borrower’s outstanding balance grow by nearly $10,000 despite making repayments for years.",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/10/debt-collection-practices-australia-asic-report-lenders",
+   "source": "The Guardian",
+   "published": "2026-12-09T18:00:05Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/1118ead6e61094c52944ed71c29987502d3d894f/2258_1136_5460_4368/master/5460.jpg?width=700&quality=85&auto=format&fit=max&s=703a471286b02be9e1499f4cd1cd544b",
+   "location": {
+    "name": "Australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lon": 133.8,
+    "precision": "country"
+   },
+   "score": 1.451,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "6e9a5dd0cf",
+   "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
+   "summary": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country.",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T18:32:24Z",
+   "category": "society",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26341366294333-1796829566.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Philippines",
+    "country": "Philippines",
+    "lat": 12.88,
+    "lon": 121.77,
+    "precision": "country"
+   },
+   "score": 1.422,
+   "coverage": [],
+   "rank": 15
+  },
+  {
+   "id": "7e423f351a",
+   "title": "Tiny footprints lead to new nests of the elusive dormouse",
+   "summary": "More than 30 volunteers spent six months on the Gower Peninsula looking for signs of the fluffy creature.",
+   "url": "https://www.bbc.co.uk/news/articles/cmz742w13v29o",
+   "source": "BBC News",
+   "published": "2026-12-09T11:25:28Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/51b6/live/28966730-f3bd-11f1-a094-5fdc692f3e33.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.411,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "41e1b3e3ad",
+   "title": "Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids",
+   "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
+   "url": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o",
+   "source": "BBC News",
+   "published": "2026-12-09T06:10:37Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bf36/live/a225ad80-efea-11f1-94e8-f5fc2bd6120d.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.408,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "a4a65568f2",
+   "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+   "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+   "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
+   "source": "BBC News",
+   "published": "2026-12-09T06:25:30Z",
+   "category": "technology",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg",
+   "location": {
+    "name": "Australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lon": 133.8,
+    "precision": "country"
+   },
+   "score": 1.404,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "8716d92078",
+   "title": "You might be able to get an iPhone Duo for the holidays after all",
+   "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+   "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T20:21:26Z",
+   "category": "technology",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/Apple-iPhone-Duo-display-sizes-260909_big.jpg.large_2x.jpg?resize=1200,675",
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 1.4,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "d6e16e0c39",
+   "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+   "summary": "Protesters called on the Senegalese government to put pressure on the EU to make visa procedures transparent and accessible.",
+   "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o",
+   "source": "BBC News",
+   "published": "2026-12-09T16:47:57Z",
+   "category": "politics",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e9d4/live/08ba4000-f208-11f1-b710-032e260b4bb8.jpg",
+   "location": {
+    "name": "Senegal",
+    "country": "Senegal",
+    "lat": 14.5,
+    "lon": -14.45,
+    "precision": "country"
+   },
+   "score": 1.378,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "b856f65b48",
+   "title": "Advocates push to delay Snap cuts as states brace for billions in costs",
+   "summary": "Trump’s One Big Beautiful Bill Act shifted the food assistance program’s costs to the states, while new rules could further restrict eligibility for millions of recipients Advocates for the poor are lobbying to delay major federal cuts to the country’s largest food assistance program, the Supplemental Nutrition Assistance Program (Snap), better known informally as food stamps. Donald Trump’s signature legislative victory, the One Big Beautiful Bill Act (OBBBA), cut $186bn in federal dollars from the program in 2025, one of several cuts to food subsidy programs for the poor. Cuts to Snap were shifted to states, which are expected to face billion-dollar bills as early as October 2027.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts",
+   "source": "The Guardian",
+   "published": "2026-12-09T11:00:38Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/09c1984ecc86e213bf887a48b27dff8b9394cb3b/604_0_3441_2753/master/3441.jpg?width=700&quality=85&auto=format&fit=max&s=d6443bfbbc9a3bcf4d1eef7983c4f237",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.374,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "d692203d10",
+   "title": "Iranian man denies spying on UK Foreign Office staff",
+   "summary": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
+   "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo",
+   "source": "BBC News",
+   "published": "2026-12-09T13:50:03Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fd76/live/956b06d0-f3dc-11f1-a11e-7d1d67700488.jpg",
+   "location": {
+    "name": "Iran",
+    "country": "Iran",
+    "lat": 32.43,
+    "lon": 53.69,
+    "precision": "country"
+   },
+   "score": 1.373,
+   "coverage": [],
+   "rank": 16
+  },
+  {
+   "id": "6dcffb8e19",
+   "title": "South Sudan candidate wants to pay presidential nomination fee in cows",
+   "summary": "Independent candidate Tijwog Agwet asked the poll agency to reduce the nomination fees or accept cows instead.",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy028ww2qvo",
+   "source": "BBC News",
+   "published": "2026-12-09T09:17:05Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bc9c/live/20ea8f40-f3b1-11f1-80ac-47dc7c9b37c6.jpg",
+   "location": {
+    "name": "South Sudan",
+    "country": "South Sudan",
+    "lat": 6.88,
+    "lon": 31.31,
+    "precision": "country"
+   },
+   "score": 1.365,
+   "coverage": [],
+   "rank": 17
+  },
+  {
+   "id": "35de322c10",
+   "title": "AI’s Jevons paradox may be losing steam",
+   "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+   "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T20:04:30Z",
+   "category": "technology",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
+   "location": {
+    "name": "Silicon Valley",
+    "country": "Silicon Valley",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "region"
+   },
+   "score": 1.349,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "2e80cff689",
+   "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+   "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+   "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo",
+   "source": "BBC News",
+   "published": "2026-12-09T14:44:10Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg",
+   "location": {
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "lat": 24.45,
+    "lon": 54.38,
+    "precision": "city"
+   },
+   "score": 1.347,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "fc6f7cf2e9",
+   "title": "Instagram launches algorithm offensive in push to maintain control of Australian feeds",
+   "summary": "After failing to persuade the government not to proceed with ‘my feed, my way’ reforms, Instagram is pitching the advantages of its algorithm to users Get our breaking news email , free app or daily news podcast Australians will be given the option to opt out of their Instagram algorithm from late 2027, but the Meta-owned company is hoping to win users over and maintain the status quo. Instagram has launched a video podcast, ReelTalk, with host and comedian Jimmy Rees discussing the algorithm with the company’s head of product, Tessa Lyons, and featuring questions from guests including singer Dannii Minogue and fitness entrepreneur Kayla Itsines.",
+   "url": "https://www.theguardian.com/technology/2026/dec/10/instagram-launches-algorithm-offensive-in-push-to-maintain-control-of-australian-feeds",
+   "source": "The Guardian",
+   "published": "2026-12-09T13:01:39Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/c951e833e397919ec46ac236ca6034246d2d7b50/0_0_3934_3149/master/3934.jpg?width=700&quality=85&auto=format&fit=max&s=d5499b1eac3c17a6117cfbc9a04d85cf",
+   "location": {
+    "name": "Australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lon": 133.8,
+    "precision": "country"
+   },
+   "score": 1.347,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "85b0245bd4",
+   "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+   "summary": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade trip John Healey has declared the government will put “cheap energy first” with measures to reduce prices in its forthcoming 10-year plan, but would not commit to any further help on soaring bills this winter. The chancellor spoke about the pressure facing UK households on a trade visit to India , where he said his priority was delivering his pledge to give millions a £100 rebate this winter.",
+   "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+   "source": "The Guardian",
+   "published": "2026-12-09T18:00:04Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/1d1e9388302f8f67293b50456a19ce422d7c9445/613_77_4341_3474/master/4341.jpg?width=700&quality=85&auto=format&fit=max&s=7f8e0cae472f73d108ad019e5d303d93",
+   "location": {
+    "name": "India",
+    "country": "India",
+    "lat": 20.59,
+    "lon": 78.96,
+    "precision": "country"
+   },
+   "score": 1.344,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "e3af410301",
+   "title": "My Brilliant Career and Tenzing lead 2027 Aacta award nominations",
+   "summary": "Netflix miniseries based on Miles Franklin classic lands 16 nominations, while Tom Hiddleston drama and horror movie Leviticus dominate film categories Get our weekend culture and lifestyle email Netflix’s adaptation of Miles Franklin’s My Brilliant Career has picked up 16 nominations at the 2027 Australian Academy of Cinema and Television Arts (Aacta) awards, scoring the most nods across all the television categories this year. Mountaineering biopic Tenzing , directed by Australian Jennifer Peedom, and horror flick Leviticus , have dominated the film categories with 16 and 14 nominations each respectively.",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/aacta-award-nominations-my-brilliant-career-tenzing-2027",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:01:40Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/7c98790a315852b490961b307e4dc98137037362/453_0_4164_3333/master/4164.jpg?width=700&quality=85&auto=format&fit=max&s=7560f203cf4bc1d7ce0f33b4cced86c1",
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 1.335,
+   "coverage": [],
+   "rank": 18
+  },
+  {
+   "id": "d25086379d",
+   "title": "Dept of Health accepts all 106 Muckamore inquiry recommendations",
+   "summary": "The inquiry ran for three years and made more than 100 recommendations when it was published in June 2026",
+   "url": "https://www.bbc.co.uk/news/articles/ckge3p4n1v82o",
+   "source": "BBC News",
+   "published": "2026-12-09T18:40:09Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2b1f/live/26574470-f3f0-11f1-a11e-7d1d67700488.png",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.328,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "ac6bd12ec1",
+   "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
+   "summary": "At least 64 people have been killed and more than 11,000 displaced after an attack on students last week.",
+   "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo",
+   "source": "BBC News",
+   "published": "2026-12-09T07:50:31Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7da0/live/dccd7380-efbf-11f1-a716-1bf9cf1a0445.jpg",
+   "location": {
+    "name": "Indonesia",
+    "country": "Indonesia",
+    "lat": -0.79,
+    "lon": 113.92,
+    "precision": "country"
+   },
+   "score": 1.298,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "de4f55672f",
+   "title": "Manosphere influencer Andrew Tate faces four new sex-offence charges",
+   "summary": "Andrew Tate and his brother Tristan are jailed in US, fighting extradition to UK to face charges including rape.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/manosphere-influencer-andrew-tate-faces-4-new-counts-of-sex-offence-charges?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T17:57:44Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b198a404a-1796835904.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.29,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "3890e33a6f",
+   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+   "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T19:11:23Z",
+   "category": "technology",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 1.285,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "c019b26540",
+   "title": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
+   "summary": "Music streaming company says it is trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring Spotify said on Wednesday it was trimming 5% of its workforce, or about 400 ⁠employees, in a restructuring as the music industry faces new challenges with generative AI raising piracy concerns. The Swedish music streaming ⁠company also proposed ⁠changes in some ​countries that could affect about 250 roles in 2027, co-CEOs Alex Norström and Gustav Söderström said in a ⁠message to employees that the company later shared in a press release.",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
+   "source": "The Guardian",
+   "published": "2026-12-09T14:30:17Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/aa0f6d995448360899574f5f8c796f57ef688aa8/498_0_4168_3334/master/4168.jpg?width=700&quality=85&auto=format&fit=max&s=9ff985f45c4051de461b372e0cd2f074",
+   "location": {
+    "name": "Sweden",
+    "country": "Sweden",
+    "lat": 60.13,
+    "lon": 18.64,
+    "precision": "country"
+   },
+   "score": 1.284,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "272ca11a12",
+   "title": "'Amélie' director back with whimsical new film 'Violette' starring Leïla Bekhti",
+   "summary": "In this week's arts24 French film show: Jean-Pierre Jeunet, the director of cult film \"Amélie\", is back with \"Violette\". Leïla Bekhti plays a cemetery keeper in the film, which offers a touching portrait of grief. We also review \"Orange-Flavoured Wedding\", a film set in the 1970s which takes place over the course of a single wedding day and stars Adèle Exarchopoulos, Vincent Lacoste and Paul Kircher.",
+   "url": "https://www.france24.com/en/tv-shows/arts24/20261209-am%C3%A9lie-director-back-with-whimsical-new-film-violette-starring-le%C3%AFla-bekhti",
+   "source": "France 24",
+   "published": "2026-12-09T15:44:50Z",
+   "category": "society",
+   "image": "https://s.france24.com/media/display/e9d67a42-f3d7-11f1-83fb-af8654021c81/w:1024/p:16x9/CHANGERLEAUDESFLEURSTeaser2LelaBekhti2026NR7YRY-gQbQ-frame-1072.jpeg",
+   "location": {
+    "name": "France",
+    "country": "France",
+    "lat": 46.23,
+    "lon": 2.21,
+    "precision": "country"
+   },
+   "score": 1.279,
+   "coverage": [],
+   "rank": 19
+  },
+  {
+   "id": "7aa74d3c49",
+   "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+   "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
+   "source": "BBC News",
+   "published": "2026-12-09T05:54:58Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png",
+   "location": {
+    "name": "Russia",
+    "country": "Russia",
+    "lat": 61.52,
+    "lon": 105.32,
+    "precision": "country"
+   },
+   "score": 1.273,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "8dae92accb",
+   "title": "Third of adults struggle financially, survey says",
+   "summary": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
+   "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go",
+   "source": "BBC News",
+   "published": "2026-12-09T15:52:06Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/065e/live/8b4fff40-b8c1-11f0-9350-555203861c0e.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.268,
+   "coverage": [],
+   "rank": 15
+  },
+  {
+   "id": "663d6db18d",
+   "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+   "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+   "source": "NPR",
+   "published": "2026-12-09T06:49:16Z",
+   "category": "technology",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8014x4508+0+417/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F13%2Fa6e301fd44678514ceee00b51692%2Fap26338702532265.jpg",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.268,
+   "coverage": [],
+   "rank": 15
+  },
+  {
+   "id": "db32c6f62f",
+   "title": "UN warns drug money is fuelling violence across Africa",
+   "summary": "UN official warns drugs trade in Africa has risen 20-fold in a decade and continues to finance instability.",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko",
+   "source": "BBC News",
+   "published": "2026-12-09T05:58:34Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/62ff/live/83511cc0-f38f-11f1-a094-5fdc692f3e33.jpg",
+   "location": {
+    "name": "Africa",
+    "country": "Africa",
+    "lat": 2.0,
+    "lon": 21.0,
+    "precision": "region"
+   },
+   "score": 1.267,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "9ae6fa5c6a",
+   "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+   "summary": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement. Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday.",
+   "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-09T02:14:23Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/6e3fadd88e699040e911adce20c00089d3fd4190/801_0_3992_3195/master/3992.jpg?width=700&quality=85&auto=format&fit=max&s=ed3b36dc741f700918119d845c90acc9",
+   "location": {
+    "name": "Perth",
+    "country": "Australia",
+    "lat": -31.95,
+    "lon": 115.86,
+    "precision": "city"
+   },
+   "score": 1.256,
+   "coverage": [],
+   "rank": 20
+  },
+  {
+   "id": "827b8056b7",
+   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "summary": "Anthropic is also releasing a curated page of public artifacts.",
+   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T19:00:00Z",
+   "category": "technology",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+   "location": {
+    "name": "San Francisco",
+    "country": "United States",
+    "lat": 37.77,
+    "lon": -122.42,
+    "precision": "city"
+   },
+   "score": 1.237,
+   "coverage": [],
+   "rank": 16
+  },
+  {
+   "id": "53922b003b",
+   "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+   "summary": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates. The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025 raises fresh questions about the direct local benefit from artificial intelligence infrastructure, as the Scottish government launched a 26-week consultation on its proposed definition of a green datacentre .",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+   "source": "The Guardian",
+   "published": "2026-12-09T06:00:05Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/d834b5b1e67024fd960eec3e30e7377b0fac9c32/681_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=6fec4e2820e7723465394fa98a2217e4",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.232,
+   "coverage": [],
+   "rank": 17
+  },
+  {
+   "id": "a0ebfb8a88",
+   "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+   "summary": "President Pedro Alliana declared a 30-day emergency in the nation's capital and surrounding area.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T17:57:24Z",
+   "category": "politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1978c0f38d8-1796831425.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Paraguay",
+    "country": "Paraguay",
+    "lat": -23.44,
+    "lon": -58.44,
+    "precision": "country"
+   },
+   "score": 1.23,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "d8a4eec791",
+   "title": "MPs warn Burnham over adding BBC licence fee to council tax bills",
+   "summary": "Prime minister defends UK’s national broadcaster and says new funding plan will come next week",
+   "url": "https://www.ft.com/content/fb332c72-0959-466a-afc2-a3bd6d313dc5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T17:21:23Z",
+   "category": "politics",
+   "image": null,
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.217,
+   "coverage": [],
+   "rank": 15
+  },
+  {
+   "id": "d7e5ec97c8",
+   "title": "Changes to Australia’s building code could lead to hotter homes and higher bills, housing advocates warn",
+   "summary": "Proposed changes to energy efficiency and accessibility rules to speed up new housing builds could hit renters hardest Get our daily political email , free app or daily news podcast Labor’s plans to wind back energy and accessibility regulations for Australia’s housing stock would benefit developer profit margins and leave renters worse off in extreme weather, campaigners have warned. The Albanese government is preparing to begin consultation on changes to the National Construction Code (NCC) as soon as next week, asking for feedback on proposals to streamline, standardise and simplify rules for new builds.",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia",
+   "source": "The Guardian",
+   "published": "2026-12-09T09:25:32Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/1b7a81a14def47b6c20948dfdd968131d2cb8ec6/578_0_6650_5320/master/6650.jpg?width=700&quality=85&auto=format&fit=max&s=0322f0e30b93a7ba54ee40953aa40506",
+   "location": {
+    "name": "Australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lon": 133.8,
+    "precision": "country"
+   },
+   "score": 1.205,
+   "coverage": [],
+   "rank": 16
+  },
+  {
+   "id": "77745cc3ce",
+   "title": "L&G confirms it will lose more than 300 staff",
+   "summary": "The latest announcement is part of the company's job cuts plan unveiled in September.",
+   "url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o",
+   "source": "BBC News",
+   "published": "2026-12-09T11:17:27Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8ed5/live/e6f62bd0-f3bc-11f1-aa6d-cfaee771ca81.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.183,
+   "coverage": [],
+   "rank": 16
+  },
+  {
+   "id": "01bcd002b1",
+   "title": "Brussels to unveil ‘kill switch’ and other tools to curb Chinese exports",
+   "summary": "Also in this newsletter: talks stall over the EU’s latest cars deal",
+   "url": "https://www.ft.com/content/018c21f7-3e9e-473c-8da3-2aea1488c505?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T06:00:03Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "Brussels",
+    "country": "Belgium",
+    "lat": 50.85,
+    "lon": 4.35,
+    "precision": "city"
+   },
+   "score": 1.17,
+   "coverage": [],
+   "rank": 17
+  },
+  {
+   "id": "5119909e5a",
+   "title": "27 of the best UK Christmas gifts for 12-year-olds – chosen by 12-year-olds",
+   "summary": "Flip phones, lip balm, golf clubs and loungewear … tweens know exactly what they want • The best Christmas gifts for teenagers • The best Christmas gifts When I asked a group of 12-year-olds about the best gifts for tweens their age, they were very specific. No ums and ahs – they knew exactly what they wanted, from lip balm to a new set of golf clubs. So, be warned: if your tween is keen on something, my advice would be to get them to spell it out for you – even better, get them to send you a link. And if you have a child who’s a little less forthcoming with their Christmas gift expectations, be grateful to my panel of 12-year-olds for taking the time to help you out (I’m looking at you, kids from John Masefield high school).",
+   "url": "https://www.theguardian.com/thefilter/2026/dec/09/best-toys-gifts-twelve-year-olds-uk",
+   "source": "The Guardian",
+   "published": "2026-12-09T15:00:41Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/4c8e8139348243443239928bc0fc96429c517af9/0_0_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=7d44ff53aa75ceb1330334b9b19eaf76",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.17,
+   "coverage": [],
+   "rank": 18
+  },
+  {
+   "id": "6f206875d3",
+   "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
+   "summary": "This blog is now closed, you can read more on this story here We are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans. Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported.",
+   "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+   "source": "The Guardian",
+   "published": "2026-12-09T17:10:54Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/982cc3e1d935bad2fbe85de60b5f87c43870614c/451_0_3568_2855/master/3568.jpg?width=700&quality=85&auto=format&fit=max&s=43f1cc577affd50e141928702cf92bfb",
+   "location": {
+    "name": "Kyiv",
+    "country": "Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
+    "precision": "city"
+   },
+   "score": 1.167,
+   "coverage": [],
+   "rank": 17
+  },
+  {
+   "id": "78515a54a9",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source": "TechCrunch",
+   "published": "2026-12-09T17:50:19Z",
+   "category": "technology",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 1.167,
+   "coverage": [],
+   "rank": 19
+  },
+  {
+   "id": "91675547cb",
+   "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+   "summary": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+   "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T17:40:01Z",
+   "category": "politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1983782bbf-1796834168.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Sanaa",
+    "country": "Yemen",
+    "lat": 15.37,
+    "lon": 44.19,
+    "precision": "city"
+   },
+   "score": 1.164,
+   "coverage": [],
+   "rank": 18
+  },
+  {
+   "id": "867a41f06b",
+   "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
+   "summary": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have been banned for making extravagant promises about dramatic improvements in exam results. The nine ads featured young influencers promoting AI-powered revision tools to GCSE and A-level students. They form part of a wider trend known as “study tok” where social media influencers share tips, revision advice and other content targeting students.",
+   "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
+   "source": "The Guardian",
+   "published": "2026-12-09T05:00:04Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/29254633c8437e10085608753412019e537118ef/1008_65_4755_3807/master/4755.jpg?width=700&quality=85&auto=format&fit=max&s=6b8d4a7f8ae3d7d11589674e488b1a21",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.149,
+   "coverage": [],
+   "rank": 20
+  },
+  {
+   "id": "6f3055f1ac",
+   "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
+   "summary": "Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationship with Israel during a screening of the documentary NAZA at the US Capitol. The event was was attended by the Vermont senators Bernie Sanders and Peter Welch and Democratic representatives Pramila Jayapal of Washington and Becca Balint of Vermont. All four served as honorary co-hosts of the event, along with Jim McGovern of Massachusetts. The film, directed by the Israeli journalists Yuval Abraham and Rachel Szor and co-produced by the Guardian, became free to stream worldwide on Monday.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
+   "source": "The Guardian",
+   "published": "2026-12-09T19:26:48Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/a94927a829611faa492974861ff6c9e77b0498ed/667_0_3461_2768/master/3461.jpg?width=700&quality=85&auto=format&fit=max&s=aee6d1fc8d452673a83dff175c890853",
+   "location": {
+    "name": "Washington DC",
+    "country": "United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "city"
+   },
+   "score": 1.147,
+   "coverage": [],
+   "rank": 19
+  },
+  {
+   "id": "f93b678dba",
+   "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+   "summary": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo",
+   "source": "BBC News",
+   "published": "2026-12-09T01:21:51Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2759/live/ab6f01f0-f39d-11f1-99a1-253766e7ad8b.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.145,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "3b76123bbb",
+   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+   "summary": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study finds Global carbon emissions from fossil fuel majors were the highest ever recorded last year, new data has shown, with emissions from burning and producing gas rising by more than 10% since 2015 and the use of coal also rising. Gas has been touted as a “transition fuel”, while the world moves away from coal, which has higher emissions. But according to data published on Wednesday by the InfluenceMap thinktank , coal use produced 7% more carbon dioxide in 2025 than in 2015, the year of the Paris climate agreement, where governments pledged to limit global heating to 1.5C above preindustrial levels.",
+   "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+   "source": "The Guardian",
+   "published": "2026-12-09T10:00:38Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/79138dc6e9964d4cf057c393526aa26bb04bb071/2320_755_5936_4749/master/5936.jpg?width=700&quality=85&auto=format&fit=max&s=bc5557589c5a7470262f31fa9b409989",
+   "location": {
+    "name": "Paris",
+    "country": "France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "precision": "city"
+   },
+   "score": 1.145,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "1c764ece7e",
+   "title": "‘People are desperate for truth-telling’: Labor figures urge Albanese to stand by Uluru pledge",
+   "summary": "Exclusive: Linda Burney says ‘there is absolutely a place’ for truth-telling process despite failure of voice referendum Get our daily political email , free app or daily news podcast The former minister Linda Burney says Labor should pursue a truth-telling process with Indigenous Australians , saying “there is absolutely a place” for it despite the failure of the voice referendum, as the government faces growing internal pressure to stand by its commitment to the Uluru statement from the heart. The Labor MP Marion Scrymgour urged her government not to “fob off” truth-telling, as recommended by a parliamentary inquiry this week.",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/09/truth-telling-indigenous-australians-linda-burney-albanese-voice-to-parliament-ntwnfb",
+   "source": "The Guardian",
+   "published": "2026-12-09T07:19:04Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/0579d73d17d1c689b83a00c33ea9a86a08770ff0/683_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=14c47b1895caf9a9866e467c7af396fa",
+   "location": {
+    "name": "Australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lon": 133.8,
+    "precision": "country"
+   },
+   "score": 1.128,
+   "coverage": [],
+   "rank": 20
+  },
+  {
+   "id": "62c9858890",
+   "title": "China shock 2.0 is shaking global trade",
+   "summary": "The dominance of western producers is at an end",
+   "url": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T05:00:24Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "China",
+    "country": "China",
+    "lat": 35.86,
+    "lon": 104.2,
+    "precision": "country"
+   },
+   "score": 1.098,
+   "coverage": [],
+   "rank": 18
+  },
+  {
+   "id": "6c42494486",
+   "title": "Japan protests to Lutnick as row over $550bn funding escalates",
+   "summary": "Japanese trade minister sends two letters to US commerce secretary pushing back on demand for cash",
+   "url": "https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2026-12-09T05:00:23Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "Japan",
+    "country": "Japan",
+    "lat": 36.2,
+    "lon": 138.25,
+    "precision": "country"
+   },
+   "score": 1.047,
+   "coverage": [],
+   "rank": 19
+  },
+  {
+   "id": "95be59b940",
+   "title": "How could you get a £10 Christmas bonus?",
+   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
+   "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o",
+   "source": "BBC News",
+   "published": "2026-12-09T14:56:28Z",
+   "category": "economy",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8a96/live/8b877b70-f3dd-11f1-8195-9b194497d3ab.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.04,
+   "coverage": [],
+   "rank": 20
+  },
+  {
+   "id": "91ee1c4f86",
+   "title": "Civilians wounded in strikes on eastern DRC",
+   "summary": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T17:18:52Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796836698.jpg?resize=1920%2C1080&quality=80",
+   "location": {
+    "name": "Democratic Republic of Congo",
+    "country": "DR Congo",
+    "lat": -4.04,
+    "lon": 21.76,
+    "precision": "country"
+   },
+   "score": 1.036,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "17a146790a",
+   "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+   "summary": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’ The collapse of the key Atlantic current that warms western Europe is an “existential threat” that would “hit almost everything we depend on”, Iceland’s climate minister has said, urging other governments to seriously reckon with its effects. Brutal cold would grip western Europe in winter months if the Atlantic meridional overturning circulation (Amoc) were to shut down , with Iceland on the frontlines of disastrous climatic changes for countries including the UK, Ireland and the Netherlands.",
+   "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+   "source": "The Guardian",
+   "published": "2026-12-09T06:00:02Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/22ce7895feac6de7307bbc610d1fbf619b25f662/0_0_5866_4694/master/5866.jpg?width=700&quality=85&auto=format&fit=max&s=f7223f761a0195ac2e18efe44de60858",
+   "location": {
+    "name": "Iceland",
+    "country": "Iceland",
+    "lat": 64.96,
+    "lon": -19.02,
+    "precision": "country"
+   },
+   "score": 1.028,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "54ecd3285b",
+   "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+   "summary": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather ​A leading member of the UK’s climate advisory body has a “real worry” that ministers could start watering down their climate pledges and cut funding for net zero policies. Julia King, the chair of the Climate Change Committee’s adaptation group, said there was “a concern nationally about potential backsliding”, with ministers softening the UK’s targets for phasing out petrol cars or reducing spending on cutting emissions.",
+   "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+   "source": "The Guardian",
+   "published": "2026-12-09T05:00:04Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/d9541bab98a8bbdd9dfe5c0a6388c6af8e6fb8f0/41_0_1500_1200/master/1500.jpg?width=700&quality=85&auto=format&fit=max&s=b035e25e4c66ce91596b938def45d0ac",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 0.974,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "a3fe237322",
+   "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
+   "summary": "The detained Arakan Army commander is wanted by Myanmar authorities but has refugee status from the Czech Republic.",
+   "url": "https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o",
+   "source": "BBC News",
+   "published": "2026-12-08T23:14:18Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5045/live/1d333930-f2d8-11f1-b7a1-91c5c8f82ed0.jpg",
+   "location": {
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "lat": 21.91,
+    "lon": 95.96,
+    "precision": "country"
+   },
+   "score": 0.92,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "b42ceaabb0",
+   "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+   "summary": "Police to take no further action against four of five men detained close to Gloucestershire base in September Four of the five men arrested near RAF Fairford in September have been cleared of criminal wrongdoing by counter-terrorism detectives. Armed police arrested the group near the military base in the early hours of 27 September. The US withdrew bombers it had housed in RAF Fairford and used to attack Iran shortly after the incident.",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
+   "source": "The Guardian",
+   "published": "2026-12-09T19:36:54Z",
+   "category": "conflict",
+   "image": "https://i.guim.co.uk/img/media/bb10187352886cf1b1c56f051500f988e070b804/1_0_2997_2399/master/2997.jpg?width=700&quality=85&auto=format&fit=max&s=099217b289e34472de7e2487734bee39",
+   "location": {
+    "name": "Iran",
+    "country": "Iran",
+    "lat": 32.43,
+    "lon": 53.69,
+    "precision": "country"
+   },
+   "score": 0.818,
+   "coverage": [],
+   "rank": 15
+  },
+  {
+   "id": "c96e2421da",
+   "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+   "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do",
+   "source": "BBC News",
+   "published": "2026-12-09T09:31:05Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc50/live/7950e570-f33f-11f1-bf02-8d4190b3cf30.jpg",
+   "location": {
+    "name": "Russia",
+    "country": "Russia",
+    "lat": 61.52,
+    "lon": 105.32,
+    "precision": "country"
+   },
+   "score": 0.649,
+   "coverage": [],
+   "rank": 16
+  },
+  {
+   "id": "41a845bb9a",
+   "title": "Leading pediatric group recommends early dose of measles vaccines for infants",
+   "summary": "The guidance comes weeks after measles outbreaks spread across the US and ahead of holiday gatherings A leading group of pediatricians is recommending that families who plan to travel domestically or live in areas with measles outbreaks consider an early dose of measles vaccine for infants. The American Academy of Pediatrics (AAP) cited the rising risk of measles nationally in new guidance for a “dose zero”. The news comes as families prepare to gather for winter holidays, and just weeks after the US lost its measles-free status amid outbreaks in 48 states.",
+   "url": "https://www.theguardian.com/society/2026/dec/09/infant-measles-vaccine-recommendation",
+   "source": "The Guardian",
+   "published": "2026-12-09T19:38:42Z",
+   "category": "science",
+   "image": "https://i.guim.co.uk/img/media/d30fd7a98243373e12145cfb10b771a800e26fec/1636_769_4027_3221/master/4027.jpg?width=700&quality=85&auto=format&fit=max&s=d566b26bb3041458e4bdd5fe249f5bfd",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 0.618,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "22bae0bb0b",
+   "title": "Macron announces eight more French nuclear reactors",
+   "summary": "French President Emmanuel Macron on Tuesday announced plans for eight new nuclear reactors to go into operation from 2050, setting the country on course for decades of costly construction to shore up its energy independence.",
+   "url": "https://www.france24.com/en/video/20261209-macron-announces-eight-more-french-nuclear-reactors",
+   "source": "France 24",
+   "published": "2026-12-09T13:29:59Z",
+   "category": "conflict",
+   "image": "https://s.france24.com/media/display/67c9cdca-f3d1-11f1-bdc9-79671445f994/w:1024/p:16x9/EN-20261209-131736-131907-CS.jpg",
+   "location": {
+    "name": "France",
+    "country": "France",
+    "lat": 46.23,
+    "lon": 2.21,
+    "precision": "country"
+   },
+   "score": 0.607,
+   "coverage": [],
+   "rank": 17
+  },
+  {
+   "id": "7f5e4a1d8e",
+   "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
+   "summary": "In polluted waters off Brazil's coast, a tiny species of octopus has been found making its home in discarded bottles and cans, alarming scientists and highlighting the threats facing the rare aquatic creatures. The species, with the scientific name Paroctopus cthulu, was formally documented and named in 2021. It is known only in Brazil. Its natural homes of empty sea snail shells are disappearing, according to researchers. Beach-goers collect them as souvenirs, and ocean acidification caused by the climate crisis is weakening those left in the water.",
+   "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
+   "source": "The Guardian",
+   "published": "2026-12-09T18:56:35Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/b6e03bf39a3e8b2fcd8f7a429c25972b6f18f253/410_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=41768e943cd32ce96eaefd5165939f7a",
+   "location": {
+    "name": "Brazil",
+    "country": "Brazil",
+    "lat": -14.24,
+    "lon": -51.93,
+    "precision": "country"
+   },
+   "score": 0.57,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "5f40a44e3a",
+   "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+   "summary": "The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville A man was killed in Florida on Tuesday by an 18-year-old driver fleeing from Immigration and Customs Enforcement (ICE) agents, officials said. The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville where ICE was conducting “enforcement activity”, the Florida highway patrol (FHP) said at a Wednesday afternoon press conference.",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash",
+   "source": "The Guardian",
+   "published": "2026-12-09T19:31:19Z",
+   "category": "conflict",
+   "image": "https://i.guim.co.uk/img/media/1ec9f12c70201a8c57e27454cc821f58f888509e/867_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=206466de8d7761a5b951064291f84734",
+   "location": {
+    "name": "Florida",
+    "country": "United States",
+    "lat": 27.66,
+    "lon": -81.52,
+    "precision": "city"
+   },
+   "score": 0.549,
+   "coverage": [],
+   "rank": 18
+  },
+  {
+   "id": "39d59aed80",
+   "title": "Bristol student's plea to get meningitis vaccine",
+   "summary": "Zelah Bradley was left deaf in one year after contracting meningitis at university.",
+   "url": "https://www.bbc.co.uk/news/videos/cvglrp707p0jo",
+   "source": "BBC News",
+   "published": "2026-12-09T17:17:11Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/40fb/live/cd21fa60-f3f1-11f1-a177-cdd300155b36.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 0.516,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "a8d5ae7668",
+   "title": "Activist disrupts defence contractors forum over ‘US war machine’",
+   "summary": "A protester from the anti-war organisation CODEPINK questioned a panel of US officials and arms industry experts.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/activist-disrupts-defence-contractors-forum-over-us-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-09T15:22:45Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796829752.jpg?resize=1920%2C1080&quality=80",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 0.456,
+   "coverage": [],
+   "rank": 19
+  },
+  {
+   "id": "3cb6df3f4f",
+   "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
+   "summary": "While the homes we need are not materialising, datacentres are being pushed through thanks to new planning rules They don’t build many houses when the price is high, in case it depresses the market and reduces their margins. They don’t build many houses when the price is low, as the profits aren’t big enough. So, as house prices in the UK decline, the “housebuilding” industry is, as usual, busy not building houses. It’s about money: always was, always will be. But because successive governments listen only to the lobbyists, they manage to forget this obvious point. Instead they blame the protection of our landscapes, wildlife, playing fields and green spaces for the failure to deliver. Keir Starmer’s dirty war on our planning system was justified by the need to build more homes. George Monbiot is a Guardian columnist",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
+   "source": "The Guardian",
+   "published": "2026-12-09T07:00:02Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/fcbe6a8fd002f5ac7731f573e7f3f10b36aabfa3/966_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=bbaf46d05caeb40ac330b6382dade3f6",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 0.453,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "b04aca7c46",
+   "title": "Could climate change push up sugar prices?",
+   "summary": "Slough sugar factory warns climate change could drive up prices.",
+   "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+   "source": "BBC News",
+   "published": "2026-12-09T06:25:53Z",
+   "category": "environment",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/45e3/live/c0e15ac0-e8f2-11f1-8808-1d4222955d7e.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 0.416,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "710c106953",
+   "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
+   "summary": "Australia’s science agency once more finds electricity from solar and wind is the cheapest option – but the data is yet again being cherrypicked Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Twice a year – once in draft form and then again in its final iteration – the CSIRO releases a report about the costs of electricity generation. Twice a year, thanks to the deep politicisation of the energy and climate issue in Australia, this highly technical report gets cherrypicked to generate whatever headline serves a political point the best. Sign up to get climate and environment editor Adam Morton’s Clear Air column as a free newsletter",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
+   "source": "The Guardian",
+   "published": "2026-12-08T23:00:51Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/43d49a4cee57bfbc1c6335a0564f9104cb418bb2/498_0_5021_4016/master/5021.jpg?width=700&quality=85&auto=format&fit=max&s=aea94a6e7ebef6d186d9edbc9d87fa89",
+   "location": {
+    "name": "Australia",
+    "country": "Australia",
+    "lat": -25.3,
+    "lon": 133.8,
+    "precision": "country"
+   },
+   "score": 0.254,
+   "coverage": [],
+   "rank": 10
+  }
+ ]
+}
