@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:55:48Z",
+ "generated_at": "2026-12-17T12:42:43Z",
  "items": [
   {
    "key": "usd_cny",
@@ -47,10 +47,10 @@
    "kind": "rate",
    "decimals": 2,
    "unit": "%",
-   "value": 4.84,
-   "change": -0.02,
-   "change_pct": -0.4115,
-   "as_of": "2026-12-15",
+   "value": 4.9,
+   "change": 0.06,
+   "change_pct": 1.2397,
+   "as_of": "2026-12-16",
    "source": "US Treasury"
   },
   {
@@ -73,9 +73,9 @@
    "kind": "price",
    "decimals": 2,
    "unit": "index",
-   "value": 6926.879883,
-   "change": 33.419922,
-   "change_pct": 0.4848,
+   "value": 6974.080078,
+   "change": 80.620117,
+   "change_pct": 1.1695,
    "as_of": "2026-12-16",
    "source": "Yahoo Finance"
   },
@@ -86,10 +86,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per barrel",
-   "value": 77.949997,
-   "change": 1.869995,
-   "change_pct": 2.4579,
-   "as_of": "2026-12-16",
+   "value": 79.639999,
+   "change": 1.300003,
+   "change_pct": 1.6594,
+   "as_of": "2026-12-17",
    "source": "Yahoo Finance"
   },
   {
@@ -99,10 +99,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per barrel",
-   "value": 84.089996,
-   "change": 0.919998,
-   "change_pct": 1.1062,
-   "as_of": "2026-12-16",
+   "value": 86.389999,
+   "change": 0.209999,
+   "change_pct": 0.2437,
+   "as_of": "2026-12-17",
    "source": "Yahoo Finance"
   },
   {
@@ -112,10 +112,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per troy ounce",
-   "value": 3637.199951,
-   "change": -100.900146,
-   "change_pct": -2.6992,
-   "as_of": "2026-12-16",
+   "value": 3703.800049,
+   "change": 65.0,
+   "change_pct": 1.7863,
+   "as_of": "2026-12-17",
    "source": "Yahoo Finance, COMEX"
   },
   {
@@ -125,10 +125,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$",
-   "value": 42741.339844,
-   "change": -1493.054688,
-   "change_pct": -3.3753,
-   "as_of": "2026-12-16",
+   "value": 45700.460938,
+   "change": 1711.921875,
+   "change_pct": 3.8917,
+   "as_of": "2026-12-17",
    "source": "Yahoo Finance"
   }
  ]
