@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:45:26Z",
+ "generated_at": "2026-12-20T11:52:00Z",
  "items": [
   {
    "key": "usd_cny",
@@ -86,9 +86,9 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per barrel",
-   "value": 81.25,
-   "change": -0.260002,
-   "change_pct": -0.319,
+   "value": 80.690002,
+   "change": -0.82,
+   "change_pct": -1.006,
    "as_of": "2026-12-18",
    "source": "Yahoo Finance"
   },
@@ -99,9 +99,9 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per barrel",
-   "value": 90.019997,
-   "change": 0.359993,
-   "change_pct": 0.4015,
+   "value": 87.800003,
+   "change": -1.860001,
+   "change_pct": -2.0745,
    "as_of": "2026-12-18",
    "source": "Yahoo Finance"
   },
@@ -125,10 +125,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$",
-   "value": 47185.179688,
-   "change": 1482.351562,
-   "change_pct": 3.2435,
-   "as_of": "2026-12-19",
+   "value": 46489.121094,
+   "change": -557.71875,
+   "change_pct": -1.1855,
+   "as_of": "2026-12-20",
    "source": "Yahoo Finance"
   }
  ]
