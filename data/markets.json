@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:55:58Z",
+ "generated_at": "2026-12-31T14:10:23Z",
  "items": [
   {
    "key": "usd_cny",
@@ -8,10 +8,10 @@
    "kind": "price",
    "decimals": 4,
    "unit": "¥ per $1",
-   "value": 6.6726,
+   "value": 6.6621,
    "change": -0.0105,
-   "change_pct": -0.1571,
-   "as_of": "2026-12-29",
+   "change_pct": -0.1574,
+   "as_of": "2026-12-30",
    "source": "ECB via Frankfurter"
   },
   {
@@ -21,10 +21,10 @@
    "kind": "price",
    "decimals": 4,
    "unit": "€ per $1",
-   "value": 0.93791,
-   "change": 0.00132,
-   "change_pct": 0.1409,
-   "as_of": "2026-12-29",
+   "value": 0.94366,
+   "change": 0.00575,
+   "change_pct": 0.6131,
+   "as_of": "2026-12-30",
    "source": "ECB via Frankfurter"
   },
   {
@@ -37,7 +37,7 @@
    "value": 4.14,
    "change": 0.0,
    "change_pct": 0.0,
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-30",
    "source": "New York Fed"
   },
   {
@@ -47,10 +47,10 @@
    "kind": "rate",
    "decimals": 2,
    "unit": "%",
-   "value": 5.07,
-   "change": 0.03,
-   "change_pct": 0.5952,
-   "as_of": "2026-12-29",
+   "value": 5.06,
+   "change": -0.01,
+   "change_pct": -0.1972,
+   "as_of": "2026-12-30",
    "source": "US Treasury"
   },
   {
@@ -73,10 +73,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "index",
-   "value": 7393.399902,
-   "change": -25.570312,
-   "change_pct": -0.3447,
-   "as_of": "2026-12-29",
+   "value": 7331.439941,
+   "change": -61.959961,
+   "change_pct": -0.838,
+   "as_of": "2026-12-30",
    "source": "Yahoo Finance"
   },
   {
@@ -86,10 +86,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per barrel",
-   "value": 76.860001,
-   "change": -2.07,
-   "change_pct": -2.6226,
-   "as_of": "2026-12-30",
+   "value": 80.709999,
+   "change": 4.349998,
+   "change_pct": 5.6967,
+   "as_of": "2026-12-31",
    "source": "Yahoo Finance"
   },
   {
@@ -99,10 +99,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per barrel",
-   "value": 85.309998,
-   "change": -4.060005,
-   "change_pct": -4.5429,
-   "as_of": "2026-12-30",
+   "value": 89.029999,
+   "change": 2.0,
+   "change_pct": 2.2981,
+   "as_of": "2026-12-31",
    "source": "Yahoo Finance"
   },
   {
@@ -112,10 +112,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$ per troy ounce",
-   "value": 3541.100098,
-   "change": -23.099854,
-   "change_pct": -0.6481,
-   "as_of": "2026-12-30",
+   "value": 3564.0,
+   "change": 30.399902,
+   "change_pct": 0.8603,
+   "as_of": "2026-12-31",
    "source": "Yahoo Finance, COMEX"
   },
   {
@@ -125,10 +125,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$",
-   "value": 48686.421875,
-   "change": 653.34375,
-   "change_pct": 1.3602,
-   "as_of": "2026-12-30",
+   "value": 50912.859375,
+   "change": 974.65625,
+   "change_pct": 1.9517,
+   "as_of": "2026-12-31",
    "source": "Yahoo Finance"
   }
  ]
