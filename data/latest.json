@@ -1,67 +1,18 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T14:45:42Z",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T13:20:24Z",
  "window_hours": 24,
  "per_field": 20,
  "items": [
   {
-   "id": "51e7d94542",
-   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-   "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "id": "a2c324bd1b",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
    "source": "BBC News",
-   "published": "2026-12-31T18:24:38Z",
-   "category": "politics",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
-   "location": {
-    "name": "Havana",
-    "country": "Cuba",
-    "lat": 23.11,
-    "lon": -82.37,
-    "precision": "city"
-   },
-   "score": 15.564,
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-     "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law that targeted the Communist party, and that free speech experts say is a blatant violation of the first amendment unlikely to withstand legal scrutiny. On Thursday, Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with that party who tries to overthrow the government of the United States.",
-     "published": "2027-01-01T01:02:27Z"
-    },
-    {
-     "source": "Financial Times",
-     "title": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
-     "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-     "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
-     "published": "2027-01-01T05:00:19Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Trump raises Castro family on Cuba",
-     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-     "summary": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Castro family, which has dominated Cuba's communist leadership since Fidel Castro led the 1959 revolution. Dr. Andrew Smith, Director of the University of New Hampshire Survey Center, shares further insights.",
-     "published": "2027-01-01T13:03:19Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-     "summary": "Cuba has stressed that the US should respect Havana's sovereignty and international law.",
-     "published": "2027-01-01T10:37:01Z"
-    }
-   ],
-   "rank": 1
-  },
-  {
-   "id": "053b0877ad",
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-   "source": "BBC News",
-   "published": "2026-12-31T17:05:15Z",
+   "published": "2027-01-01T18:47:19Z",
    "category": "conflict",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
    "location": {
     "name": "Tehran",
     "country": "Iran",
@@ -69,47 +20,166 @@
     "lon": 51.39,
     "precision": "city"
    },
-   "score": 12.37,
+   "score": 27.198,
    "coverage": [
     {
      "source": "NPR",
-     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-     "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
-     "published": "2027-01-01T12:23:19Z"
+     "title": "Trump to hold news conference on renewed attacks on Iran",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+     "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+     "published": "2027-01-02T13:06:16Z"
     },
     {
-     "source": "Al Jazeera",
-     "title": "Iran to host meeting with five regional countries: Why it matters",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
-     "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-     "published": "2027-01-01T13:20:02Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-     "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran.",
-     "published": "2026-12-31T17:05:15Z"
+     "source": "France 24",
+     "title": "Iran: US and Israel escalate war with major new strikes",
+     "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+     "summary": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The attacks hit at least 27 of Iran's 31 provinces. Iran's health ministry says nearly 100 people have been killed and 389 wounded. Tehran has retaliated with missile and drone attacks across the region, while its Revolutionary Guards have rejected US allegations that Iran was developing chemical weapons and plotting to assassinate American leaders.",
+     "published": "2027-01-02T12:57:10Z"
     },
     {
      "source": "Financial Times",
-     "title": "Trump says ‘nothing imminent’ on Iran",
-     "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-     "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
-     "published": "2027-01-01T02:55:23Z"
+     "title": "Trump’s Iran strikes deepen rift with western allies",
+     "url": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+     "summary": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+     "published": "2027-01-02T12:15:03Z"
+    },
+    {
+     "source": "Al Jazeera",
+     "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+     "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+     "summary": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
+     "published": "2027-01-02T12:36:43Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+     "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that consisted of 572 words – 56 of which were entirely in capital letters – and three exclamation marks.",
+     "published": "2027-01-02T02:24:40Z"
     }
    ],
    "rank": 1
   },
   {
+   "id": "0c570504bf",
+   "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+   "summary": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
+   "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+   "source": "France 24",
+   "published": "2027-01-02T07:01:22Z",
+   "category": "conflict",
+   "image": "https://s.france24.com/media/display/55e748f0-06a8-11f2-836e-59ec80bf33d0/w:1024/p:16x9/capture-3b919433.jpg",
+   "location": {
+    "name": "Jerusalem",
+    "country": "Israel",
+    "lat": 31.77,
+    "lon": 35.21,
+    "precision": "city"
+   },
+   "score": 11.858,
+   "coverage": [
+    {
+     "source": "Al Jazeera",
+     "title": "World reacts to renewed US-Israeli attacks on Iran",
+     "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+     "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+     "published": "2027-01-02T11:19:59Z"
+    },
+    {
+     "source": "BBC News",
+     "title": "How fresh attacks on Iran by US and Israel have unfolded",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+     "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+     "published": "2027-01-02T11:15:04Z"
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "id": "3e31e14a9a",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "source": "BBC News",
+   "published": "2027-01-01T18:18:02Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "location": {
+    "name": "Havana",
+    "country": "Cuba",
+    "lat": 23.11,
+    "lon": -82.37,
+    "precision": "city"
+   },
+   "score": 9.803,
+   "coverage": [
+    {
+     "source": "NPR",
+     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+     "published": "2027-01-02T03:38:24Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "summary": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic Republican defeats in congressional elections with an outburst of military adventurism, ordering a bombing raid on the Port of Havana, the first US military action against Cuba in 65 years, and a new round of airstrikes on Iran , just hours before victorious Democrats take control of both legislative chambers on Sunday.",
+     "published": "2027-01-02T09:01:35Z"
+    },
+    {
+     "source": "Financial Times",
+     "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+     "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+     "published": "2027-01-01T21:57:45Z"
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "id": "e6033463de",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+   "source": "BBC News",
+   "published": "2027-01-02T03:28:53Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+   "location": {
+    "name": "Washington DC",
+    "country": "United States",
+    "lat": 38.9,
+    "lon": -77.04,
+    "precision": "city"
+   },
+   "score": 8.316,
+   "coverage": [
+    {
+     "source": "France 24",
+     "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
+     "url": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
+     "summary": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai.",
+     "published": "2027-01-02T10:42:26Z"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+     "summary": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says When Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a rightwing remake of the US’s laws. Instead, the 119th Congress concluded two years later with a stark rebuke of the president and a trail of unmet campaign promises. While the president had success in whipping Republicans to quickly approve a sweeping domestic policy bill that paid for his mass deportation campaign and extended tax cuts, his interest in Congress waned afterwards, as he focused on expanding his own powers at home and waging conflict abroad without consulting the legislative branch.",
+     "published": "2027-01-02T11:00:47Z"
+    }
+   ],
+   "rank": 4
+  },
+  {
    "id": "f203de9d8d",
-   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
    "source": "BBC News",
-   "published": "2026-12-31T14:46:28Z",
-   "category": "conflict",
+   "published": "2027-01-01T17:37:50Z",
+   "category": "society",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
    "location": {
     "name": "Kashmir",
@@ -118,116 +188,32 @@
     "lon": 74.8,
     "precision": "city"
    },
-   "score": 12.329,
+   "score": 8.149,
    "coverage": [
     {
-     "source": "Al Jazeera",
-     "title": "Indian-administered Kashmir mourns avalanche victims",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-     "summary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-     "published": "2027-01-01T12:01:22Z"
+     "source": "NPR",
+     "title": "Avalanches kill dozens in the Indian Himalayas",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+     "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+     "published": "2027-01-01T23:13:48Z"
     },
     {
      "source": "The Guardian",
-     "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
-     "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
-     "summary": "Dozens missing after Himalayan avalanche kills at least 30. Plus, a powerful storm batters California At least 30 people have died and dozens more remain missing after an avalanche struck Gund Gul Sheikh village in the remote Gurez valley of Indian-administered Kashmir. The avalanche on Thursday buried several homes, raising fears that the death toll is likely to increase. The village had already been cut off by heavy snowfall for several days.",
-     "published": "2027-01-01T09:47:06Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Avalache in Indian Kashmir buries Himalaya village",
-     "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-     "summary": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avalanche is believed to have struck several days ago, but authorities only learned of the disaster after survivors managed to reach an area with phone coverage and call for help. Monte Francis has the latest.",
-     "published": "2027-01-01T09:28:10Z"
-    }
-   ],
-   "rank": 2
-  },
-  {
-   "id": "3d7a537499",
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-   "source": "BBC News",
-   "published": "2026-12-31T20:15:31Z",
-   "category": "conflict",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-   "location": {
-    "name": "Kharkiv",
-    "country": "Ukraine",
-    "lat": 49.99,
-    "lon": 36.23,
-    "precision": "city"
-   },
-   "score": 9.999,
-   "coverage": [
-    {
-     "source": "France 24",
-     "title": "Six civilians killed in Ukraine truce",
-     "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-     "summary": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more lasting de-escalation. Shirli Sitbon reports.",
-     "published": "2027-01-01T11:44:04Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-     "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of yet more Russian attacks to come at the end of a 48-hour holiday ceasefire. Despite the pause, Ukraine reported that Russian drones struck Kharkiv twice in a violation of the ceasefire.",
-     "published": "2026-12-31T22:45:18Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "Ukraine reports six civilians killed during new year truce with Russia",
-     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-     "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
-     "published": "2027-01-01T10:43:59Z"
-    }
-   ],
-   "rank": 3
-  },
-  {
-   "id": "8c34f32a77",
-   "title": "Powerful storm batters California",
-   "summary": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed that tornado-strength winds touched down in Altadena, northeast of Los Angeles, on Thursday. Caitlin Brown reports.",
-   "url": "https://www.france24.com/en/powerful-storm-batters-california",
-   "source": "France 24",
-   "published": "2026-12-31T22:02:03Z",
-   "category": "environment",
-   "image": "https://s.france24.com/media/display/b08c87cc-05e3-11f2-801a-59ec80bf33d0/w:1024/p:16x9/EN-20270101-132456-132613-CS.jpg",
-   "location": {
-    "name": "California",
-    "country": "United States",
-    "lat": 36.78,
-    "lon": -119.42,
-    "precision": "city"
-   },
-   "score": 8.59,
-   "coverage": [
-    {
-     "source": "BBC News",
-     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-     "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-     "published": "2027-01-01T02:52:11Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "California starts new year drenched by powerful winter storm",
-     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-     "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday.",
-     "published": "2027-01-01T13:40:16Z"
+     "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+     "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+     "summary": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing.",
+     "published": "2027-01-01T18:28:40Z"
     }
    ],
    "rank": 1
   },
   {
    "id": "f712e67b9f",
-   "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
    "source": "BBC News",
-   "published": "2027-01-01T08:36:29Z",
+   "published": "2027-01-01T22:20:53Z",
    "category": "politics",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
    "location": {
@@ -237,437 +223,17 @@
     "lon": 34.47,
     "precision": "city"
    },
-   "score": 7.9,
-   "coverage": [
-    {
-     "source": "France 24",
-     "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
-     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-     "summary": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
-     "published": "2027-01-01T13:34:34Z"
-    },
-    {
-     "source": "Al Jazeera",
-     "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-     "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-     "published": "2027-01-01T12:54:02Z"
-    }
-   ],
-   "rank": 2
-  },
-  {
-   "id": "cd59a89dc0",
-   "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-   "summary": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
-   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o",
-   "source": "BBC News",
-   "published": "2027-01-01T03:16:07Z",
-   "category": "politics",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/03df/live/592bb830-05df-11f2-8a05-a59d269f810f.jpg",
-   "location": {
-    "name": "Switzerland",
-    "country": "Switzerland",
-    "lat": 46.82,
-    "lon": 8.23,
-    "precision": "country"
-   },
-   "score": 7.605,
-   "coverage": [
-    {
-     "source": "France 24",
-     "title": "Crans Montana: Swiss bar fire remembered one year on",
-     "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-     "summary": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults celebrating the New Year. While authorities initially promised a swift investigation, the case has since grown into a sprawling legal process, involving more than 40,000 pages of evidence, over 300 plaintiffs and more than 100 lawyers. Ophelie Jacobson reports.",
-     "published": "2027-01-01T09:30:32Z"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-     "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
-     "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity.",
-     "published": "2027-01-01T13:49:01Z"
-    }
-   ],
-   "rank": 3
-  },
-  {
-   "id": "8020f86b46",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-   "summary": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said.",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-   "source": "The Guardian",
-   "published": "2026-12-31T23:20:27Z",
-   "category": "economy",
-   "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=f3e681f68d15406b21ad3747bd4b6317",
-   "location": {
-    "name": "Canada",
-    "country": "Canada",
-    "lat": 56.13,
-    "lon": -106.35,
-    "precision": "country"
-   },
-   "score": 7.59,
-   "coverage": [
-    {
-     "source": "Al Jazeera",
-     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-     "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-     "published": "2027-01-01T14:16:47Z"
-    },
-    {
-     "source": "Financial Times",
-     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-     "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-     "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
-     "published": "2027-01-01T03:19:36Z"
-    }
-   ],
-   "rank": 1
-  },
-  {
-   "id": "5e46dc9933",
-   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-   "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar.",
-   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
-   "source": "The Guardian",
-   "published": "2027-01-01T06:10:28Z",
-   "category": "conflict",
-   "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=700&quality=85&auto=format&fit=max&s=5029fccf6eb5d384352549487c2349d2",
-   "location": {
-    "name": "Moscow",
-    "country": "Russia",
-    "lat": 55.76,
-    "lon": 37.62,
-    "precision": "city"
-   },
-   "score": 6.293,
-   "coverage": [
-    {
-     "source": "Al Jazeera",
-     "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-     "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-     "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
-     "published": "2027-01-01T12:52:59Z"
-    },
-    {
-     "source": "France 24",
-     "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-     "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
-     "summary": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates.",
-     "published": "2027-01-01T06:10:28Z"
-    }
-   ],
-   "rank": 4
-  },
-  {
-   "id": "47de9aa4f1",
-   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-   "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks.",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-   "source": "The Guardian",
-   "published": "2027-01-01T09:18:00Z",
-   "category": "technology",
-   "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=700&quality=85&auto=format&fit=max&s=e030b85d0e1c0f19a5066cc8d53dbaf7",
-   "location": {
-    "name": "Beijing",
-    "country": "China",
-    "lat": 39.9,
-    "lon": 116.4,
-    "precision": "city"
-   },
-   "score": 5.068,
-   "coverage": [
-    {
-     "source": "Financial Times",
-     "title": "China calls on AI developers to ‘control extreme risks’",
-     "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
-     "summary": "Beijing publishes draft of its first comprehensive law governing the technology",
-     "published": "2027-01-01T09:18:00Z"
-    }
-   ],
-   "rank": 1
-  },
-  {
-   "id": "24809cbc96",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-   "source": "BBC News",
-   "published": "2027-01-01T04:10:27Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "country"
-   },
-   "score": 5.062,
-   "coverage": [
-    {
-     "source": "Financial Times",
-     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-     "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
-     "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
-     "published": "2027-01-01T11:00:09Z"
-    }
-   ],
-   "rank": 2
-  },
-  {
-   "id": "c69a1d531a",
-   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
-   "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-   "source": "NPR",
-   "published": "2027-01-01T11:50:49Z",
-   "category": "society",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5107x2873+0+266/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2Fc5%2Fce4c363e4d3c83afc1f3c9c653f0%2Fap27001356556472.jpg",
-   "location": {
-    "name": "Vatican",
-    "country": "Vatican City",
-    "lat": 41.9,
-    "lon": 12.45,
-    "precision": "city"
-   },
-   "score": 4.222,
-   "coverage": [
-    {
-     "source": "Al Jazeera",
-     "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-     "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-     "published": "2027-01-01T13:25:57Z"
-    }
-   ],
-   "rank": 1
-  },
-  {
-   "id": "474e49f92a",
-   "title": "The year ahead: What the world can expect in 2027",
-   "summary": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-   "source": "NPR",
-   "published": "2027-01-01T05:00:00Z",
-   "category": "conflict",
-   "image": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=adc959ec8be80b27e6e78279d1f40a1a",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "country"
-   },
-   "score": 4.022,
+   "score": 4.63,
    "coverage": [
     {
      "source": "The Guardian",
-     "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-     "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-     "summary": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And the trend is only expected to continue in 2027, according to industry analysts and the companies that operate those marketplaces.",
-     "published": "2027-01-01T11:00:17Z"
+     "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
+     "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
+     "summary": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children in Gaza before winning a House seat in New Jersey , says he intends to use Congress’s oversight powers to test whether US weapons transfers to Israel comply with US and international law – and hopes to lead a congressional delegation into the Gaza Strip itself. In an interview with the Guardian weeks before he is sworn in, Hamawy said Benjamin Netanyahu’s removal as Israel’s prime minister was “an opportunity” but would do little for Gaza’s civilians without a change in policy.",
+     "published": "2027-01-02T12:00:48Z"
     }
    ],
-   "rank": 5
-  },
-  {
-   "id": "504fad2067",
-   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-   "source": "BBC News",
-   "published": "2027-01-01T01:08:55Z",
-   "category": "conflict",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
-   "location": {
-    "name": "San Francisco",
-    "country": "United States",
-    "lat": 37.77,
-    "lon": -122.42,
-    "precision": "city"
-   },
-   "score": 3.936,
-   "coverage": [
-    {
-     "source": "The Guardian",
-     "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
-     "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
-     "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury.",
-     "published": "2027-01-01T03:16:35Z"
-    }
-   ],
-   "rank": 6
-  },
-  {
-   "id": "23e0e31f70",
-   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-   "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T06:26:05Z",
-   "category": "politics",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c49b/live/05531290-fa3f-11f1-83aa-1be806eb3ef7.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 3.154,
-   "coverage": [
-    {
-     "source": "BBC News",
-     "title": "What do teens think about UK plan for smoke-free generation",
-     "url": "https://www.bbc.co.uk/news/videos/c6vg22dqe8eyo",
-     "summary": "What do teens think about UK plan for smoke-free generation",
-     "published": "2027-01-01T06:26:05Z"
-    }
-   ],
-   "rank": 4
-  },
-  {
-   "id": "9b4f7b8553",
-   "title": "AI giants must rapidly report safety breaches under US states’ new laws",
-   "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
-   "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T11:17:08Z",
-   "category": "technology",
-   "image": null,
-   "location": {
-    "name": "New York",
-    "country": "United States",
-    "lat": 40.71,
-    "lon": -74.01,
-    "precision": "city"
-   },
-   "score": 2.328,
-   "coverage": [],
-   "rank": 2
-  },
-  {
-   "id": "4fdcf4788e",
-   "title": "Why has the US banned Chinese cars?",
-   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-   "source": "BBC News",
-   "published": "2026-12-31T15:16:36Z",
-   "category": "society",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-   "location": {
-    "name": "China",
-    "country": "China",
-    "lat": 35.86,
-    "lon": 104.2,
-    "precision": "country"
-   },
-   "score": 2.292,
-   "coverage": [],
-   "rank": 2
-  },
-  {
-   "id": "9ff52a3685",
-   "title": "UN tax chief pushes for global deal on digital services",
-   "summary": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
-   "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T05:00:09Z",
-   "category": "economy",
-   "image": null,
-   "location": {
-    "name": "China",
-    "country": "China",
-    "lat": 35.86,
-    "lon": 104.2,
-    "precision": "country"
-   },
-   "score": 2.27,
-   "coverage": [],
-   "rank": 3
-  },
-  {
-   "id": "ca3236091d",
-   "title": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
-   "summary": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country.",
-   "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-   "source": "France 24",
-   "published": "2027-01-01T14:39:32Z",
-   "category": "environment",
-   "image": "https://s.france24.com/media/display/7996e238-057c-11f2-b062-59ec80bf33d0/w:1024/p:16x9/f5d58de325301e030e6ebb6445a55ffc6e817119.jpg",
-   "location": {
-    "name": "France",
-    "country": "France",
-    "lat": 46.23,
-    "lon": 2.21,
-    "precision": "country"
-   },
-   "score": 1.998,
-   "coverage": [],
-   "rank": 2
-  },
-  {
-   "id": "9b5a1a8e0d",
-   "title": "Energy bills rise for millions as price cap jumps by 26%",
-   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-   "source": "BBC News",
-   "published": "2027-01-01T10:43:50Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 1.941,
-   "coverage": [],
-   "rank": 4
-  },
-  {
-   "id": "685b4655ed",
-   "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
-   "summary": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
-   "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-   "source": "France 24",
-   "published": "2027-01-01T14:33:31Z",
-   "category": "technology",
-   "image": "https://s.france24.com/media/display/1609402c-0521-11f2-8b9a-59ec80bf33d0/w:1024/p:16x9/geminitheft.jpg",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "United States",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "city"
-   },
-   "score": 1.933,
-   "coverage": [],
-   "rank": 3
-  },
-  {
-   "id": "5cc433e592",
-   "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-   "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T13:54:17Z",
-   "category": "conflict",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-13.49.40-1798811484.png?resize=1200%2C675",
-   "location": {
-    "name": "Istanbul",
-    "country": "Turkey",
-    "lat": 41.01,
-    "lon": 28.98,
-    "precision": "city"
-   },
-   "score": 1.922,
-   "coverage": [],
-   "rank": 7
+   "rank": 1
   },
   {
    "id": "04cdca0372",
@@ -675,7 +241,7 @@
    "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces.",
    "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
    "source": "The Guardian",
-   "published": "2027-01-01T10:45:20Z",
+   "published": "2027-01-01T15:49:49Z",
    "category": "conflict",
    "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=700&quality=85&auto=format&fit=max&s=bca86d65c6eded7f2eded022293adc1c",
    "location": {
@@ -685,19 +251,143 @@
     "lon": 21.76,
     "precision": "country"
    },
-   "score": 1.917,
-   "coverage": [],
-   "rank": 8
+   "score": 4.071,
+   "coverage": [
+    {
+     "source": "France 24",
+     "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+     "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple. And in Nigeria, the presidential campaign enters its final stretch ahead of the January 16 vote, with 18 candidates in the running, including incumbent Bola Tinubu and two other leading contenders.",
+     "published": "2027-01-01T21:31:53Z"
+    }
+   ],
+   "rank": 5
   },
   {
-   "id": "979883e1a5",
-   "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-   "summary": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
-   "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T13:46:44Z",
+   "id": "c6ef5d2264",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+   "source": "BBC News",
+   "published": "2027-01-01T13:49:01Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
+   "location": {
+    "name": "Switzerland",
+    "country": "Switzerland",
+    "lat": 46.82,
+    "lon": 8.23,
+    "precision": "country"
+   },
+   "score": 3.967,
+   "coverage": [
+    {
+     "source": "The Guardian",
+     "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+     "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+     "summary": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity.",
+     "published": "2027-01-01T13:49:01Z"
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "id": "5e46dc9933",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar.",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "source": "The Guardian",
+   "published": "2027-01-01T13:26:36Z",
+   "category": "conflict",
+   "image": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=700&quality=85&auto=format&fit=max&s=5029fccf6eb5d384352549487c2349d2",
+   "location": {
+    "name": "Moscow",
+    "country": "Russia",
+    "lat": 55.76,
+    "lon": 37.62,
+    "precision": "city"
+   },
+   "score": 3.38,
+   "coverage": [
+    {
+     "source": "France 24",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "summary": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely held.",
+     "published": "2027-01-01T21:59:01Z"
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "id": "616f10f199",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+   "source": "BBC News",
+   "published": "2027-01-01T21:48:47Z",
+   "category": "environment",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
+   "location": {
+    "name": "Los Angeles",
+    "country": "United States",
+    "lat": 34.05,
+    "lon": -118.24,
+    "precision": "city"
+   },
+   "score": 2.155,
+   "coverage": [],
+   "rank": 1
+  },
+  {
+   "id": "19c9dcd23f",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+   "source": "BBC News",
+   "published": "2027-01-01T22:23:24Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ead6/live/a381fb50-04f5-11f2-b114-f7f97bf34b2c.jpg",
+   "location": {
+    "name": "Kashmir",
+    "country": "India",
+    "lat": 34.08,
+    "lon": 74.8,
+    "precision": "city"
+   },
+   "score": 2.047,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "b3602edd06",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+   "source": "BBC News",
+   "published": "2027-01-02T02:33:52Z",
    "category": "politics",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1920%2C1440",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+   "location": {
+    "name": "Myanmar",
+    "country": "Myanmar",
+    "lat": 21.91,
+    "lon": 95.96,
+    "precision": "country"
+   },
+   "score": 1.997,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "b0a5a07ae2",
+   "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+   "summary": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility among the world’s leading central banks, former senior policymakers at Threadneedle Street have warned. Four former officials at the UK central bank told the Guardian it was facing the toughest test of its inflation-fighting credentials among G7 institutions as the conflict in the Middle East rattles the global economy.",
+   "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+   "source": "The Guardian",
+   "published": "2027-01-02T13:00:48Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/1de633a37f63706bfa1bf28ef313ee24ceddf3a2/279_0_4874_3900/master/4874.jpg?width=700&quality=85&auto=format&fit=max&s=740520b2fdfba44a63f3a46e7e302180",
    "location": {
     "name": "United Kingdom",
     "country": "United Kingdom",
@@ -705,19 +395,279 @@
     "lon": -2.5,
     "precision": "country"
    },
-   "score": 1.86,
+   "score": 1.99,
+   "coverage": [],
+   "rank": 1
+  },
+  {
+   "id": "f42bc4a2a0",
+   "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+   "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T12:39:03Z",
+   "category": "society",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2259024305-1798892038.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Madrid",
+    "country": "Spain",
+    "lat": 40.42,
+    "lon": -3.7,
+    "precision": "city"
+   },
+   "score": 1.986,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "941fd9932b",
+   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+   "summary": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business customers. It is understood that executives have told officials that being able to offer commodity hedging products – which are typically sold by investment banks to protect businesses from price fluctuations – will help level the playing field against UK bank rivals.",
+   "url": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+   "source": "The Guardian",
+   "published": "2027-01-02T09:00:43Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=700&quality=85&auto=format&fit=max&s=834f71699d24e31aae24b57f910220da",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.935,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "bff70f44e0",
+   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+   "summary": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures show Drivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows. As the 12 days of Christmas count down, evidence has emerged that lords may indeed be leaping the red lights and ladies dancing past the speed limit.",
+   "url": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+   "source": "The Guardian",
+   "published": "2027-01-02T10:00:46Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/35d838c6fc7b5e20dfc85f5e6a202029ff0451e3/0_0_2883_2307/master/2883.jpg?width=700&quality=85&auto=format&fit=max&s=0a9774e582e484b9ca68eb5f60e5435d",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.899,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "b50caba2b5",
+   "title": "Explosions rock Tehran and other Iranian cities",
+   "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+   "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-01T23:02:04Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "Tehran",
+    "country": "Iran",
+    "lat": 35.69,
+    "lon": 51.39,
+    "precision": "city"
+   },
+   "score": 1.877,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "466406a506",
+   "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+   "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holiday; the first kill by a humanoid robot; and a US president impervious to the global clamour for guardrails. These are just some of the forecasts for how AI could jolt the world off its axis and reshape lives in 2027. Five years after the launch of ChatGPT, this is the year in which Elon Musk claims AI will “exceed almost all (maybe all) humans at everything” and the Anthropic co-founder Dario Amodei promises will herald “incredible discoveries in biology and medicine”. It is also the year that Mustafa Suleyman, the chief executive of Microsoft AI, warns will yield a “serious loss of control incident” and a human versus AI struggle that will be “the greatest challenge our species has ever faced”.",
+   "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+   "source": "The Guardian",
+   "published": "2027-01-02T06:00:43Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/f4912ff32cad9a6f9622b352439fc51ef1ea2103/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=2fce4b9e543473a2c86fe55367782fba",
+   "location": {
+    "name": "San Francisco",
+    "country": "United States",
+    "lat": 37.77,
+    "lon": -122.42,
+    "precision": "city"
+   },
+   "score": 1.872,
+   "coverage": [],
+   "rank": 1
+  },
+  {
+   "id": "b8bd73f62f",
+   "title": "Turbulent times for farming and environment - but what's ahead?",
+   "summary": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo",
+   "source": "BBC News",
+   "published": "2027-01-02T06:50:25Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d6d3/live/563c48a0-fad7-11f1-9a3b-5d1eca5dc5f4.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.863,
+   "coverage": [],
+   "rank": 1
+  },
+  {
+   "id": "05d56de54d",
+   "title": "Pay-as-you-go solar soars across sub-Saharan Africa in ‘tipping point’ for energy access",
+   "summary": "Rapid growth of affordable off-grid plans helps bring electricity to millions of homes and businesses in region In the north-west corner of Kenya, darkness falls in the early evening. For most of those living beyond the stretch of the country’s national electricity grid, the only sources of light are candles, kerosene lamps and the short-lived beams from battery-powered torches. At a salon run by Conjestina Akal Apetetet, 29, sunset would mean the end of opening hours too. Braiding hair requires good light, and relying on small torches “did not help much”, she said. Today, she is one of more than 1.3 million Kenyans using pay-as-you-go solar panels to power their lives after dark.",
+   "url": "https://www.theguardian.com/environment/2027/jan/02/pay-as-you-go-solar-power-kenya-sub-saharan-africa-energy-access",
+   "source": "The Guardian",
+   "published": "2027-01-02T10:00:46Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/b9fffb672ff42c030cb16250434d7f8c4eb26064/1042_0_5840_4672/master/5840.jpg?width=700&quality=85&auto=format&fit=max&s=8f352a70a878fc5ef60b10fcd4c7c7cc",
+   "location": {
+    "name": "Kenya",
+    "country": "Kenya",
+    "lat": -0.02,
+    "lon": 37.91,
+    "precision": "country"
+   },
+   "score": 1.843,
    "coverage": [],
    "rank": 5
   },
   {
-   "id": "f0c9effff9",
-   "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
-   "summary": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
-   "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+   "id": "b08c322904",
+   "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+   "summary": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T11:54:55Z",
+   "category": "society",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798890821.jpg?resize=1920%2C1080&quality=80",
+   "location": {
+    "name": "Doha",
+    "country": "Qatar",
+    "lat": 25.29,
+    "lon": 51.53,
+    "precision": "city"
+   },
+   "score": 1.79,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "024e198635",
+   "title": "The human touch: AI backlash fuels trend for hand-crafted ‘love-worn’ look",
+   "summary": "Clothing that looks human-made and worn by an actual person will be increasingly desirable this year If your new year resolutions included ironing or finally taking that pile of washing to the dry cleaner, you may want to rethink them. For 2027, clothes that look lived in rather than pristine are gearing up to be one of fashion’s biggest trends. From creases and stained cuffs to scuffed leathers and ripped hems, this year clothing comes with a sense of unvarnished realness. The trend is being fuelled by a wider backlash to AI. In an era of deepfakes, clothing that looks human-made and worn by an actual person is becoming increasingly desirable.",
+   "url": "https://www.theguardian.com/fashion/2027/jan/03/ai-backlash-fashion-trend-human",
+   "source": "The Guardian",
+   "published": "2027-01-02T13:00:49Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/a87ab3156bd497e07bae4a65e5b3494ba28e884c/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=dcb480afa72813d205be00452ca44066",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.772,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "916ac3fdaf",
+   "title": "Truck explosion in New York City injures eight people",
+   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "source": "BBC News",
+   "published": "2027-01-01T20:38:39Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "location": {
+    "name": "New York",
+    "country": "United States",
+    "lat": 40.71,
+    "lon": -74.01,
+    "precision": "city"
+   },
+   "score": 1.766,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "2c09629aed",
+   "title": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+   "summary": "Where once fumes filled the air, most journeys in French capital are now on foot. What’s the secret of its success? In 1971 France’s then president, Georges Pompidou, declared that Paris “must adapt to the car”. Boulevards became snarling traffic jams, the right bank of the Seine was turned into a roaring urban expressway, and the city was condemned to choke on its own exhaust. Just over half a century later, it has quietly transformed itself into the walking capital of the world’s major metropolises. According to a comparative study of seven world cities , published in September by the Paris urbanism agency Apur, 56% of all journeys within Paris city limits are undertaken entirely on foot.",
+   "url": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+   "source": "The Guardian",
+   "published": "2027-01-02T08:00:43Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/d59eb1fc3e550a7b63a6e0e5309049edd8dc04c8/196_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=0bc9179c9ab59ba381210893aa641b22",
+   "location": {
+    "name": "Paris",
+    "country": "France",
+    "lat": 48.86,
+    "lon": 2.35,
+    "precision": "city"
+   },
+   "score": 1.717,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "d10beda0b8",
+   "title": "Brussels set to shake up EU copyright laws for the age of AI",
+   "summary": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+   "url": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
    "source": "Financial Times",
-   "published": "2027-01-01T05:00:19Z",
-   "category": "conflict",
+   "published": "2027-01-02T05:00:10Z",
+   "category": "technology",
    "image": null,
+   "location": {
+    "name": "Brussels",
+    "country": "Belgium",
+    "lat": 50.85,
+    "lon": 4.35,
+    "precision": "city"
+   },
+   "score": 1.695,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "482561c6bc",
+   "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+   "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+   "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
+   "source": "BBC News",
+   "published": "2027-01-02T07:42:58Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e8db/live/a117f820-febe-11f1-b629-6b90790b66f4.jpg",
+   "location": {
+    "name": "Jordan",
+    "country": "Jordan",
+    "lat": 30.59,
+    "lon": 36.24,
+    "precision": "country"
+   },
+   "score": 1.651,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "721eca1f7a",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+   "source": "BBC News",
+   "published": "2027-01-01T17:12:38Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
    "location": {
     "name": "Havana",
     "country": "Cuba",
@@ -725,9 +675,389 @@
     "lon": -82.37,
     "precision": "city"
    },
-   "score": 1.837,
+   "score": 1.606,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "8c59a08e28",
+   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+   "source": "BBC News",
+   "published": "2027-01-02T06:01:22Z",
+   "category": "conflict",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+   "location": {
+    "name": "Cuba",
+    "country": "Cuba",
+    "lat": 21.52,
+    "lon": -77.78,
+    "precision": "country"
+   },
+   "score": 1.598,
    "coverage": [],
    "rank": 9
+  },
+  {
+   "id": "5e273736c9",
+   "title": "America’s military supremacy is exposing the limits of its power",
+   "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T11:02:26Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517578-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878446.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.592,
+   "coverage": [],
+   "rank": 10
+  },
+  {
+   "id": "e62388aba1",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+   "source": "BBC News",
+   "published": "2027-01-02T11:21:44Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.584,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "bc7c9a9894",
+   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+   "summary": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund",
+   "url": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-02T05:00:30Z",
+   "category": "technology",
+   "image": null,
+   "location": {
+    "name": "Silicon Valley",
+    "country": "United States",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "city"
+   },
+   "score": 1.55,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "97d90bb18c",
+   "title": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+   "summary": "Vertical Aerospace is seeking a big investor to help it bring its electric aircraft into commercial service as competition intensifies Plane nerds love Cotswold airport. The bones of old passenger jets loom at the end of bucolic country lanes at a breaker’s yard. You can gawp at various rusting artefacts of Britain’s aviation history, from Buccaneer nuclear bombers to a Bristol Britannia airliner, or even get married in an old British Airways Boeing 747. But something entirely different has been catching the eye in recent months: an electric flying taxi buzzing through the air, hovering and dropping gently to the ground. The manufacturer Vertical Aerospace is testing constantly in the race to bring it to the world before its rivals.",
+   "url": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+   "source": "The Guardian",
+   "published": "2027-01-02T12:00:48Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/5830ad6b300a7da9139dfdf470a229a960ad1193/500_0_3760_3008/master/3760.jpg?width=700&quality=85&auto=format&fit=max&s=9004a93558271e14c5d7dec2a62ad55a",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.513,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "d78118109f",
+   "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+   "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more?",
+   "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+   "source": "The Guardian",
+   "published": "2027-01-01T15:00:23Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=700&quality=85&auto=format&fit=max&s=e4cdc2d562513ed04fcac10037f3dcb6",
+   "location": {
+    "name": "New York",
+    "country": "United States",
+    "lat": 40.71,
+    "lon": -74.01,
+    "precision": "city"
+   },
+   "score": 1.489,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "e461e92071",
+   "title": "UAE condemns 'unprovoked Iranian agression' after missile debris kills one",
+   "summary": "Inzamam Rashid is live from Dubai.",
+   "url": "https://www.france24.com/en/uae-condemns-unprovoked-iranian-agression-after-missile-debris-kills-one",
+   "source": "France 24",
+   "published": "2027-01-02T10:36:45Z",
+   "category": "conflict",
+   "image": "https://s.france24.com/media/display/6a8e15e0-0694-11f2-a578-595a5dbdf734/w:1024/p:16x9/EN-20270102-091236-091735-CS.jpg",
+   "location": {
+    "name": "Dubai",
+    "country": "United Arab Emirates",
+    "lat": 25.2,
+    "lon": 55.27,
+    "precision": "city"
+   },
+   "score": 1.443,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "7f0d2f0628",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+   "source": "BBC News",
+   "published": "2027-01-01T19:52:32Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+   "location": {
+    "name": "Texas",
+    "country": "United States",
+    "lat": 31.0,
+    "lon": -100.0,
+    "precision": "city"
+   },
+   "score": 1.422,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "92585f090c",
+   "title": "Australia is losing its love for the British backpacker",
+   "summary": "If Canberra gets its way, young Poms may have something to actually whinge about when travelling Down Under",
+   "url": "https://www.ft.com/content/3b161aa2-be97-45ca-9307-083b6530b174?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-02T05:00:39Z",
+   "category": "society",
+   "image": null,
+   "location": {
+    "name": "Canberra",
+    "country": "Australia",
+    "lat": -35.28,
+    "lon": 149.13,
+    "precision": "city"
+   },
+   "score": 1.406,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "bc3e4108a9",
+   "title": "Colombia’s president says strike on drug trafficking group kills 31",
+   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T09:48:13Z",
+   "category": "politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Colombia",
+    "country": "Colombia",
+    "lat": 4.57,
+    "lon": -74.3,
+    "precision": "country"
+   },
+   "score": 1.386,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "da6b881729",
+   "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas industries .",
+   "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "source": "The Guardian",
+   "published": "2027-01-02T08:00:45Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=700&quality=85&auto=format&fit=max&s=cae42a24afaa4e331723cc943759223a",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.373,
+   "coverage": [],
+   "rank": 8
+  },
+  {
+   "id": "f5f5c0116e",
+   "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+   "summary": "Entrepreneurs are taking their chances, spending on rent, machines and ingredients, and it’s paying off It’s been a hard few years for US small businesses. High inflation , ongoing tariffs , rising rent and competition with massive corporations has led optimism among small business owners to shrink . But the tough economic environment didn’t stop David Chae, 22, from opening his first brick-and-mortar matcha cafe on Boston ’s Newbury Street this year, after two years of running pop-ups out of a trailer he purchased in college.",
+   "url": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+   "source": "The Guardian",
+   "published": "2027-01-02T12:00:49Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/0cba5d3fd8c9f8230198d400722404b806670698/1094_556_6184_4948/master/6184.jpg?width=700&quality=85&auto=format&fit=max&s=6ee9bb3c035f36e296861b9b6b6076c0",
+   "location": {
+    "name": "Boston",
+    "country": "United States",
+    "lat": 42.36,
+    "lon": -71.06,
+    "precision": "city"
+   },
+   "score": 1.372,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "6bb4127533",
+   "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T09:43:48Z",
+   "category": "politics",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20260916__C8FG863__v3__HighRes__LebanonIsraelIranUsWar-1795281239.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Lebanon",
+    "country": "Lebanon",
+    "lat": 33.85,
+    "lon": 35.86,
+    "precision": "country"
+   },
+   "score": 1.325,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "e3bb41139d",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo",
+   "source": "BBC News",
+   "published": "2027-01-02T01:17:07Z",
+   "category": "science",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.32,
+   "coverage": [],
+   "rank": 4
+  },
+  {
+   "id": "c39129f173",
+   "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
+   "summary": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology (BoM) has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland.",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+   "source": "The Guardian",
+   "published": "2027-01-02T04:42:53Z",
+   "category": "environment",
+   "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=700&quality=85&auto=format&fit=max&s=207c600066cb02fb3ccbe5a4872134ce",
+   "location": {
+    "name": "Perth",
+    "country": "Australia",
+    "lat": -31.95,
+    "lon": 115.86,
+    "precision": "city"
+   },
+   "score": 1.32,
+   "coverage": [],
+   "rank": 2
+  },
+  {
+   "id": "99320bbb41",
+   "title": "Hakeem Jeffries calls for pause of advanced AI models",
+   "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+   "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-01T15:45:08Z",
+   "category": "technology",
+   "image": null,
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.317,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "67719de219",
+   "title": "Iran war reignited with new strikes from US and Israel",
+   "summary": "Sina Azodi, Director of the Middle East Studies program at George Washington University, is our guest.",
+   "url": "https://www.france24.com/en/iran-war-reignited-with-new-strikes-from-us-and-israel",
+   "source": "France 24",
+   "published": "2027-01-02T10:19:49Z",
+   "category": "conflict",
+   "image": "https://s.france24.com/media/display/d2d6e496-0695-11f2-8781-595a5dbdf734/w:1024/p:16x9/capture-b77d435a.jpg",
+   "location": {
+    "name": "United States",
+    "country": "United States",
+    "lat": 39.8,
+    "lon": -98.6,
+    "precision": "country"
+   },
+   "score": 1.312,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "373e716566",
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about the capital promoted by the US president and others.",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "source": "The Guardian",
+   "published": "2027-01-01T14:59:01Z",
+   "category": "politics",
+   "image": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=65514d0c6a690b39505b95674f3aa0bf",
+   "location": {
+    "name": "London",
+    "country": "United Kingdom",
+    "lat": 51.51,
+    "lon": -0.13,
+    "precision": "city"
+   },
+   "score": 1.301,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "6a481fc7b9",
+   "title": "Brighton vs Manchester United LIVE: Premier League",
+   "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+   "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T09:32:50Z",
+   "category": "society",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2312585327-1798894714.jpg?resize=1200%2C675",
+   "location": {
+    "name": "Manchester",
+    "country": "United Kingdom",
+    "lat": 53.48,
+    "lon": -2.24,
+    "precision": "city"
+   },
+   "score": 1.261,
+   "coverage": [],
+   "rank": 8
   },
   {
    "id": "5f56ac593b",
@@ -745,17 +1075,137 @@
     "lon": -98.6,
     "precision": "country"
    },
-   "score": 1.805,
+   "score": 1.235,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "14d50aa234",
+   "title": "Mamelodi Sundowns striker Sales, 24, dies after suffering head injury in training",
+   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+   "source": "BBC News",
+   "published": "2027-01-01T19:08:26Z",
+   "category": "society",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+   "location": {
+    "name": "Brazil",
+    "country": "Brazil",
+    "lat": -14.24,
+    "lon": -51.93,
+    "precision": "country"
+   },
+   "score": 1.21,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "945256e179",
+   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard the Airbus A320 used slides to get off the plane at Fort Lauderdale-Hollywood international airport, the Federal Aviation Administration said.",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+   "source": "The Guardian",
+   "published": "2027-01-02T00:17:54Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5659d4cbc2908b0474c8eaf30dd504b2",
+   "location": {
+    "name": "Florida",
+    "country": "United States",
+    "lat": 27.66,
+    "lon": -81.52,
+    "precision": "city"
+   },
+   "score": 1.191,
    "coverage": [],
    "rank": 10
   },
   {
-   "id": "fe6e214c42",
-   "title": "Robotaxis to arrive in London in 2027",
-   "summary": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
-   "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+   "id": "5830bad865",
+   "title": "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war",
+   "summary": "Guggenheim is the latest museum opening in UAE’s ambitious cultural development plans. But regional conflict risks deterring would-be visitors",
+   "url": "https://www.ft.com/content/9c535a03-3ae7-450e-8b06-b73bbc6d8f4c?syn-25a6b1a6=1",
    "source": "Financial Times",
-   "published": "2027-01-01T05:00:19Z",
+   "published": "2027-01-02T05:00:21Z",
+   "category": "conflict",
+   "image": null,
+   "location": {
+    "name": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "lat": 24.45,
+    "lon": 54.38,
+    "precision": "city"
+   },
+   "score": 1.166,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "3b02d47192",
+   "title": "Four new year wildlife walks in Lincolnshire",
+   "summary": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o",
+   "source": "BBC News",
+   "published": "2027-01-02T07:25:34Z",
+   "category": "environment",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/45a3/live/ae7b1c40-fedc-11f1-b462-6bbda1ac84cb.jpg",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 1.154,
+   "coverage": [],
+   "rank": 3
+  },
+  {
+   "id": "eb7bb0a546",
+   "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+   "summary": "UK stargazers could be treated to spectacular display in the early hours, with little interference from moonlight While many people will have welcomed in 2027 with rockets, sparklers and Roman candles, nature’s fireworks promise their own display with the Quadrantid meteor shower peaking on Sunday night into early Monday morning. Best seen in the northern hemisphere, the show may reach 120 meteors an hour, although the peak of the display is relatively brief.",
+   "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+   "source": "The Guardian",
+   "published": "2027-01-01T16:03:57Z",
+   "category": "science",
+   "image": "https://i.guim.co.uk/img/media/27929751e0803e4c5bb5983b66aa8c6d19b5caaf/60_0_4680_3744/master/4680.jpg?width=700&quality=85&auto=format&fit=max&s=3288a8417a68839fd58bdee5a9818f02",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 1.14,
+   "coverage": [],
+   "rank": 5
+  },
+  {
+   "id": "95fee147e0",
+   "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+   "summary": "Public helps track down Tristan Lemuel Archer, 37, after Friday morning incident Get our breaking news email , free app or daily news podcast A major manhunt is over after the public helped track down a man being sought by police after the death of a woman in a “serious incident”. Western Australian police were searching for Tristan Lemuel Archer , 37, after an alleged attack at about 11am, local time, on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, south-east of Perth.",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+   "source": "The Guardian",
+   "published": "2027-01-01T21:59:00Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/cee938625cc5da861328cc84900f73d0b6c0b170/0_86_762_610/master/762.jpg?width=700&quality=85&auto=format&fit=max&s=d8bbfdc8db06afabc96a1b7923f697ab",
+   "location": {
+    "name": "Perth",
+    "country": "Australia",
+    "lat": -31.95,
+    "lon": 115.86,
+    "precision": "city"
+   },
+   "score": 1.113,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "d87dccde0c",
+   "title": "How a London school works with employers to avoid pupils becoming Neets",
+   "summary": "Specialist design and engineering college involves companies including Thames Water and Costain in its teaching",
+   "url": "https://www.ft.com/content/4704bac8-2112-49af-b313-0500426cb7e0?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-02T05:00:21Z",
    "category": "society",
    "image": null,
    "location": {
@@ -765,149 +1215,9 @@
     "lon": -0.13,
     "precision": "city"
    },
-   "score": 1.777,
+   "score": 1.106,
    "coverage": [],
-   "rank": 3
-  },
-  {
-   "id": "52b8417eab",
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-   "source": "BBC News",
-   "published": "2026-12-31T21:09:02Z",
-   "category": "conflict",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-   "location": {
-    "name": "Havana",
-    "country": "Cuba",
-    "lat": 23.11,
-    "lon": -82.37,
-    "precision": "city"
-   },
-   "score": 1.771,
-   "coverage": [],
-   "rank": 11
-  },
-  {
-   "id": "ac55f5b04c",
-   "title": "Why your hangover might feel especially bad - and food swaps to try today",
-   "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
-   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
-   "source": "BBC News",
-   "published": "2027-01-01T01:43:13Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 1.753,
-   "coverage": [],
-   "rank": 1
-  },
-  {
-   "id": "821b8daf66",
-   "title": "Meteor shower to light up sky",
-   "summary": "Meteor shower lights up sky",
-   "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
-   "source": "BBC News",
-   "published": "2027-01-01T06:39:03Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3351/live/c060e380-f7c1-11f1-8195-9b194497d3ab.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 1.749,
-   "coverage": [],
-   "rank": 2
-  },
-  {
-   "id": "ae70b97cb6",
-   "title": "South Africans turn to drones to help tackle sky-high crime rate",
-   "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
-   "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
-   "source": "BBC News",
-   "published": "2027-01-01T00:38:44Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
-   "location": {
-    "name": "South Africa",
-    "country": "South Africa",
-    "lat": -30.56,
-    "lon": 22.94,
-    "precision": "country"
-   },
-   "score": 1.731,
-   "coverage": [],
-   "rank": 5
-  },
-  {
-   "id": "63b390673c",
-   "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-   "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-   "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T13:22:14Z",
-   "category": "economy",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-01T170257Z_299585730_RC22DJA16M48_RTRMADP_3_USA-TRUMP-IRS-LAWSUIT-1798643963.jpg?resize=1920%2C1440",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "country"
-   },
-   "score": 1.731,
-   "coverage": [],
-   "rank": 6
-  },
-  {
-   "id": "9af213c80b",
-   "title": "Chinese court declares Evergrande onshore unit bankrupt",
-   "summary": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
-   "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T08:16:17Z",
-   "category": "society",
-   "image": null,
-   "location": {
-    "name": "China",
-    "country": "China",
-    "lat": 35.86,
-    "lon": 104.2,
-    "precision": "country"
-   },
-   "score": 1.685,
-   "coverage": [],
-   "rank": 4
-  },
-  {
-   "id": "a4a0c9f611",
-   "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-   "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
-   "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T05:00:09Z",
-   "category": "economy",
-   "image": null,
-   "location": {
-    "name": "Switzerland",
-    "country": "Switzerland",
-    "lat": 46.82,
-    "lon": 8.23,
-    "precision": "country"
-   },
-   "score": 1.615,
-   "coverage": [],
-   "rank": 7
+   "rank": 12
   },
   {
    "id": "9b29e9cfd2",
@@ -925,129 +1235,149 @@
     "lon": -2.5,
     "precision": "region"
    },
-   "score": 1.609,
+   "score": 1.104,
+   "coverage": [],
+   "rank": 7
+  },
+  {
+   "id": "76f3236b68",
+   "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+   "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+   "source": "NPR",
+   "published": "2027-01-01T22:42:49Z",
+   "category": "society",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "location": {
+    "name": "Georgia",
+    "country": "Georgia",
+    "lat": 42.32,
+    "lon": 43.36,
+    "precision": "country"
+   },
+   "score": 1.095,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "e9cbfe1ef6",
+   "title": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+   "summary": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations. Thirteen departments remained on orange alert, with heavy snowfall and avalanche risks persisting in the Alps. Some 350,000 households remain without power in France's Bourgogne-Franche-Comté region, electricity grid operator Enedis said.",
+   "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+   "source": "France 24",
+   "published": "2027-01-02T08:33:13Z",
+   "category": "environment",
+   "image": "https://s.france24.com/media/display/f8f3ebb6-0685-11f2-a4aa-dda51d11c6f2/w:1024/p:16x9/AP27001443019158.jpg",
+   "location": {
+    "name": "France",
+    "country": "France",
+    "lat": 46.23,
+    "lon": 2.21,
+    "precision": "country"
+   },
+   "score": 1.088,
    "coverage": [],
    "rank": 4
   },
   {
-   "id": "04bb3262a0",
-   "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-   "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.”",
-   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+   "id": "3172594408",
+   "title": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it? | Devi Sridhar",
+   "summary": "The re-emergence of Mers has raised fears of an imminent Covid-style outbreak – but there are clear lessons we can take from 2021 to get ahead of that Prof Devi Sridhar is chair of global public health at the University of Edinburgh Three cases of humans catching MERS-CoV , a serious coronavirus carried by camels, is causing major concern in the global health world right now. Why? This outbreak is unusual: none of the infected people reported contact with camels or had travelled in the 14 days prior to symptoms, and no direct link between the three cases has been identified yet. We don’t yet know the origin of these cases, and MERS-CoV is usually acquired from direct contact with camels or their products, or between humans in close contact, such as a hospital. Mers – the disease it causes – has a high fatality rate, estimated at about 35% , and often causes severe pneumonia and respiratory failure. While this Mers outbreak is unlikely to spread further, given our existing knowledge of the virus (previous outbreaks have all been rapidly contained), it does raise the question: can we predict the next pandemic? An August 2026 World Bank report estimates the likelihood of another pandemic with mortality and morbidity comparable to, or exceeding, Covid-19 at nearly 70% in the next 25 years. The numbers seem sound: they looked at historical disease outbreaks and then considered what might happen given that there are more people, more travel and bigger cities in the modern world. Prof Devi Sridhar is chair of global public health at the University of Edinburgh, and the author of How Not to Die (Too Soon)",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/02/global-pandemic-prepared-mers-covid-lessons",
    "source": "The Guardian",
-   "published": "2027-01-01T05:00:10Z",
-   "category": "economy",
-   "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=700&quality=85&auto=format&fit=max&s=013254fceb4ab2f9c85cf7a0c6640cfe",
+   "published": "2027-01-02T08:00:42Z",
+   "category": "science",
+   "image": "https://i.guim.co.uk/img/media/4514322b738fb288a9f6899fcd0d2d964c44d1e3/743_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=8d54fdfc422b5e83fda6e9e3ffaf7fdd",
    "location": {
-    "name": "New York",
-    "country": "United States",
-    "lat": 40.71,
-    "lon": -74.01,
+    "name": "Edinburgh",
+    "country": "United Kingdom",
+    "lat": 55.95,
+    "lon": -3.19,
     "precision": "city"
    },
-   "score": 1.572,
+   "score": 1.056,
+   "coverage": [],
+   "rank": 6
+  },
+  {
+   "id": "a757624a71",
+   "title": "Inside the lobbying war over the US AI laws",
+   "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business & my customers. We can’t afford it,” said one of Gavin Newsom. Dozens of these billboards blanketed Interstate 80, between the Bay Area and Sacramento, during the summer of 2025. They had been paid for by Chamber of Progress, a tech trade group that counts companies such as Amazon, Uber and DoorDash, among its members.",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "source": "The Guardian",
+   "published": "2027-01-01T15:00:22Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=700&quality=85&auto=format&fit=max&s=e6cc529ec7d75164f5470935d6af4e74",
+   "location": {
+    "name": "San Francisco",
+    "country": "United States",
+    "lat": 37.77,
+    "lon": -122.42,
+    "precision": "city"
+   },
+   "score": 1.054,
    "coverage": [],
    "rank": 8
   },
   {
-   "id": "6ae56bf1d6",
-   "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-   "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o",
-   "source": "BBC News",
-   "published": "2027-01-01T13:48:33Z",
-   "category": "society",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "region"
-   },
-   "score": 1.558,
-   "coverage": [],
-   "rank": 5
-  },
-  {
-   "id": "e62388aba1",
-   "title": "Storm Eric brings snow and ice warnings for parts of UK",
-   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
-   "source": "BBC News",
-   "published": "2027-01-01T12:47:33Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.557,
-   "coverage": [],
-   "rank": 3
-  },
-  {
-   "id": "894e51ebf4",
-   "title": "Set small goals, start something new: how to make new year resolutions that stick, from the experts",
-   "summary": "Thinking of ringing the changes this year? Scientists advise on the best approaches With 2027 upon us, those hoping to make changes may be considering a new year resolution. We ask the experts how to make such goals – and stick to them.",
-   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/how-to-make-new-year-resolutions-that-stick-experts-scientists",
-   "source": "The Guardian",
-   "published": "2027-01-01T09:00:17Z",
-   "category": "science",
-   "image": "https://i.guim.co.uk/img/media/30740bc72abb85ebdc748c76468225c987313064/330_0_3303_2643/master/3303.jpg?width=700&quality=85&auto=format&fit=max&s=fbaf30a574f38e30be83cc845fdaa9f9",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 1.505,
-   "coverage": [],
-   "rank": 4
-  },
-  {
-   "id": "acf211e7b9",
-   "title": "Farage is down but he is not yet out",
-   "summary": "The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage",
-   "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1",
+   "id": "2153aea51e",
+   "title": "Germans finally move away from cash payments",
+   "summary": "Long wary of digital transactions due to privacy concerns, more are now using smartphones to pay",
+   "url": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
    "source": "Financial Times",
-   "published": "2027-01-01T05:00:19Z",
-   "category": "politics",
+   "published": "2027-01-02T05:00:21Z",
+   "category": "technology",
    "image": null,
    "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
+    "name": "Germany",
+    "country": "Germany",
+    "lat": 51.17,
+    "lon": 10.45,
     "precision": "country"
    },
-   "score": 1.497,
+   "score": 1.046,
    "coverage": [],
-   "rank": 6
+   "rank": 9
   },
   {
-   "id": "84dd405348",
-   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-   "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-   "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
-   "source": "BBC News",
-   "published": "2026-12-31T19:11:20Z",
-   "category": "society",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg",
+   "id": "47de9aa4f1",
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks.",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "source": "The Guardian",
+   "published": "2027-01-01T14:11:33Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=700&quality=85&auto=format&fit=max&s=e030b85d0e1c0f19a5066cc8d53dbaf7",
    "location": {
-    "name": "California",
-    "country": "United States",
-    "lat": 36.78,
-    "lon": -119.42,
+    "name": "Beijing",
+    "country": "China",
+    "lat": 39.9,
+    "lon": 116.4,
     "precision": "city"
    },
-   "score": 1.43,
+   "score": 1.002,
    "coverage": [],
-   "rank": 6
+   "rank": 10
+  },
+  {
+   "id": "141e9de572",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "published": "2027-01-01T18:00:00Z",
+   "category": "technology",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+   "location": {
+    "name": "Silicon Valley",
+    "country": "Silicon Valley",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "region"
+   },
+   "score": 0.997,
+   "coverage": [],
+   "rank": 11
   },
   {
    "id": "31d5823e01",
@@ -1055,7 +1385,7 @@
    "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
    "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
    "source": "BBC News",
-   "published": "2027-01-01T09:03:55Z",
+   "published": "2027-01-01T15:42:07Z",
    "category": "science",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
    "location": {
@@ -1065,69 +1395,89 @@
     "lon": -2.5,
     "precision": "country"
    },
-   "score": 1.426,
-   "coverage": [],
-   "rank": 5
-  },
-  {
-   "id": "260ea11897",
-   "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
-   "summary": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is under way after an alleged attack left one woman dead and another seriously injured. Western Australian police are searching for Tristan Lemuel Archer, 37, following the “serious incident” about 11am on Friday on a section of road between the Wheatbelt towns of Wagin and Dumbleyung, southeast of Perth.",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-   "source": "The Guardian",
-   "published": "2027-01-01T10:56:01Z",
-   "category": "society",
-   "image": "https://i.guim.co.uk/img/media/8b6daa46d8e37d5233b03f8087f131537ff640e0/92_0_765_612/master/765.jpg?width=700&quality=85&auto=format&fit=max&s=a90927cfabbf2f0dd7465d77d1b8d127",
-   "location": {
-    "name": "Perth",
-    "country": "Australia",
-    "lat": -31.95,
-    "lon": 115.86,
-    "precision": "city"
-   },
-   "score": 1.42,
+   "score": 0.96,
    "coverage": [],
    "rank": 7
   },
   {
-   "id": "2566819619",
-   "title": "The iPhone is turning 20: share your memories",
-   "summary": "To mark 20 years since the unveiling of the iPhone, we’d like to hear your memories The iPhone was first unveiled by Steve Jobs in San Francisco on 9 January, 2007, and soon took over the world. More than three billion units have sold since its launch – and it’s not unlikely that you’re using one to read this. To mark 20 years of the iPhone, we’d like to hear your memories. When did you get your first one? What impact did it have on you? Has your relationship with your phone changed over time? Share your pictures and stories below.",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
-   "source": "The Guardian",
-   "published": "2027-01-01T09:00:16Z",
+   "id": "5090f6b18d",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "source": "TechCrunch",
+   "published": "2027-01-01T17:00:00Z",
    "category": "technology",
-   "image": "https://i.guim.co.uk/img/media/243e765fc53ca24bde92ada41eb13bd48f580ca4/43_0_2005_1604/master/2005.jpg?width=700&quality=85&auto=format&fit=max&s=1a4874daa12c8556c3a25b08f6e21069",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
    "location": {
-    "name": "San Francisco",
-    "country": "United States",
-    "lat": 37.77,
-    "lon": -122.42,
-    "precision": "city"
+    "name": "Silicon Valley",
+    "country": "Silicon Valley",
+    "lat": 37.39,
+    "lon": -122.08,
+    "precision": "region"
    },
-   "score": 1.38,
-   "coverage": [],
-   "rank": 5
-  },
-  {
-   "id": "8dd571177b",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961.",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "source": "The Guardian",
-   "published": "2026-12-31T20:27:00Z",
-   "category": "conflict",
-   "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=700&quality=85&auto=format&fit=max&s=bc1f1dd6f6b6f913503dcdc6b572618e",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "country"
-   },
-   "score": 1.352,
+   "score": 0.931,
    "coverage": [],
    "rank": 12
+  },
+  {
+   "id": "eb7678d886",
+   "title": "Swiss boarding schools court the global elite",
+   "summary": "Elite institutions attract wealthy families with an education that includes everything from skiing to survival training",
+   "url": "https://www.ft.com/content/f32e97cf-4d87-44c7-b3c7-c7243e0d92ef?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-02T05:00:11Z",
+   "category": "society",
+   "image": null,
+   "location": {
+    "name": "Switzerland",
+    "country": "Switzerland",
+    "lat": 46.82,
+    "lon": 8.23,
+    "precision": "country"
+   },
+   "score": 0.926,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "6d5e4f80ef",
+   "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+   "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027. The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party.",
+   "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+   "source": "The Guardian",
+   "published": "2027-01-01T17:05:16Z",
+   "category": "technology",
+   "image": "https://i.guim.co.uk/img/media/21d950599e1e88fc691ba4e1cbe808fed9d28df2/441_0_4677_3742/master/4677.jpg?width=700&quality=85&auto=format&fit=max&s=a6e8515eb408ed4ebc1fabec3cde7e0b",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 0.894,
+   "coverage": [],
+   "rank": 13
+  },
+  {
+   "id": "43386e39f9",
+   "title": "Western brands confront new reality in China",
+   "summary": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+   "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "published": "2027-01-02T05:00:10Z",
+   "category": "economy",
+   "image": null,
+   "location": {
+    "name": "China",
+    "country": "China",
+    "lat": 35.86,
+    "lon": 104.2,
+    "precision": "country"
+   },
+   "score": 0.866,
+   "coverage": [],
+   "rank": 10
   },
   {
    "id": "85b83bcf56",
@@ -1145,119 +1495,19 @@
     "lon": 37.62,
     "precision": "city"
    },
-   "score": 1.348,
-   "coverage": [],
-   "rank": 13
-  },
-  {
-   "id": "1b57f4e5e2",
-   "title": "Ethiopia’s elusive quest for regional hegemony",
-   "summary": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan.",
-   "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T11:59:41Z",
-   "category": "conflict",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b356d560cd3-1798663510.jpg?resize=1920%2C1440",
-   "location": {
-    "name": "Addis Ababa",
-    "country": "Ethiopia",
-    "lat": 9.03,
-    "lon": 38.74,
-    "precision": "city"
-   },
-   "score": 1.342,
-   "coverage": [],
-   "rank": 14
-  },
-  {
-   "id": "f4ab67fa81",
-   "title": "A geopolitical outlook for 2027",
-   "summary": "To look ahead at what 2027 might bring for Cuba and some of the world's other major conflicts, we're joined by our international affairs commentator Douglas Herbert. From escalating tensions between Washington and Havana, to the prospect of renewed strikes against Iran and the search for a lasting peace in Ukraine, we'll take stock of the key geopolitical flashpoints and what to expect in the year ahead.",
-   "url": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-   "source": "France 24",
-   "published": "2027-01-01T09:29:27Z",
-   "category": "conflict",
-   "image": "https://s.france24.com/media/display/cabf5b4e-05c3-11f2-9068-59ec80bf33d0/w:1024/p:16x9/EN-20270101-090639-091458-CS.jpg",
-   "location": {
-    "name": "Havana",
-    "country": "Cuba",
-    "lat": 23.11,
-    "lon": -82.37,
-    "precision": "city"
-   },
-   "score": 1.328,
+   "score": 0.856,
    "coverage": [],
    "rank": 15
   },
   {
-   "id": "3ed414492d",
-   "title": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
-   "summary": "Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds",
-   "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T05:00:19Z",
-   "category": "politics",
-   "image": null,
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.317,
-   "coverage": [],
-   "rank": 7
-  },
-  {
-   "id": "5d9a8ddab7",
-   "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
-   "summary": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, customer personal information, and “the last four digits and expiry dates of the credit cards used in the declined payments”.",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
-   "source": "The Guardian",
-   "published": "2027-01-01T06:58:16Z",
-   "category": "technology",
-   "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=700&quality=85&auto=format&fit=max&s=c726de1d4187315f4cb33dfae1030f11",
-   "location": {
-    "name": "Australia",
-    "country": "Australia",
-    "lat": -25.3,
-    "lon": 133.8,
-    "precision": "country"
-   },
-   "score": 1.304,
-   "coverage": [],
-   "rank": 6
-  },
-  {
-   "id": "f4db245343",
-   "title": "Lifelong smoking ban for under-18s starts in UK",
-   "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-   "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
+   "id": "3f39386251",
+   "title": "Charity gives advice on loneliness over new year",
+   "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
+   "url": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o",
    "source": "BBC News",
-   "published": "2027-01-01T00:03:29Z",
+   "published": "2027-01-02T07:27:09Z",
    "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.299,
-   "coverage": [],
-   "rank": 6
-  },
-  {
-   "id": "03d67ffb71",
-   "title": "Nature boys and girls – here’s your chance to get published in the Guardian",
-   "summary": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every three months we ask you to send us an article written by a child aged 8-16. The article needs to be about a recent encounter they’ve had with nature – whether it’s a thriving rockpool, a beetle on the move or a bird on a branch.",
-   "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
-   "source": "The Guardian",
-   "published": "2027-01-01T10:00:45Z",
-   "category": "environment",
-   "image": "https://i.guim.co.uk/img/media/9a1032f77799cc6ce031ba41b4d6dc0c4f2d9d8d/111_44_581_465/master/581.jpg?width=700&quality=85&auto=format&fit=max&s=f9ea8ca40730933a7d0601439317895e",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c925/live/d98f9af0-0526-11f2-99bc-6bc8f8b395ce.jpg",
    "location": {
     "name": "United Kingdom",
     "country": "United Kingdom",
@@ -1265,89 +1515,69 @@
     "lon": -2.5,
     "precision": "region"
    },
-   "score": 1.294,
-   "coverage": [],
-   "rank": 3
-  },
-  {
-   "id": "647a591401",
-   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassador, to become the next White House Press secretary. Waltz is due to take up his role as Trump’s third press secretary of his second term on 1 January.",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-   "source": "The Guardian",
-   "published": "2026-12-31T22:48:10Z",
-   "category": "environment",
-   "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=17e4c1537b1105b832859f7fbf4ef304",
-   "location": {
-    "name": "Washington DC",
-    "country": "United States",
-    "lat": 38.9,
-    "lon": -77.04,
-    "precision": "city"
-   },
-   "score": 1.293,
-   "coverage": [],
-   "rank": 4
-  },
-  {
-   "id": "1d093f2f9f",
-   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-   "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T11:50:58Z",
-   "category": "conflict",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-01T103052Z_1111571410_RC2MJPAENGWE_RTRMADP_3_INDONESIA-FLOODS-1798799773.jpg?resize=1200%2C630",
-   "location": {
-    "name": "Indonesia",
-    "country": "Indonesia",
-    "lat": -0.79,
-    "lon": 113.92,
-    "precision": "country"
-   },
-   "score": 1.279,
-   "coverage": [],
-   "rank": 16
-  },
-  {
-   "id": "5427d288da",
-   "title": "Why China is worried about AI’s encryption threat",
-   "summary": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
-   "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T01:00:17Z",
-   "category": "technology",
-   "image": null,
-   "location": {
-    "name": "Beijing",
-    "country": "China",
-    "lat": 39.9,
-    "lon": 116.4,
-    "precision": "city"
-   },
-   "score": 1.276,
-   "coverage": [],
-   "rank": 7
-  },
-  {
-   "id": "d83e03ebae",
-   "title": "Unifil begins final year in Lebanon",
-   "summary": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to gradually draw down and withdraw from the area, where it has been deployed since 1978, following Israel's invasion. Its departure comes as southern Lebanon remains under Israeli occupation and tensions continue to mount, with Hezbollah supporters protesting against the government's efforts to disarm the Iran-backed group. Ophelie Jacobson has the latest.",
-   "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-   "source": "France 24",
-   "published": "2027-01-01T09:28:48Z",
-   "category": "politics",
-   "image": "https://s.france24.com/media/display/ad4b4ef0-05c4-11f2-b77b-b345180e84f4/w:1024/p:16x9/EN-20270101-100402-100548-CS.jpg",
-   "location": {
-    "name": "Lebanon",
-    "country": "Lebanon",
-    "lat": 33.85,
-    "lon": 35.86,
-    "precision": "country"
-   },
-   "score": 1.265,
+   "score": 0.851,
    "coverage": [],
    "rank": 8
+  },
+  {
+   "id": "688c188942",
+   "title": "Get financially resilient: eight ways to protect your money in 2027",
+   "summary": "Cyber-attacks, higher energy bills and interest rate rises could be on the way – here’s how to future-proof your cash We’re only one day into the new year and many people’s finances will already have had a shock. The energy cap on bills rose by 26% on Friday pushing up prices for about 22 million households, just as the weather starts to get colder. On top of that, some will have faced higher mortgage payments as November’s base rate rise filtered through to borrowers on variable rate deals. But even if you have not yet faced a hit, there are lots of reasons why your financial position may seem a little shaky.",
+   "url": "https://www.theguardian.com/money/2027/jan/02/protect-your-money-cyber-attacks-higher-energy-bills-interest-rate-rises",
+   "source": "The Guardian",
+   "published": "2027-01-02T07:00:41Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/881c0b4338461dafdfc3654dfa2f5d0b3e11e52d/406_0_4678_3744/master/4678.jpg?width=700&quality=85&auto=format&fit=max&s=1f784b5b0ba1abd2b0422bb4191bf057",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 0.846,
+   "coverage": [],
+   "rank": 11
+  },
+  {
+   "id": "f9dee9997b",
+   "title": "Baby boomers had it all, but they didn’t keep it all | Letters",
+   "summary": "Readers respond to an article by Polly Toynbee in which she argues that her generation never gave a thought to those coming after them Polly Toynbee accurately catalogues the fortuitous benefits given to the postwar generation, of which I was one, but she is wrong to suggest that we used them simply to enrich ourselves ( As I turn 80, I despair of my generation. But I have real hope for the next, 29 December ). I vividly recall that when I was 16 I had a session with my school’s careers adviser, who impressed upon me the importance of giving something back by developing a career in the education, health or social welfare sectors. Advice that many pursued. Polly doesn’t acknowledge that this generation now contributes much of the active support for voluntary and community organisations by using their money, skills and experience on committees, or by working directly with people in their local community.",
+   "url": "https://www.theguardian.com/society/2027/jan/01/baby-boomers-had-it-all-but-they-didnt-keep-it-all",
+   "source": "The Guardian",
+   "published": "2027-01-01T16:15:17Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/a1bcb70b01222f3b9e307c594dbacf888364dde2/62_0_4485_3589/master/4485.jpg?width=700&quality=85&auto=format&fit=max&s=793c41750daabac3de696d289d69884a",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 0.792,
+   "coverage": [],
+   "rank": 12
+  },
+  {
+   "id": "f9820db4bf",
+   "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+   "summary": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them.",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+   "source": "The Guardian",
+   "published": "2027-01-01T16:46:48Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=700&quality=85&auto=format&fit=max&s=b8d282ce53d675c8daf992d0eed4eb76",
+   "location": {
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "region"
+   },
+   "score": 0.719,
+   "coverage": [],
+   "rank": 13
   },
   {
    "id": "e5001ce3a9",
@@ -1365,319 +1595,179 @@
     "lon": -2.5,
     "precision": "region"
    },
-   "score": 1.265,
+   "score": 0.717,
    "coverage": [],
-   "rank": 8
+   "rank": 14
   },
   {
-   "id": "17dae0af1f",
-   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-   "summary": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident . Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday.",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "id": "bea80968ee",
+   "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+   "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the most baffling mysteries in modern medicine. Across the developed world there has been a worrying rise in so-called early-onset cancers – that is, cases affecting people below the age of 50. A recent report from the World Cancer Research Fund found that the rates of bowel, uterine and kidney cancers in under-50s in England had more than doubled between 2001 and 2023, rising faster than the rate in older people. Another study published this year found that rates of 11 cancers rose among younger adults in England between 2001 and 2019. International research suggests that some cancers, notably bowel cancer, are increasing disproportionately rapidly among younger adults. These findings have shaken up settled assumptions about the nature of cancer itself, and senior researchers have begun calling for an urgent research programme to tackle what they have named a “ tsunami of cancer ”. The fact that this is occurring in multiple cancers and multiple countries suggests that there are powerful and widespread underlying causes. But the rise in the young has only been a central question in cancer research since the early 2020s, as the scale of the problem became apparent. As a result, much of the most recent work is aimed at analysing existing data to confirm which cancers are rising and which age groups are most affected, and to try to link well‑known lifestyle factors or pollutants to the rise. This has produced many useful results. But this approach is vulnerable to the streetlight effect: researchers may concentrate on familiar risk factors simply because these are the ones they know how to measure.",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
    "source": "The Guardian",
-   "published": "2027-01-01T05:27:42Z",
-   "category": "conflict",
-   "image": "https://i.guim.co.uk/img/media/f590f3c62ecd6683a4ff050c0fe1fe42a1756a11/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=e4fdbc3309ff5f0ee9e3ed82cdfc0bce",
+   "published": "2027-01-01T17:30:25Z",
+   "category": "science",
+   "image": "https://i.guim.co.uk/img/media/35142d02632f0283952ef16e472f76500f72b341/1440_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=31ff77371beaf3fcc9c0e0b21cfab44c",
    "location": {
-    "name": "Melbourne",
-    "country": "Australia",
-    "lat": -37.81,
-    "lon": 144.96,
+    "name": "United Kingdom",
+    "country": "United Kingdom",
+    "lat": 54.0,
+    "lon": -2.5,
+    "precision": "country"
+   },
+   "score": 0.712,
+   "coverage": [],
+   "rank": 9
+  },
+  {
+   "id": "f07413eac5",
+   "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+   "summary": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:09:05Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b33efa0-1798565792.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Baghdad",
+    "country": "Iraq",
+    "lat": 33.31,
+    "lon": 44.36,
     "precision": "city"
    },
-   "score": 1.24,
+   "score": 0.692,
+   "coverage": [],
+   "rank": 16
+  },
+  {
+   "id": "f382961dbf",
+   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
+   "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis influence where they go away. As the travel industry gears up for “Sunshine Saturday”, one of the busiest days of the year for booking trips, experts say Dubai has plummeted in popularity since the war began, while other Middle East resorts cut prices in an attempt lure more visitors.",
+   "url": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
+   "source": "The Guardian",
+   "published": "2027-01-01T15:00:22Z",
+   "category": "economy",
+   "image": "https://i.guim.co.uk/img/media/42a3fc6531aed13cc35a5e63894c369d8ecde5d3/27_0_6422_5138/master/6422.jpg?width=700&quality=85&auto=format&fit=max&s=2de76de23febb6c7b78b627901f6c3f8",
+   "location": {
+    "name": "Iran",
+    "country": "Iran",
+    "lat": 32.43,
+    "lon": 53.69,
+    "precision": "country"
+   },
+   "score": 0.653,
+   "coverage": [],
+   "rank": 14
+  },
+  {
+   "id": "853e7c09db",
+   "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+   "summary": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International.",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:03:20Z",
+   "category": "society",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2312453503-1798874154_900074-1798874784.jpg?resize=1200%2C630&quality=80",
+   "location": {
+    "name": "Brisbane",
+    "country": "Australia",
+    "lat": -27.47,
+    "lon": 153.03,
+    "precision": "city"
+   },
+   "score": 0.63,
+   "coverage": [],
+   "rank": 15
+  },
+  {
+   "id": "eabfe62800",
+   "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2027-01-02T08:01:11Z",
+   "category": "conflict",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38693c-1798859068.jpg?resize=1920%2C1440",
+   "location": {
+    "name": "Iran",
+    "country": "Iran",
+    "lat": 32.43,
+    "lon": 53.69,
+    "precision": "country"
+   },
+   "score": 0.569,
    "coverage": [],
    "rank": 17
   },
   {
-   "id": "8c7d81125f",
-   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards.",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "id": "b5e4c18ea7",
+   "title": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+   "summary": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an increasingly polarised society. Scott Green, of the West Midlands force, replaced Craig Guildford who was ousted in January after Israeli fans were banned from a football game in Birmingham. Some claimed authorities caved to pressure from anti-Gaza and predominantly Muslim groups who opposed the presence of Maccabi Tel Aviv fans at a Europa Cup game against Aston Villa at their home ground.",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
    "source": "The Guardian",
-   "published": "2027-01-01T06:00:11Z",
-   "category": "politics",
-   "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=700&quality=85&auto=format&fit=max&s=03cc3a1e369e4e82e236f4da32534bee",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.224,
-   "coverage": [],
-   "rank": 9
-  },
-  {
-   "id": "bd4e120ba6",
-   "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
-   "summary": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T11:49:00Z",
+   "published": "2027-01-02T06:42:20Z",
    "category": "society",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP26345347130731-1798799447.jpg?resize=1920%2C1440",
+   "image": "https://i.guim.co.uk/img/media/18833b8f4ba46234f54c504d15aa9f75a52b1017/1271_0_6721_5377/master/6721.jpg?width=700&quality=85&auto=format&fit=max&s=46eee377918fc4c422791817c20a7b89",
    "location": {
-    "name": "Xinjiang",
-    "country": "China",
-    "lat": 41.75,
-    "lon": 86.15,
+    "name": "Tel Aviv",
+    "country": "Israel",
+    "lat": 32.09,
+    "lon": 34.78,
     "precision": "city"
    },
-   "score": 1.219,
+   "score": 0.562,
    "coverage": [],
-   "rank": 8
+   "rank": 16
   },
   {
-   "id": "d3404a8a1d",
-   "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
-   "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
-   "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo",
+   "id": "90cde2f3cf",
+   "title": "Smokejumping and other unusual career paths to new US Congress",
+   "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+   "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
    "source": "BBC News",
-   "published": "2027-01-01T01:46:16Z",
+   "published": "2027-01-02T08:45:58Z",
    "category": "society",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
    "location": {
-    "name": "United States",
+    "name": "Washington DC",
     "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "region"
-   },
-   "score": 1.214,
-   "coverage": [],
-   "rank": 9
-  },
-  {
-   "id": "8aa3daffea",
-   "title": "Law firm fired lawyer accused of targeting US diplomats for China",
-   "summary": "WilmerHale says it is co-operating with an official investigation",
-   "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T00:09:43Z",
-   "category": "politics",
-   "image": null,
-   "location": {
-    "name": "China",
-    "country": "China",
-    "lat": 35.86,
-    "lon": 104.2,
-    "precision": "country"
-   },
-   "score": 1.208,
-   "coverage": [],
-   "rank": 10
-  },
-  {
-   "id": "c260e5c474",
-   "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
-   "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA .",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
-   "source": "The Guardian",
-   "published": "2027-01-01T10:00:15Z",
-   "category": "society",
-   "image": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=700&quality=85&auto=format&fit=max&s=47e9eaec5597e79243c5b4cea61013ae",
-   "location": {
-    "name": "Westminster",
-    "country": "United Kingdom",
-    "lat": 51.5,
-    "lon": -0.13,
+    "lat": 38.9,
+    "lon": -77.04,
     "precision": "city"
    },
-   "score": 1.168,
+   "score": 0.512,
    "coverage": [],
-   "rank": 10
+   "rank": 17
   },
   {
-   "id": "ed25b273df",
-   "title": "Could we fix the climate crisis by 2050? This is what it would take",
-   "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than the present 1.4C but far safer than the ruinous 2.8C that current policies portend for the end of the century. With luck, we will have baked the Earth mildly enough to cool it back to 1.5C, the landmark target world leaders set at the Paris climate summit in 2015. At first glance, this victory gives little cause for celebration. Heatwaves are hotter, wildfires burn stronger, rain falls more heavily even as drinking water becomes scarcer. The melting of ice sheets and glaciers is pervasive, a slow motion catastrophe that cannot be undone on human timescales. Small island states, whose negotiators pleaded with polluters in Paris to limit global heating to 1.5C, will take no pleasure in having been vindicated, as high seas and strong storms sweep their homes into overheated, acidified oceans.",
-   "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
-   "source": "The Guardian",
-   "published": "2027-01-01T07:00:13Z",
-   "category": "environment",
-   "image": "https://i.guim.co.uk/img/media/bd35f9fa173c12e2f1397009de9cd342ddeb7049/1911_0_5670_4536/master/5670.jpg?width=700&quality=85&auto=format&fit=max&s=c46abbf2c5db1582c69594cb9646848c",
-   "location": {
-    "name": "Paris",
-    "country": "France",
-    "lat": 48.86,
-    "lon": 2.35,
-    "precision": "city"
-   },
-   "score": 1.166,
-   "coverage": [],
-   "rank": 5
-  },
-  {
-   "id": "a127aa2c7e",
-   "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-   "summary": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday.",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-   "source": "The Guardian",
-   "published": "2027-01-01T04:49:47Z",
-   "category": "politics",
-   "image": "https://i.guim.co.uk/img/media/1948b761e60b765ed1518f17dd168ebe964fbb55/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=f309815bd8c582f5d8563ff5224ea0fc",
-   "location": {
-    "name": "Sydney",
-    "country": "Australia",
-    "lat": -33.87,
-    "lon": 151.21,
-    "precision": "city"
-   },
-   "score": 1.16,
-   "coverage": [],
-   "rank": 11
-  },
-  {
-   "id": "5678fe5706",
-   "title": "Trust hopes to return wild beavers to county in 2027",
-   "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
-   "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+   "id": "b279fb5bce",
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
    "source": "BBC News",
-   "published": "2027-01-01T07:14:50Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0af5/live/b2c33940-fad6-11f1-9a3b-5d1eca5dc5f4.png",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 1.12,
-   "coverage": [],
-   "rank": 7
-  },
-  {
-   "id": "6b5927eb01",
-   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
-   "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last year, according to industry figures, the clearest sign yet that the country’s decades-long decline in electricity use has begun to reverse.",
-   "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-   "source": "The Guardian",
-   "published": "2027-01-01T06:00:13Z",
-   "category": "environment",
-   "image": "https://i.guim.co.uk/img/media/af8803afbd8543f46d9762a14b43d2b64e8dea6c/0_0_3483_2786/master/3483.jpg?width=700&quality=85&auto=format&fit=max&s=1f19c336e2aa9677895c4001674e45f2",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.112,
-   "coverage": [],
-   "rank": 6
-  },
-  {
-   "id": "8b8cd508a1",
-   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-   "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "source": "NPR",
-   "published": "2026-12-31T17:24:51Z",
+   "published": "2027-01-02T01:47:25Z",
    "category": "society",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+313/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2F70%2F7d9052c247869b69aa9a60f337fa%2Fmakismavrikos-tarsanasshipyard-16.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
    "location": {
-    "name": "Greece",
-    "country": "Greece",
-    "lat": 39.07,
-    "lon": 21.82,
+    "name": "Canada",
+    "country": "Canada",
+    "lat": 56.13,
+    "lon": -106.35,
     "precision": "country"
    },
-   "score": 1.105,
-   "coverage": [],
-   "rank": 11
-  },
-  {
-   "id": "c47f7fcfe2",
-   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone boxes in 2027. Calls from 90% of its 10,000 phone boxes will require no coins or call charge with immediate effect, with all phone boxes free to use from early 2027.",
-   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "source": "The Guardian",
-   "published": "2026-12-31T18:09:38Z",
-   "category": "technology",
-   "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=700&quality=85&auto=format&fit=max&s=67cb52bab315cc8495e9c3e645a86136",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.102,
-   "coverage": [],
-   "rank": 9
-  },
-  {
-   "id": "212a22a694",
-   "title": "The government squeezes in one more startup stake before 2027",
-   "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-   "source": "TechCrunch",
-   "published": "2027-01-01T00:27:13Z",
-   "category": "technology",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "Silicon Valley",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "region"
-   },
-   "score": 1.102,
-   "coverage": [],
-   "rank": 10
-  },
-  {
-   "id": "0a23f37048",
-   "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-   "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-   "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T11:15:34Z",
-   "category": "conflict",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2-1-1798796426.jpeg?resize=1536%2C1080",
-   "location": {
-    "name": "Sudan",
-    "country": "Sudan",
-    "lat": 12.86,
-    "lon": 30.22,
-    "precision": "country"
-   },
-   "score": 1.087,
+   "score": 0.438,
    "coverage": [],
    "rank": 18
   },
   {
-   "id": "c70bb73180",
-   "title": "Scottish house prices forecast to rise faster than rest of UK in 2027",
-   "summary": "Sellers’ asking prices will rise 2% in Scotland this year compared with an average decline of 1% across Britain",
-   "url": "https://www.ft.com/content/246a6272-9e2a-42d8-9c8c-35074f460feb?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T05:00:09Z",
-   "category": "economy",
-   "image": null,
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 1.077,
-   "coverage": [],
-   "rank": 9
-  },
-  {
-   "id": "34c2f2b614",
-   "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
-   "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
-   "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-31T17:32:38Z",
-   "category": "economy",
-   "image": null,
+   "id": "48f6f14642",
+   "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+   "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer. Evers’s action means that Brendan Dassey will enter extended supervision outside prison in 2036, rather than having to wait until 2048 – an additional 12 years – even to become eligible.",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+   "source": "The Guardian",
+   "published": "2027-01-01T21:54:17Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=700&quality=85&auto=format&fit=max&s=92028fbd41833d14f2c0c887c85553dc",
    "location": {
     "name": "Silicon Valley",
     "country": "United States",
@@ -1685,649 +1775,29 @@
     "lon": -122.08,
     "precision": "city"
    },
-   "score": 1.019,
-   "coverage": [],
-   "rank": 10
-  },
-  {
-   "id": "48fd16d525",
-   "title": "Why it's getting easier to end your subscriptions",
-   "summary": "Why it's getting easier to end your subscriptions",
-   "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo",
-   "source": "BBC News",
-   "published": "2027-01-01T06:41:47Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/99da/live/bd630560-faf9-11f1-83aa-1be806eb3ef7.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 0.975,
-   "coverage": [],
-   "rank": 11
-  },
-  {
-   "id": "07704353f1",
-   "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
-   "summary": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
-   "url": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T05:00:09Z",
-   "category": "politics",
-   "image": null,
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 0.957,
-   "coverage": [],
-   "rank": 12
-  },
-  {
-   "id": "a1e8725328",
-   "title": "AI is coming up with math that even experts find strange",
-   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "source": "TechCrunch",
-   "published": "2026-12-31T19:27:58Z",
-   "category": "technology",
-   "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "Silicon Valley",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "region"
-   },
-   "score": 0.953,
-   "coverage": [],
-   "rank": 11
-  },
-  {
-   "id": "4838e8e1b0",
-   "title": "Could you be entitled to a £100 energy payment?",
-   "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
-   "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo",
-   "source": "BBC News",
-   "published": "2027-01-01T06:18:08Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6ddd/live/7e6e02f0-f87f-11f1-a177-cdd300155b36.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 0.944,
-   "coverage": [],
-   "rank": 12
-  },
-  {
-   "id": "0639ea06be",
-   "title": "Competing in Miss Universe was 'life-changing'",
-   "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
-   "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo",
-   "source": "BBC News",
-   "published": "2027-01-01T07:42:39Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5cf8/live/19eb0700-0537-11f2-99bc-6bc8f8b395ce.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 0.925,
-   "coverage": [],
-   "rank": 8
-  },
-  {
-   "id": "d1fe6642cd",
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
-   "source": "BBC News",
-   "published": "2026-12-31T17:09:13Z",
-   "category": "society",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "region"
-   },
-   "score": 0.894,
-   "coverage": [],
-   "rank": 12
-  },
-  {
-   "id": "2664a2b2ee",
-   "title": "France’s 2027 presidential election has the country and Europe on edge",
-   "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be decisive well beyond the country’s borders as France's place in Europe and its role on the international stage will be at stake.",
-   "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-   "source": "France 24",
-   "published": "2027-01-01T06:29:22Z",
-   "category": "politics",
-   "image": "https://s.france24.com/media/display/c3c205e0-fd61-11f1-a293-dda51d11c6f2/w:1024/p:16x9/mxxj9bxk.jfif",
-   "location": {
-    "name": "France",
-    "country": "France",
-    "lat": 46.23,
-    "lon": 2.21,
-    "precision": "country"
-   },
-   "score": 0.89,
-   "coverage": [],
-   "rank": 13
-  },
-  {
-   "id": "787488f77b",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "source": "TechCrunch",
-   "published": "2026-12-31T18:30:00Z",
-   "category": "technology",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "United States",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "city"
-   },
-   "score": 0.888,
-   "coverage": [],
-   "rank": 12
-  },
-  {
-   "id": "dd041fd1ce",
-   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-   "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%.",
-   "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-   "source": "The Guardian",
-   "published": "2026-12-31T15:45:21Z",
-   "category": "economy",
-   "image": "https://i.guim.co.uk/img/media/deabcd3436ca73f150a390e385458cff1d5c2bfa/992_0_4432_3547/master/4432.jpg?width=700&quality=85&auto=format&fit=max&s=963681e68793c0a107343b6a4a3ef37f",
-   "location": {
-    "name": "London",
-    "country": "United Kingdom",
-    "lat": 51.51,
-    "lon": -0.13,
-    "precision": "city"
-   },
-   "score": 0.864,
-   "coverage": [],
-   "rank": 13
-  },
-  {
-   "id": "5f9823284a",
-   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-   "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-   "source": "TechCrunch",
-   "published": "2026-12-31T18:13:23Z",
-   "category": "technology",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Holmes-at-prison.jpg?w=1024",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "Silicon Valley",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "region"
-   },
-   "score": 0.837,
-   "coverage": [],
-   "rank": 13
-  },
-  {
-   "id": "1ed5dbef9a",
-   "title": "Hundreds of people in Birmingham attend fake NYE fireworks – for third year",
-   "summary": "Despite explicit warnings from the council that no display was planned, crowds gathered in Centenary Square As predictable as the clock striking midnight, hundreds of people have been tricked into attending a non-existent New Year’s Eve fireworks display in Birmingham – for the third year running. Birmingham city council had warned revellers there would be no pyrotechnics in the city centre, as has been the case for nearly a decade.",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/hundreds-of-people-in-birmingham-attend-fake-nye-fireworks-for-third-year",
-   "source": "The Guardian",
-   "published": "2027-01-01T14:33:03Z",
-   "category": "society",
-   "image": "https://i.guim.co.uk/img/media/6dd8dd35372a5b99a9719eb320ef749070c83fc8/221_0_3333_2668/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=8f74a4df3c0d024a156f9f926d4eb7e4",
-   "location": {
-    "name": "Birmingham",
-    "country": "United Kingdom",
-    "lat": 52.49,
-    "lon": -1.89,
-    "precision": "city"
-   },
-   "score": 0.829,
-   "coverage": [],
-   "rank": 13
-  },
-  {
-   "id": "1fd0178ce6",
-   "title": "New Year protests erupt in Berlin over house evictions",
-   "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T09:57:56Z",
-   "category": "society",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/WIDE-THUMB-BERLIN-0101-1798797426.png?resize=1920%2C1080&quality=80",
-   "location": {
-    "name": "Berlin",
-    "country": "Germany",
-    "lat": 52.52,
-    "lon": 13.41,
-    "precision": "city"
-   },
-   "score": 0.82,
-   "coverage": [],
-   "rank": 14
-  },
-  {
-   "id": "6c081835ed",
-   "title": "Closed community hub premises could be sold",
-   "summary": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
-   "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo",
-   "source": "BBC News",
-   "published": "2027-01-01T07:04:26Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 0.814,
-   "coverage": [],
-   "rank": 9
-  },
-  {
-   "id": "9ea9f280db",
-   "title": "Wildcats breed in England for first time in a century",
-   "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
-   "source": "BBC News",
-   "published": "2026-12-31T16:30:59Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 0.787,
-   "coverage": [],
-   "rank": 10
-  },
-  {
-   "id": "68e934dffc",
-   "title": "BBC Inside Science",
-   "summary": "What does 2027 have in store for science?",
-   "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
-   "source": "BBC News",
-   "published": "2026-12-31T21:00:00Z",
-   "category": "science",
-   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 0.771,
-   "coverage": [],
-   "rank": 11
-  },
-  {
-   "id": "35d8b08a82",
-   "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-   "summary": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization.",
-   "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-   "source": "France 24",
-   "published": "2027-01-01T05:44:02Z",
-   "category": "economy",
-   "image": "https://s.france24.com/media/display/5876529e-05a6-11f2-accd-59ec80bf33d0/w:1024/p:16x9/3dbb3713428a998efb659a91f14c563b062a7601.jpg",
-   "location": {
-    "name": "Beijing",
-    "country": "China",
-    "lat": 39.9,
-    "lon": 116.4,
-    "precision": "city"
-   },
-   "score": 0.749,
-   "coverage": [],
-   "rank": 14
-  },
-  {
-   "id": "6afc0a07b9",
-   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-   "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-   "source": "TechCrunch",
-   "published": "2026-12-31T16:10:00Z",
-   "category": "technology",
-   "image": "https://techcrunch.com/wp-content/uploads/2022/12/GettyImages-1092180978.jpg?resize=1200,850",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "Silicon Valley",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "region"
-   },
-   "score": 0.749,
-   "coverage": [],
-   "rank": 14
-  },
-  {
-   "id": "15398b2c13",
-   "title": "Nuclear plant could be built in south Wales without UK government signoff",
-   "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years.",
-   "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-   "source": "The Guardian",
-   "published": "2027-01-01T13:00:20Z",
-   "category": "politics",
-   "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=700&quality=85&auto=format&fit=max&s=0c2ac40cb42010d9b59b9f332a6f16a5",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "country"
-   },
-   "score": 0.73,
-   "coverage": [],
-   "rank": 14
-  },
-  {
-   "id": "e6dfd82bb1",
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent more than 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis.",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "source": "The Guardian",
-   "published": "2026-12-31T15:38:06Z",
-   "category": "economy",
-   "image": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=700&quality=85&auto=format&fit=max&s=45d8d690dae65868f8a3bd1ce8f4e87f",
-   "location": {
-    "name": "Spain",
-    "country": "Spain",
-    "lat": 40.46,
-    "lon": -3.75,
-    "precision": "country"
-   },
-   "score": 0.718,
-   "coverage": [],
-   "rank": 15
-  },
-  {
-   "id": "2e54891968",
-   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-   "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-   "source": "TechCrunch",
-   "published": "2026-12-31T16:00:00Z",
-   "category": "technology",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
-   "location": {
-    "name": "Silicon Valley",
-    "country": "Silicon Valley",
-    "lat": 37.39,
-    "lon": -122.08,
-    "precision": "region"
-   },
-   "score": 0.701,
-   "coverage": [],
-   "rank": 15
-  },
-  {
-   "id": "943c9b2e42",
-   "title": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high | Lucy Mangan",
-   "summary": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same again next year, no way), where there’s no cooking – just the microwaving of leftovers and conscientious ploughing through the festive nuts and chocolate – and, if you booked your annual leave early enough, no work.",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
-   "source": "The Guardian",
-   "published": "2027-01-01T12:56:21Z",
-   "category": "society",
-   "image": "https://i.guim.co.uk/img/media/9b292ed15e1988df015ae4cf451aec620bdd5c88/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=14ce8b26a8caad176e6e6af8c396c63d",
-   "location": {
-    "name": "Vatican",
-    "country": "Vatican City",
-    "lat": 41.9,
-    "lon": 12.45,
-    "precision": "city"
-   },
-   "score": 0.695,
-   "coverage": [],
-   "rank": 15
-  },
-  {
-   "id": "6ee0a64704",
-   "title": "Energy bills are soaring - here are four things you can do",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-   "source": "BBC News",
-   "published": "2027-01-01T09:15:44Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 0.672,
-   "coverage": [],
-   "rank": 16
-  },
-  {
-   "id": "6beaa681c1",
-   "title": "It's now easier to end a subscription - here's how to do it",
-   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-   "source": "BBC News",
-   "published": "2027-01-01T08:59:50Z",
-   "category": "economy",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 0.645,
-   "coverage": [],
-   "rank": 17
-  },
-  {
-   "id": "c425ecf7cb",
-   "title": "US school group that educates children using AI prepares to open London branch",
-   "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation.",
-   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-   "source": "The Guardian",
-   "published": "2027-01-01T12:00:19Z",
-   "category": "society",
-   "image": "https://i.guim.co.uk/img/media/457439fd3342fac20dc0b800cae82ff0a0733388/1397_0_5397_4320/master/5397.jpg?width=700&quality=85&auto=format&fit=max&s=1e51f61588c85018b13bfae41d5f946f",
-   "location": {
-    "name": "London",
-    "country": "United Kingdom",
-    "lat": 51.51,
-    "lon": -0.13,
-    "precision": "city"
-   },
-   "score": 0.643,
-   "coverage": [],
-   "rank": 16
-  },
-  {
-   "id": "8772daa483",
-   "title": "Lighter beer hits the spot as Australians cut back on booze",
-   "summary": "Coopers, the country’s biggest locally owned brewer, is thriving despite a decline in alcohol consumption",
-   "url": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2027-01-01T00:55:13Z",
-   "category": "society",
-   "image": null,
-   "location": {
-    "name": "Australia",
-    "country": "Australia",
-    "lat": -25.3,
-    "lon": 133.8,
-    "precision": "country"
-   },
-   "score": 0.632,
-   "coverage": [],
-   "rank": 17
-  },
-  {
-   "id": "6ecaa420b2",
-   "title": "Iran to host foreign ministers of five nations for regional security talks",
-   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "published": "2027-01-01T08:07:19Z",
-   "category": "politics",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/AA-20260504-41285112-41285102-SPOKESPERSON_FOR_THE_MINISTRY_OF_FOREIGN_AFFAIRS_OF_IRAN_ESMAIL_BAGHAEI-1777896643.jpg?resize=1920%2C1440",
-   "location": {
-    "name": "Tehran",
-    "country": "Iran",
-    "lat": 35.69,
-    "lon": 51.39,
-    "precision": "city"
-   },
-   "score": 0.482,
-   "coverage": [],
-   "rank": 15
-  },
-  {
-   "id": "770f3a0348",
-   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-   "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremes globally, has had an impact around the world. The UN has previously predicted it could push 50 million people into acute hunger before the end of 2027.",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
-   "source": "The Guardian",
-   "published": "2026-12-31T14:49:08Z",
-   "category": "politics",
-   "image": "https://i.guim.co.uk/img/media/fd474f7b567af7ddd669af253dffb91f8b0e225d/232_0_2560_2047/master/2560.jpg?width=700&quality=85&auto=format&fit=max&s=0a980c0e3ea2e66383af54ad990fb91d",
-   "location": {
-    "name": "India",
-    "country": "India",
-    "lat": 20.59,
-    "lon": 78.96,
-    "precision": "country"
-   },
-   "score": 0.468,
-   "coverage": [],
-   "rank": 16
-  },
-  {
-   "id": "a435dace3c",
-   "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
-   "summary": "This week’s best wildlife photographs from around the world",
-   "url": "https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox",
-   "source": "The Guardian",
-   "published": "2027-01-01T08:00:14Z",
-   "category": "environment",
-   "image": "https://i.guim.co.uk/img/media/19ef84218ab17a52208072f2d818b411ab492be9/210_0_4361_3489/master/4361.jpg?width=700&quality=85&auto=format&fit=max&s=215a0c28f48be7b23d47b760fb5846d2",
-   "location": {
-    "name": "United Kingdom",
-    "country": "United Kingdom",
-    "lat": 54.0,
-    "lon": -2.5,
-    "precision": "region"
-   },
-   "score": 0.458,
-   "coverage": [],
-   "rank": 7
-  },
-  {
-   "id": "f4e4d3223c",
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
-   "source": "BBC News",
-   "published": "2026-12-31T17:51:20Z",
-   "category": "conflict",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/626c/live/751cedf0-0541-11f2-b462-6bbda1ac84cb.jpg",
-   "location": {
-    "name": "United States",
-    "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "country"
-   },
-   "score": 0.439,
+   "score": 0.245,
    "coverage": [],
    "rank": 19
   },
   {
-   "id": "ab2f5792ef",
-   "title": "US stocks post slim gains in worst year since 2022",
-   "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
-   "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "published": "2026-12-31T21:03:17Z",
-   "category": "economy",
-   "image": null,
+   "id": "d8783deaea",
+   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom , from carrying out mass commutations for hundreds of people with death sentences. In November, in one of his final major acts in office, the Democrat announced that he was granting clemency to all 548 people in California’s prisons who have been condemned to execution, saying he was changing their sentences to life without the possibility of parole.",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+   "source": "The Guardian",
+   "published": "2027-01-01T21:32:45Z",
+   "category": "society",
+   "image": "https://i.guim.co.uk/img/media/248b745f75ca59277855b92689db47d59cda7bd4/420_994_4351_3481/master/4351.jpg?width=700&quality=85&auto=format&fit=max&s=c939628d24fddef9d40413aca8d17070",
    "location": {
-    "name": "United States",
+    "name": "California",
     "country": "United States",
-    "lat": 39.8,
-    "lon": -98.6,
-    "precision": "country"
+    "lat": 36.78,
+    "lon": -119.42,
+    "precision": "city"
    },
-   "score": 0.371,
+   "score": 0.204,
    "coverage": [],
-   "rank": 18
-  },
-  {
-   "id": "ed08ba82fb",
-   "title": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-   "summary": "",
-   "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-   "source": "France 24",
-   "published": "2026-12-31T18:58:36Z",
-   "category": "politics",
-   "image": "https://s.france24.com/media/display/7e1feade-0554-11f2-a790-dda51d11c6f2/w:1280/p:16x9/Macron-new-1.jpg",
-   "location": {
-    "name": "France",
-    "country": "France",
-    "lat": 46.23,
-    "lon": 2.21,
-    "precision": "country"
-   },
-   "score": 0.213,
-   "coverage": [],
-   "rank": 17
-  },
-  {
-   "id": "6c7b69c7cf",
-   "title": "France takes down ID and passport website as a precaution after hacks",
-   "summary": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second such breach this year. It comes a day after Prime Minister Sébastien Lecornu warned that the country faced an \"unprecedented wave\" of AI-powered cyberattacks.",
-   "url": "https://www.france24.com/en/france/20261231-france-takes-down-id-and-passport-website-after-latest-data-breach",
-   "source": "France 24",
-   "published": "2026-12-31T18:12:23Z",
-   "category": "politics",
-   "image": "https://s.france24.com/media/display/9b322ba2-04f8-11f2-9425-595a5dbdf734/w:1024/p:16x9/a88bfdbfde67410a511bfc423f81c8d2d16c858b.jpg",
-   "location": {
-    "name": "France",
-    "country": "France",
-    "lat": 46.23,
-    "lon": 2.21,
-    "precision": "country"
-   },
-   "score": 0.134,
-   "coverage": [],
-   "rank": 18
+   "rank": 20
   }
  ]
 }

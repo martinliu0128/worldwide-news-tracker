@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:45:45Z",
+ "generated_at": "2027-01-02T13:20:26Z",
  "items": [
   {
    "key": "usd_cny",
@@ -125,10 +125,10 @@
    "kind": "price",
    "decimals": 2,
    "unit": "$",
-   "value": 48885.480469,
-   "change": -437.707031,
-   "change_pct": -0.8874,
-   "as_of": "2027-01-01",
+   "value": 46987.761719,
+   "change": -358.085938,
+   "change_pct": -0.7563,
+   "as_of": "2027-01-02",
    "source": "Yahoo Finance"
   }
  ]
